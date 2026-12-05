@@ -82,6 +82,7 @@
   // ---------- Rendering: today view ----------
 
   function renderToday() {
+    if (!state.data) return;
     var word = wordForDate(state.category, state.currentDate);
     document.getElementById("currentDateLabel").textContent = formatDate(state.currentDate);
 
