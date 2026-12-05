@@ -1,0 +1,2285 @@
+{
+  "startDate": "2026-01-01",
+  "words": [
+    {
+      "id": 1, "category": "daily", "korean": "사과",
+      "en": { "word": "apple", "ipa": "/ˈæp.əl/", "examples": [
+        { "text": "I eat an apple every morning.", "korean": "나는 매일 아침 사과를 먹어요." },
+        { "text": "She bought a bag of apples.", "korean": "그녀는 사과 한 봉지를 샀어요." }
+      ]},
+      "de": { "word": "Apfel", "article": "der", "plural": "Äpfel", "examples": [
+        { "text": "Der Apfel ist süß.", "korean": "그 사과는 달아요." },
+        { "text": "Ich kaufe zwei Äpfel.", "korean": "저는 사과 두 개를 사요." }
+      ]},
+      "ja": { "word": "りんご", "reading": "りんご", "romaji": "ringo", "examples": [
+        { "text": "りんごを一つ食べました。", "reading": "りんごを ひとつ たべました。", "korean": "사과를 하나 먹었어요." },
+        { "text": "このりんごは甘いです。", "reading": "この りんごは あまいです。", "korean": "이 사과는 달아요." }
+      ]},
+      "zh": { "word": "苹果", "pinyin": "píngguǒ", "examples": [
+        { "text": "我每天吃一个苹果。", "pinyin": "Wǒ měitiān chī yí gè píngguǒ.", "korean": "나는 매일 사과 하나를 먹어요." },
+        { "text": "这个苹果很甜。", "pinyin": "Zhège píngguǒ hěn tián.", "korean": "이 사과는 아주 달아요." }
+      ]}
+    },
+    {
+      "id": 2, "category": "daily", "korean": "물",
+      "en": { "word": "water", "ipa": "/ˈwɔː.tər/", "examples": [
+        { "text": "Can I have a glass of water?", "korean": "물 한 잔 주시겠어요?" },
+        { "text": "Drink more water every day.", "korean": "매일 물을 더 많이 마셔요." }
+      ]},
+      "de": { "word": "Wasser", "article": "das", "plural": "", "examples": [
+        { "text": "Ich trinke gern kaltes Wasser.", "korean": "저는 차가운 물을 즐겨 마셔요." },
+        { "text": "Das Wasser ist sehr kalt.", "korean": "그 물은 아주 차가워요." }
+      ]},
+      "ja": { "word": "水", "reading": "みず", "romaji": "mizu", "examples": [
+        { "text": "水を一杯ください。", "reading": "みずを いっぱい ください。", "korean": "물 한 잔 주세요." },
+        { "text": "毎日水をたくさん飲みます。", "reading": "まいにち みずを たくさん のみます。", "korean": "매일 물을 많이 마셔요." }
+      ]},
+      "zh": { "word": "水", "pinyin": "shuǐ", "examples": [
+        { "text": "请给我一杯水。", "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.", "korean": "물 한 잔 주세요." },
+        { "text": "每天要多喝水。", "pinyin": "Měitiān yào duō hē shuǐ.", "korean": "매일 물을 많이 마셔야 해요." }
+      ]}
+    },
+    {
+      "id": 3, "category": "daily", "korean": "아침식사",
+      "en": { "word": "breakfast", "ipa": "/ˈbrek.fəst/", "examples": [
+        { "text": "I always eat breakfast at seven.", "korean": "저는 항상 7시에 아침을 먹어요." },
+        { "text": "What did you have for breakfast?", "korean": "아침으로 뭐 먹었어요?" }
+      ]},
+      "de": { "word": "Frühstück", "article": "das", "plural": "Frühstücke", "examples": [
+        { "text": "Das Frühstück ist fertig.", "korean": "아침 식사가 준비됐어요." },
+        { "text": "Wir essen gemeinsam Frühstück.", "korean": "우리는 함께 아침을 먹어요." }
+      ]},
+      "ja": { "word": "朝ごはん", "reading": "あさごはん", "romaji": "asagohan", "examples": [
+        { "text": "朝ごはんを食べましたか。", "reading": "あさごはんを たべましたか。", "korean": "아침 식사 했어요?" },
+        { "text": "朝ごはんはパンと卵です。", "reading": "あさごはんは パンと たまごです。", "korean": "아침은 빵과 계란이에요." }
+      ]},
+      "zh": { "word": "早餐", "pinyin": "zǎocān", "examples": [
+        { "text": "你吃早餐了吗?", "pinyin": "Nǐ chī zǎocān le ma?", "korean": "아침 식사 했어요?" },
+        { "text": "我每天七点吃早餐。", "pinyin": "Wǒ měitiān qī diǎn chī zǎocān.", "korean": "저는 매일 7시에 아침을 먹어요." }
+      ]}
+    },
+    {
+      "id": 4, "category": "daily", "korean": "친구",
+      "en": { "word": "friend", "ipa": "/frend/", "examples": [
+        { "text": "She is my best friend.", "korean": "그녀는 제 가장 친한 친구예요." },
+        { "text": "I'm meeting a friend for lunch.", "korean": "저는 점심에 친구를 만나요." }
+      ]},
+      "de": { "word": "Freund", "article": "der", "plural": "Freunde", "examples": [
+        { "text": "Er ist mein guter Freund.", "korean": "그는 제 좋은 친구예요." },
+        { "text": "Ich habe viele Freunde.", "korean": "저는 친구가 많아요." }
+      ]},
+      "ja": { "word": "友達", "reading": "ともだち", "romaji": "tomodachi", "examples": [
+        { "text": "彼は私の友達です。", "reading": "かれは わたしの ともだちです。", "korean": "그는 제 친구예요." },
+        { "text": "友達と映画を見ました。", "reading": "ともだちと えいがを みました。", "korean": "친구와 영화를 봤어요." }
+      ]},
+      "zh": { "word": "朋友", "pinyin": "péngyou", "examples": [
+        { "text": "他是我的好朋友。", "pinyin": "Tā shì wǒ de hǎo péngyou.", "korean": "그는 제 좋은 친구예요." },
+        { "text": "我和朋友一起吃饭。", "pinyin": "Wǒ hé péngyou yìqǐ chīfàn.", "korean": "저는 친구와 함께 밥을 먹어요." }
+      ]}
+    },
+    {
+      "id": 5, "category": "daily", "korean": "날씨",
+      "en": { "word": "weather", "ipa": "/ˈweð.ər/", "examples": [
+        { "text": "The weather is nice today.", "korean": "오늘 날씨가 좋아요." },
+        { "text": "How's the weather in Seoul?", "korean": "서울 날씨는 어때요?" }
+      ]},
+      "de": { "word": "Wetter", "article": "das", "plural": "", "examples": [
+        { "text": "Das Wetter ist heute schön.", "korean": "오늘 날씨가 좋아요." },
+        { "text": "Wie ist das Wetter morgen?", "korean": "내일 날씨는 어때요?" }
+      ]},
+      "ja": { "word": "天気", "reading": "てんき", "romaji": "tenki", "examples": [
+        { "text": "今日は天気がいいです。", "reading": "きょうは てんきが いいです。", "korean": "오늘은 날씨가 좋아요." },
+        { "text": "明日の天気はどうですか。", "reading": "あしたの てんきは どうですか。", "korean": "내일 날씨는 어때요?" }
+      ]},
+      "zh": { "word": "天气", "pinyin": "tiānqì", "examples": [
+        { "text": "今天天气很好。", "pinyin": "Jīntiān tiānqì hěn hǎo.", "korean": "오늘 날씨가 아주 좋아요." },
+        { "text": "明天天气怎么样?", "pinyin": "Míngtiān tiānqì zěnmeyàng?", "korean": "내일 날씨는 어때요?" }
+      ]}
+    },
+    {
+      "id": 6, "category": "daily", "korean": "비",
+      "en": { "word": "rain", "ipa": "/reɪn/", "examples": [
+        { "text": "It's raining outside.", "korean": "밖에 비가 와요." },
+        { "text": "Bring an umbrella, it might rain.", "korean": "비가 올 수 있으니 우산을 챙기세요." }
+      ]},
+      "de": { "word": "Regen", "article": "der", "plural": "", "examples": [
+        { "text": "Der Regen hört bald auf.", "korean": "비가 곧 그칠 거예요." },
+        { "text": "Ich mag den Geruch von Regen.", "korean": "저는 비 냄새를 좋아해요." }
+      ]},
+      "ja": { "word": "雨", "reading": "あめ", "romaji": "ame", "examples": [
+        { "text": "今日は雨が降っています。", "reading": "きょうは あめが ふっています。", "korean": "오늘은 비가 오고 있어요." },
+        { "text": "雨が降る前に帰りましょう。", "reading": "あめが ふる まえに かえりましょう。", "korean": "비 오기 전에 돌아가요." }
+      ]},
+      "zh": { "word": "雨", "pinyin": "yǔ", "examples": [
+        { "text": "外面在下雨。", "pinyin": "Wàimiàn zài xiàyǔ.", "korean": "밖에 비가 오고 있어요." },
+        { "text": "明天可能会下雨。", "pinyin": "Míngtiān kěnéng huì xiàyǔ.", "korean": "내일 비가 올 수도 있어요." }
+      ]}
+    },
+    {
+      "id": 7, "category": "daily", "korean": "가족",
+      "en": { "word": "family", "ipa": "/ˈfæm.əl.i/", "examples": [
+        { "text": "I love spending time with my family.", "korean": "저는 가족과 시간을 보내는 걸 좋아해요." },
+        { "text": "How many people are in your family?", "korean": "가족이 몇 명이에요?" }
+      ]},
+      "de": { "word": "Familie", "article": "die", "plural": "Familien", "examples": [
+        { "text": "Meine Familie ist sehr wichtig für mich.", "korean": "제 가족은 저에게 매우 중요해요." },
+        { "text": "Wir essen am Sonntag mit der Familie.", "korean": "우리는 일요일에 가족과 함께 식사해요." }
+      ]},
+      "ja": { "word": "家族", "reading": "かぞく", "romaji": "kazoku", "examples": [
+        { "text": "家族と一緒に旅行しました。", "reading": "かぞくと いっしょに りょこうしました。", "korean": "가족과 함께 여행했어요." },
+        { "text": "私の家族は四人です。", "reading": "わたしの かぞくは よにんです。", "korean": "저희 가족은 네 명이에요." }
+      ]},
+      "zh": { "word": "家人", "pinyin": "jiārén", "examples": [
+        { "text": "我爱我的家人。", "pinyin": "Wǒ ài wǒ de jiārén.", "korean": "저는 제 가족을 사랑해요." },
+        { "text": "周末我和家人一起吃饭。", "pinyin": "Zhōumò wǒ hé jiārén yìqǐ chīfàn.", "korean": "주말에 가족과 함께 밥을 먹어요." }
+      ]}
+    },
+    {
+      "id": 8, "category": "daily", "korean": "집",
+      "en": { "word": "home", "ipa": "/hoʊm/", "examples": [
+        { "text": "I'm going home now.", "korean": "저는 지금 집에 가요." },
+        { "text": "Make yourself at home.", "korean": "집처럼 편하게 계세요." }
+      ]},
+      "de": { "word": "Haus", "article": "das", "plural": "Häuser", "examples": [
+        { "text": "Ich bin jetzt zu Hause.", "korean": "저는 지금 집에 있어요." },
+        { "text": "Unser Haus hat einen Garten.", "korean": "우리 집에는 정원이 있어요." }
+      ]},
+      "ja": { "word": "家", "reading": "いえ", "romaji": "ie", "examples": [
+        { "text": "今家にいます。", "reading": "いま いえに います。", "korean": "지금 집에 있어요." },
+        { "text": "私の家は駅から近いです。", "reading": "わたしの いえは えきから ちかいです。", "korean": "저희 집은 역에서 가까워요." }
+      ]},
+      "zh": { "word": "家", "pinyin": "jiā", "examples": [
+        { "text": "我现在在家。", "pinyin": "Wǒ xiànzài zài jiā.", "korean": "저는 지금 집에 있어요." },
+        { "text": "我家离车站很近。", "pinyin": "Wǒ jiā lí chēzhàn hěn jìn.", "korean": "저희 집은 역에서 가까워요." }
+      ]}
+    },
+    {
+      "id": 9, "category": "daily", "korean": "학교",
+      "en": { "word": "school", "ipa": "/skuːl/", "examples": [
+        { "text": "My children go to school by bus.", "korean": "제 아이들은 버스로 학교에 가요." },
+        { "text": "School starts at eight thirty.", "korean": "학교는 8시 30분에 시작해요." }
+      ]},
+      "de": { "word": "Schule", "article": "die", "plural": "Schulen", "examples": [
+        { "text": "Die Schule beginnt um acht Uhr.", "korean": "학교는 8시에 시작해요." },
+        { "text": "Meine Tochter geht gern zur Schule.", "korean": "제 딸은 학교 가는 걸 좋아해요." }
+      ]},
+      "ja": { "word": "学校", "reading": "がっこう", "romaji": "gakkou", "examples": [
+        { "text": "学校はバスで行きます。", "reading": "がっこうは バスで いきます。", "korean": "학교는 버스로 가요." },
+        { "text": "学校は八時半に始まります。", "reading": "がっこうは はちじはんに はじまります。", "korean": "학교는 8시 반에 시작해요." }
+      ]},
+      "zh": { "word": "学校", "pinyin": "xuéxiào", "examples": [
+        { "text": "我坐公交车去学校。", "pinyin": "Wǒ zuò gōngjiāochē qù xuéxiào.", "korean": "저는 버스를 타고 학교에 가요." },
+        { "text": "学校八点半开始上课。", "pinyin": "Xuéxiào bā diǎn bàn kāishǐ shàngkè.", "korean": "학교는 8시 반에 수업을 시작해요." }
+      ]}
+    },
+    {
+      "id": 10, "category": "daily", "korean": "병원",
+      "en": { "word": "hospital", "ipa": "/ˈhɒs.pɪ.təl/", "examples": [
+        { "text": "My father is in the hospital.", "korean": "저희 아버지는 병원에 계세요." },
+        { "text": "I need to visit the hospital tomorrow.", "korean": "저는 내일 병원에 가야 해요." }
+      ]},
+      "de": { "word": "Krankenhaus", "article": "das", "plural": "Krankenhäuser", "examples": [
+        { "text": "Mein Vater liegt im Krankenhaus.", "korean": "저희 아버지는 병원에 입원해 있어요." },
+        { "text": "Das Krankenhaus ist in der Nähe.", "korean": "병원이 근처에 있어요." }
+      ]},
+      "ja": { "word": "病院", "reading": "びょういん", "romaji": "byouin", "examples": [
+        { "text": "父は病院にいます。", "reading": "ちちは びょういんに います。", "korean": "아버지는 병원에 계세요." },
+        { "text": "明日病院に行きます。", "reading": "あした びょういんに いきます。", "korean": "내일 병원에 가요." }
+      ]},
+      "zh": { "word": "医院", "pinyin": "yīyuàn", "examples": [
+        { "text": "我爸爸在医院。", "pinyin": "Wǒ bàba zài yīyuàn.", "korean": "저희 아버지는 병원에 계세요." },
+        { "text": "我明天要去医院。", "pinyin": "Wǒ míngtiān yào qù yīyuàn.", "korean": "저는 내일 병원에 가야 해요." }
+      ]}
+    },
+    {
+      "id": 11, "category": "daily", "korean": "약속",
+      "en": { "word": "appointment", "ipa": "/əˈpɔɪnt.mənt/", "examples": [
+        { "text": "I have a doctor's appointment at 3pm.", "korean": "저는 오후 3시에 병원 예약이 있어요." },
+        { "text": "Let's make an appointment for next week.", "korean": "다음 주에 약속을 잡아요." }
+      ]},
+      "de": { "word": "Termin", "article": "der", "plural": "Termine", "examples": [
+        { "text": "Ich habe um drei Uhr einen Termin.", "korean": "저는 3시에 약속이 있어요." },
+        { "text": "Können wir einen Termin vereinbaren?", "korean": "약속을 잡을 수 있을까요?" }
+      ]},
+      "ja": { "word": "約束", "reading": "やくそく", "romaji": "yakusoku", "examples": [
+        { "text": "三時に約束があります。", "reading": "さんじに やくそくが あります。", "korean": "3시에 약속이 있어요." },
+        { "text": "約束を守ってください。", "reading": "やくそくを まもってください。", "korean": "약속을 지켜주세요." }
+      ]},
+      "zh": { "word": "预约", "pinyin": "yùyuē", "examples": [
+        { "text": "我预约了下午三点。", "pinyin": "Wǒ yùyuēle xiàwǔ sān diǎn.", "korean": "저는 오후 3시로 예약했어요." },
+        { "text": "下周我们预约见面吧。", "pinyin": "Xià zhōu wǒmen yùyuē jiànmiàn ba.", "korean": "다음 주에 약속을 잡아서 만나요." }
+      ]}
+    },
+    {
+      "id": 12, "category": "daily", "korean": "시간",
+      "en": { "word": "time", "ipa": "/taɪm/", "examples": [
+        { "text": "What time is it now?", "korean": "지금 몇 시예요?" },
+        { "text": "I don't have much time today.", "korean": "오늘은 시간이 많지 않아요." }
+      ]},
+      "de": { "word": "Zeit", "article": "die", "plural": "Zeiten", "examples": [
+        { "text": "Ich habe heute wenig Zeit.", "korean": "오늘은 시간이 많지 않아요." },
+        { "text": "Die Zeit vergeht sehr schnell.", "korean": "시간이 정말 빨리 가요." }
+      ]},
+      "ja": { "word": "時間", "reading": "じかん", "romaji": "jikan", "examples": [
+        { "text": "今日は時間があまりありません。", "reading": "きょうは じかんが あまり ありません。", "korean": "오늘은 시간이 많지 않아요." },
+        { "text": "時間はとても早く過ぎます。", "reading": "じかんは とても はやく すぎます。", "korean": "시간이 정말 빨리 가요." }
+      ]},
+      "zh": { "word": "时间", "pinyin": "shíjiān", "examples": [
+        { "text": "我今天时间不多。", "pinyin": "Wǒ jīntiān shíjiān bù duō.", "korean": "오늘은 시간이 많지 않아요." },
+        { "text": "时间过得很快。", "pinyin": "Shíjiān guò de hěn kuài.", "korean": "시간이 정말 빨리 가요." }
+      ]}
+    },
+    {
+      "id": 13, "category": "daily", "korean": "버스",
+      "en": { "word": "bus", "ipa": "/bʌs/", "examples": [
+        { "text": "I take the bus to work.", "korean": "저는 버스로 출근해요." },
+        { "text": "The bus is late today.", "korean": "오늘 버스가 늦네요." }
+      ]},
+      "de": { "word": "Bus", "article": "der", "plural": "Busse", "examples": [
+        { "text": "Ich fahre mit dem Bus zur Arbeit.", "korean": "저는 버스로 출근해요." },
+        { "text": "Der Bus kommt heute spät.", "korean": "오늘 버스가 늦게 와요." }
+      ]},
+      "ja": { "word": "バス", "reading": "バス", "romaji": "basu", "examples": [
+        { "text": "私はバスで会社に行きます。", "reading": "わたしは バスで かいしゃに いきます。", "korean": "저는 버스로 회사에 가요." },
+        { "text": "今日はバスが遅れています。", "reading": "きょうは バスが おくれています。", "korean": "오늘은 버스가 늦고 있어요." }
+      ]},
+      "zh": { "word": "公交车", "pinyin": "gōngjiāochē", "examples": [
+        { "text": "我坐公交车上班。", "pinyin": "Wǒ zuò gōngjiāochē shàngbān.", "korean": "저는 버스로 출근해요." },
+        { "text": "今天公交车晚点了。", "pinyin": "Jīntiān gōngjiāochē wǎndiǎn le.", "korean": "오늘 버스가 늦었어요." }
+      ]}
+    },
+    {
+      "id": 14, "category": "daily", "korean": "지하철",
+      "en": { "word": "subway", "ipa": "/ˈsʌb.weɪ/", "examples": [
+        { "text": "Let's take the subway, it's faster.", "korean": "더 빠르니까 지하철을 타요." },
+        { "text": "The subway station is right there.", "korean": "지하철역이 바로 저기 있어요." }
+      ]},
+      "de": { "word": "U-Bahn", "article": "die", "plural": "U-Bahnen", "examples": [
+        { "text": "Nehmen wir die U-Bahn, das ist schneller.", "korean": "더 빠르니까 지하철을 타요." },
+        { "text": "Die U-Bahn-Station ist gleich dort.", "korean": "지하철역이 바로 저기 있어요." }
+      ]},
+      "ja": { "word": "地下鉄", "reading": "ちかてつ", "romaji": "chikatetsu", "examples": [
+        { "text": "地下鉄に乗りましょう、速いですから。", "reading": "ちかてつに のりましょう、はやいですから。", "korean": "빠르니까 지하철을 타요." },
+        { "text": "地下鉄の駅はすぐそこです。", "reading": "ちかてつの えきは すぐ そこです。", "korean": "지하철역은 바로 저기예요." }
+      ]},
+      "zh": { "word": "地铁", "pinyin": "dìtiě", "examples": [
+        { "text": "我们坐地铁吧,比较快。", "pinyin": "Wǒmen zuò dìtiě ba, bǐjiào kuài.", "korean": "더 빠르니까 지하철을 타요." },
+        { "text": "地铁站就在那边。", "pinyin": "Dìtiě zhàn jiù zài nàbiān.", "korean": "지하철역이 바로 저기 있어요." }
+      ]}
+    },
+    {
+      "id": 15, "category": "daily", "korean": "택시",
+      "en": { "word": "taxi", "ipa": "/ˈtæk.si/", "examples": [
+        { "text": "Let's call a taxi.", "korean": "택시를 불러요." },
+        { "text": "The taxi fare was expensive.", "korean": "택시비가 비쌌어요." }
+      ]},
+      "de": { "word": "Taxi", "article": "das", "plural": "Taxis", "examples": [
+        { "text": "Lass uns ein Taxi rufen.", "korean": "택시를 불러요." },
+        { "text": "Die Taxifahrt war teuer.", "korean": "택시비가 비쌌어요." }
+      ]},
+      "ja": { "word": "タクシー", "reading": "タクシー", "romaji": "takushii", "examples": [
+        { "text": "タクシーを呼びましょう。", "reading": "タクシーを よびましょう。", "korean": "택시를 불러요." },
+        { "text": "タクシー代が高かったです。", "reading": "タクシーだいが たかかったです。", "korean": "택시비가 비쌌어요." }
+      ]},
+      "zh": { "word": "出租车", "pinyin": "chūzūchē", "examples": [
+        { "text": "我们叫一辆出租车吧。", "pinyin": "Wǒmen jiào yí liàng chūzūchē ba.", "korean": "택시를 한 대 불러요." },
+        { "text": "出租车费很贵。", "pinyin": "Chūzūchē fèi hěn guì.", "korean": "택시비가 비쌌어요." }
+      ]}
+    },
+    {
+      "id": 16, "category": "daily", "korean": "공항",
+      "en": { "word": "airport", "ipa": "/ˈeə.pɔːt/", "examples": [
+        { "text": "I'll pick you up at the airport.", "korean": "공항으로 데리러 갈게요." },
+        { "text": "The airport is very crowded today.", "korean": "오늘 공항이 아주 붐비네요." }
+      ]},
+      "de": { "word": "Flughafen", "article": "der", "plural": "Flughäfen", "examples": [
+        { "text": "Ich hole dich am Flughafen ab.", "korean": "공항으로 데리러 갈게요." },
+        { "text": "Der Flughafen ist heute sehr voll.", "korean": "오늘 공항이 아주 붐비네요." }
+      ]},
+      "ja": { "word": "空港", "reading": "くうこう", "romaji": "kuukou", "examples": [
+        { "text": "空港まで迎えに行きます。", "reading": "くうこうまで むかえに いきます。", "korean": "공항까지 데리러 갈게요." },
+        { "text": "今日は空港がとても混んでいます。", "reading": "きょうは くうこうが とても こんでいます。", "korean": "오늘은 공항이 아주 붐비고 있어요." }
+      ]},
+      "zh": { "word": "机场", "pinyin": "jīchǎng", "examples": [
+        { "text": "我去机场接你。", "pinyin": "Wǒ qù jīchǎng jiē nǐ.", "korean": "공항으로 데리러 갈게요." },
+        { "text": "今天机场人很多。", "pinyin": "Jīntiān jīchǎng rén hěn duō.", "korean": "오늘 공항에 사람이 아주 많아요." }
+      ]}
+    },
+    {
+      "id": 17, "category": "daily", "korean": "여행",
+      "en": { "word": "trip", "ipa": "/trɪp/", "examples": [
+        { "text": "We went on a trip to Jeju.", "korean": "우리는 제주도로 여행을 갔어요." },
+        { "text": "How was your trip?", "korean": "여행은 어땠어요?" }
+      ]},
+      "de": { "word": "Reise", "article": "die", "plural": "Reisen", "examples": [
+        { "text": "Wir haben eine Reise nach Jeju gemacht.", "korean": "우리는 제주도로 여행을 갔어요." },
+        { "text": "Wie war deine Reise?", "korean": "여행은 어땠어요?" }
+      ]},
+      "ja": { "word": "旅行", "reading": "りょこう", "romaji": "ryokou", "examples": [
+        { "text": "私たちは済州島へ旅行に行きました。", "reading": "わたしたちは チェジュとうへ りょこうに いきました。", "korean": "우리는 제주도로 여행 갔어요." },
+        { "text": "旅行はどうでしたか。", "reading": "りょこうは どうでしたか。", "korean": "여행은 어땠어요?" }
+      ]},
+      "zh": { "word": "旅行", "pinyin": "lǜxíng", "examples": [
+        { "text": "我们去济州岛旅行了。", "pinyin": "Wǒmen qù Jìzhōudǎo lǜxíng le.", "korean": "우리는 제주도로 여행을 갔어요." },
+        { "text": "你的旅行怎么样?", "pinyin": "Nǐ de lǜxíng zěnmeyàng?", "korean": "여행은 어땠어요?" }
+      ]}
+    },
+    {
+      "id": 18, "category": "daily", "korean": "식당",
+      "en": { "word": "restaurant", "ipa": "/ˈres.tər.ɒnt/", "examples": [
+        { "text": "Let's eat at that new restaurant.", "korean": "저 새로 생긴 식당에서 먹어요." },
+        { "text": "This restaurant is famous for noodles.", "korean": "이 식당은 면 요리로 유명해요." }
+      ]},
+      "de": { "word": "Restaurant", "article": "das", "plural": "Restaurants", "examples": [
+        { "text": "Lass uns in dem neuen Restaurant essen.", "korean": "저 새로 생긴 식당에서 먹어요." },
+        { "text": "Dieses Restaurant ist für Nudeln berühmt.", "korean": "이 식당은 면 요리로 유명해요." }
+      ]},
+      "ja": { "word": "レストラン", "reading": "レストラン", "romaji": "resutoran", "examples": [
+        { "text": "あの新しいレストランで食べましょう。", "reading": "あの あたらしい レストランで たべましょう。", "korean": "저 새로운 레스토랑에서 먹어요." },
+        { "text": "このレストランは麺料理で有名です。", "reading": "この レストランは めんりょうりで ゆうめいです。", "korean": "이 레스토랑은 면 요리로 유명해요." }
+      ]},
+      "zh": { "word": "餐厅", "pinyin": "cāntīng", "examples": [
+        { "text": "我们去那家新餐厅吃饭吧。", "pinyin": "Wǒmen qù nà jiā xīn cāntīng chīfàn ba.", "korean": "저 새로운 식당에서 밥을 먹어요." },
+        { "text": "这家餐厅的面很有名。", "pinyin": "Zhè jiā cāntīng de miàn hěn yǒumíng.", "korean": "이 식당은 면 요리로 유명해요." }
+      ]}
+    },
+    {
+      "id": 19, "category": "daily", "korean": "커피",
+      "en": { "word": "coffee", "ipa": "/ˈkɒf.i/", "examples": [
+        { "text": "Would you like a cup of coffee?", "korean": "커피 한 잔 드릴까요?" },
+        { "text": "I drink coffee every morning.", "korean": "저는 매일 아침 커피를 마셔요." }
+      ]},
+      "de": { "word": "Kaffee", "article": "der", "plural": "Kaffees", "examples": [
+        { "text": "Möchtest du eine Tasse Kaffee?", "korean": "커피 한 잔 드실래요?" },
+        { "text": "Ich trinke jeden Morgen Kaffee.", "korean": "저는 매일 아침 커피를 마셔요." }
+      ]},
+      "ja": { "word": "コーヒー", "reading": "コーヒー", "romaji": "koohii", "examples": [
+        { "text": "コーヒーを一杯いかがですか。", "reading": "コーヒーを いっぱい いかがですか。", "korean": "커피 한 잔 드실래요?" },
+        { "text": "私は毎朝コーヒーを飲みます。", "reading": "わたしは まいあさ コーヒーを のみます。", "korean": "저는 매일 아침 커피를 마셔요." }
+      ]},
+      "zh": { "word": "咖啡", "pinyin": "kāfēi", "examples": [
+        { "text": "要来一杯咖啡吗?", "pinyin": "Yào lái yì bēi kāfēi ma?", "korean": "커피 한 잔 드실래요?" },
+        { "text": "我每天早上喝咖啡。", "pinyin": "Wǒ měitiān zǎoshang hē kāfēi.", "korean": "저는 매일 아침 커피를 마셔요." }
+      ]}
+    },
+    {
+      "id": 20, "category": "daily", "korean": "숙제",
+      "en": { "word": "homework", "ipa": "/ˈhoʊm.wɜːrk/", "examples": [
+        { "text": "Have you finished your homework?", "korean": "숙제 다 했어요?" },
+        { "text": "I still have a lot of homework.", "korean": "저는 아직 숙제가 많아요." }
+      ]},
+      "de": { "word": "Hausaufgabe", "article": "die", "plural": "Hausaufgaben", "examples": [
+        { "text": "Hast du deine Hausaufgaben schon gemacht?", "korean": "숙제 다 했어요?" },
+        { "text": "Ich habe noch viele Hausaufgaben.", "korean": "저는 아직 숙제가 많아요." }
+      ]},
+      "ja": { "word": "宿題", "reading": "しゅくだい", "romaji": "shukudai", "examples": [
+        { "text": "宿題はもう終わりましたか。", "reading": "しゅくだいは もう おわりましたか。", "korean": "숙제 다 했어요?" },
+        { "text": "まだ宿題がたくさんあります。", "reading": "まだ しゅくだいが たくさん あります。", "korean": "아직 숙제가 많이 있어요." }
+      ]},
+      "zh": { "word": "作业", "pinyin": "zuòyè", "examples": [
+        { "text": "你做完作业了吗?", "pinyin": "Nǐ zuò wán zuòyè le ma?", "korean": "숙제 다 했어요?" },
+        { "text": "我还有很多作业。", "pinyin": "Wǒ hái yǒu hěn duō zuòyè.", "korean": "저는 아직 숙제가 많이 있어요." }
+      ]}
+    },
+    {
+      "id": 21, "category": "daily", "korean": "운동",
+      "en": { "word": "exercise", "ipa": "/ˈek.sə.saɪz/", "examples": [
+        { "text": "I exercise every morning.", "korean": "저는 매일 아침 운동해요." },
+        { "text": "Regular exercise is good for your health.", "korean": "규칙적인 운동은 건강에 좋아요." }
+      ]},
+      "de": { "word": "Sport", "article": "der", "plural": "", "examples": [
+        { "text": "Ich mache jeden Morgen Sport.", "korean": "저는 매일 아침 운동해요." },
+        { "text": "Regelmäßiger Sport ist gut für die Gesundheit.", "korean": "규칙적인 운동은 건강에 좋아요." }
+      ]},
+      "ja": { "word": "運動", "reading": "うんどう", "romaji": "undou", "examples": [
+        { "text": "私は毎朝運動します。", "reading": "わたしは まいあさ うんどうします。", "korean": "저는 매일 아침 운동해요." },
+        { "text": "定期的な運動は健康にいいです。", "reading": "ていきてきな うんどうは けんこうに いいです。", "korean": "규칙적인 운동은 건강에 좋아요." }
+      ]},
+      "zh": { "word": "运动", "pinyin": "yùndòng", "examples": [
+        { "text": "我每天早上运动。", "pinyin": "Wǒ měitiān zǎoshang yùndòng.", "korean": "저는 매일 아침 운동해요." },
+        { "text": "经常运动对健康有好处。", "pinyin": "Jīngcháng yùndòng duì jiànkāng yǒu hǎochù.", "korean": "규칙적인 운동은 건강에 좋아요." }
+      ]}
+    },
+    {
+      "id": 22, "category": "daily", "korean": "음악",
+      "en": { "word": "music", "ipa": "/ˈmjuː.zɪk/", "examples": [
+        { "text": "I listen to music while studying.", "korean": "저는 공부할 때 음악을 들어요." },
+        { "text": "She loves classical music.", "korean": "그녀는 고전 음악을 좋아해요." }
+      ]},
+      "de": { "word": "Musik", "article": "die", "plural": "", "examples": [
+        { "text": "Ich höre Musik, während ich lerne.", "korean": "저는 공부할 때 음악을 들어요." },
+        { "text": "Sie liebt klassische Musik.", "korean": "그녀는 고전 음악을 좋아해요." }
+      ]},
+      "ja": { "word": "音楽", "reading": "おんがく", "romaji": "ongaku", "examples": [
+        { "text": "勉強しながら音楽を聞きます。", "reading": "べんきょうしながら おんがくを ききます。", "korean": "공부하면서 음악을 들어요." },
+        { "text": "彼女はクラシック音楽が好きです。", "reading": "かのじょは クラシックおんがくが すきです。", "korean": "그녀는 클래식 음악을 좋아해요." }
+      ]},
+      "zh": { "word": "音乐", "pinyin": "yīnyuè", "examples": [
+        { "text": "我学习的时候听音乐。", "pinyin": "Wǒ xuéxí de shíhou tīng yīnyuè.", "korean": "저는 공부할 때 음악을 들어요." },
+        { "text": "她喜欢古典音乐。", "pinyin": "Tā xǐhuan gǔdiǎn yīnyuè.", "korean": "그녀는 고전 음악을 좋아해요." }
+      ]}
+    },
+    {
+      "id": 23, "category": "daily", "korean": "영화",
+      "en": { "word": "movie", "ipa": "/ˈmuː.vi/", "examples": [
+        { "text": "Do you want to watch a movie tonight?", "korean": "오늘 밤에 영화 볼래요?" },
+        { "text": "That movie made me cry.", "korean": "그 영화를 보고 울었어요." }
+      ]},
+      "de": { "word": "Film", "article": "der", "plural": "Filme", "examples": [
+        { "text": "Willst du heute Abend einen Film sehen?", "korean": "오늘 밤에 영화 볼래요?" },
+        { "text": "Dieser Film hat mich zum Weinen gebracht.", "korean": "그 영화를 보고 울었어요." }
+      ]},
+      "ja": { "word": "映画", "reading": "えいが", "romaji": "eiga", "examples": [
+        { "text": "今夜映画を見ませんか。", "reading": "こんや えいがを みませんか。", "korean": "오늘 밤에 영화 안 볼래요?" },
+        { "text": "その映画を見て泣きました。", "reading": "その えいがを みて なきました。", "korean": "그 영화를 보고 울었어요." }
+      ]},
+      "zh": { "word": "电影", "pinyin": "diànyǐng", "examples": [
+        { "text": "今晚想看电影吗?", "pinyin": "Jīnwǎn xiǎng kàn diànyǐng ma?", "korean": "오늘 밤에 영화 보고 싶어요?" },
+        { "text": "那部电影让我哭了。", "pinyin": "Nà bù diànyǐng ràng wǒ kū le.", "korean": "그 영화 때문에 울었어요." }
+      ]}
+    },
+    {
+      "id": 24, "category": "daily", "korean": "책",
+      "en": { "word": "book", "ipa": "/bʊk/", "examples": [
+        { "text": "I'm reading an interesting book.", "korean": "저는 재미있는 책을 읽고 있어요." },
+        { "text": "Can I borrow this book?", "korean": "이 책을 빌릴 수 있을까요?" }
+      ]},
+      "de": { "word": "Buch", "article": "das", "plural": "Bücher", "examples": [
+        { "text": "Ich lese ein interessantes Buch.", "korean": "저는 재미있는 책을 읽고 있어요." },
+        { "text": "Kann ich dieses Buch ausleihen?", "korean": "이 책을 빌릴 수 있을까요?" }
+      ]},
+      "ja": { "word": "本", "reading": "ほん", "romaji": "hon", "examples": [
+        { "text": "面白い本を読んでいます。", "reading": "おもしろい ほんを よんでいます。", "korean": "재미있는 책을 읽고 있어요." },
+        { "text": "この本を借りてもいいですか。", "reading": "この ほんを かりても いいですか。", "korean": "이 책을 빌려도 될까요?" }
+      ]},
+      "zh": { "word": "书", "pinyin": "shū", "examples": [
+        { "text": "我在看一本有趣的书。", "pinyin": "Wǒ zài kàn yì běn yǒuqù de shū.", "korean": "저는 재미있는 책을 보고 있어요." },
+        { "text": "我可以借这本书吗?", "pinyin": "Wǒ kěyǐ jiè zhè běn shū ma?", "korean": "이 책을 빌릴 수 있을까요?" }
+      ]}
+    },
+    {
+      "id": 25, "category": "daily", "korean": "편지",
+      "en": { "word": "letter", "ipa": "/ˈlet.ər/", "examples": [
+        { "text": "I wrote a letter to my grandmother.", "korean": "저는 할머니께 편지를 썼어요." },
+        { "text": "Did you receive my letter?", "korean": "제 편지 받았어요?" }
+      ]},
+      "de": { "word": "Brief", "article": "der", "plural": "Briefe", "examples": [
+        { "text": "Ich habe meiner Großmutter einen Brief geschrieben.", "korean": "저는 할머니께 편지를 썼어요." },
+        { "text": "Hast du meinen Brief erhalten?", "korean": "제 편지 받았어요?" }
+      ]},
+      "ja": { "word": "手紙", "reading": "てがみ", "romaji": "tegami", "examples": [
+        { "text": "祖母に手紙を書きました。", "reading": "そぼに てがみを かきました。", "korean": "할머니께 편지를 썼어요." },
+        { "text": "私の手紙を受け取りましたか。", "reading": "わたしの てがみを うけとりましたか。", "korean": "제 편지를 받았어요?" }
+      ]},
+      "zh": { "word": "信", "pinyin": "xìn", "examples": [
+        { "text": "我给奶奶写了一封信。", "pinyin": "Wǒ gěi nǎinai xiěle yì fēng xìn.", "korean": "저는 할머니께 편지를 썼어요." },
+        { "text": "你收到我的信了吗?", "pinyin": "Nǐ shōudào wǒ de xìn le ma?", "korean": "제 편지 받았어요?" }
+      ]}
+    },
+    {
+      "id": 26, "category": "daily", "korean": "전화",
+      "en": { "word": "phone call", "ipa": "/foʊn kɔːl/", "examples": [
+        { "text": "I got a phone call from my boss.", "korean": "상사한테 전화를 받았어요." },
+        { "text": "I'll give you a call later.", "korean": "나중에 전화할게요." }
+      ]},
+      "de": { "word": "Anruf", "article": "der", "plural": "Anrufe", "examples": [
+        { "text": "Ich habe einen Anruf von meinem Chef bekommen.", "korean": "상사한테 전화를 받았어요." },
+        { "text": "Ich rufe dich später an.", "korean": "나중에 전화할게요." }
+      ]},
+      "ja": { "word": "電話", "reading": "でんわ", "romaji": "denwa", "examples": [
+        { "text": "上司から電話がありました。", "reading": "じょうしから でんわが ありました。", "korean": "상사한테 전화가 왔어요." },
+        { "text": "後で電話します。", "reading": "あとで でんわします。", "korean": "나중에 전화할게요." }
+      ]},
+      "zh": { "word": "电话", "pinyin": "diànhuà", "examples": [
+        { "text": "我接到了老板的电话。", "pinyin": "Wǒ jiēdàole lǎobǎn de diànhuà.", "korean": "상사한테서 전화를 받았어요." },
+        { "text": "我晚点给你打电话。", "pinyin": "Wǒ wǎndiǎn gěi nǐ dǎ diànhuà.", "korean": "나중에 전화할게요." }
+      ]}
+    },
+    {
+      "id": 27, "category": "daily", "korean": "쇼핑",
+      "en": { "word": "shopping", "ipa": "/ˈʃɒp.ɪŋ/", "examples": [
+        { "text": "Let's go shopping this weekend.", "korean": "이번 주말에 쇼핑하러 가요." },
+        { "text": "I did some online shopping yesterday.", "korean": "어제 온라인 쇼핑을 좀 했어요." }
+      ]},
+      "de": { "word": "Einkaufen", "article": "das", "plural": "", "examples": [
+        { "text": "Lass uns am Wochenende einkaufen gehen.", "korean": "이번 주말에 쇼핑하러 가요." },
+        { "text": "Ich habe gestern online eingekauft.", "korean": "어제 온라인 쇼핑을 좀 했어요." }
+      ]},
+      "ja": { "word": "買い物", "reading": "かいもの", "romaji": "kaimono", "examples": [
+        { "text": "今週末買い物に行きましょう。", "reading": "こんしゅうまつ かいものに いきましょう。", "korean": "이번 주말에 쇼핑하러 가요." },
+        { "text": "昨日オンラインで買い物をしました。", "reading": "きのう オンラインで かいものを しました。", "korean": "어제 온라인 쇼핑을 했어요." }
+      ]},
+      "zh": { "word": "购物", "pinyin": "gòuwù", "examples": [
+        { "text": "这个周末我们去购物吧。", "pinyin": "Zhège zhōumò wǒmen qù gòuwù ba.", "korean": "이번 주말에 쇼핑하러 가요." },
+        { "text": "昨天我在网上购物了。", "pinyin": "Zuótiān wǒ zài wǎngshàng gòuwù le.", "korean": "어제 온라인 쇼핑을 했어요." }
+      ]}
+    },
+    {
+      "id": 28, "category": "daily", "korean": "옷",
+      "en": { "word": "clothes", "ipa": "/kloʊðz/", "examples": [
+        { "text": "I need to buy new clothes.", "korean": "저는 새 옷을 사야 해요." },
+        { "text": "These clothes are too small for me.", "korean": "이 옷은 저한테 너무 작아요." }
+      ]},
+      "de": { "word": "Kleidung", "article": "die", "plural": "", "examples": [
+        { "text": "Ich muss neue Kleidung kaufen.", "korean": "저는 새 옷을 사야 해요." },
+        { "text": "Diese Kleidung ist zu klein für mich.", "korean": "이 옷은 저한테 너무 작아요." }
+      ]},
+      "ja": { "word": "服", "reading": "ふく", "romaji": "fuku", "examples": [
+        { "text": "新しい服を買わなければなりません。", "reading": "あたらしい ふくを かわなければ なりません。", "korean": "새 옷을 사야 해요." },
+        { "text": "この服は私には小さすぎます。", "reading": "この ふくは わたしには ちいさすぎます。", "korean": "이 옷은 저한테 너무 작아요." }
+      ]},
+      "zh": { "word": "衣服", "pinyin": "yīfu", "examples": [
+        { "text": "我需要买新衣服。", "pinyin": "Wǒ xūyào mǎi xīn yīfu.", "korean": "저는 새 옷을 사야 해요." },
+        { "text": "这件衣服对我太小了。", "pinyin": "Zhè jiàn yīfu duì wǒ tài xiǎo le.", "korean": "이 옷은 저한테 너무 작아요." }
+      ]}
+    },
+    {
+      "id": 29, "category": "daily", "korean": "신발",
+      "en": { "word": "shoes", "ipa": "/ʃuːz/", "examples": [
+        { "text": "These shoes are very comfortable.", "korean": "이 신발은 아주 편해요." },
+        { "text": "I bought new shoes yesterday.", "korean": "저는 어제 새 신발을 샀어요." }
+      ]},
+      "de": { "word": "Schuh", "article": "der", "plural": "Schuhe", "examples": [
+        { "text": "Diese Schuhe sind sehr bequem.", "korean": "이 신발은 아주 편해요." },
+        { "text": "Ich habe gestern neue Schuhe gekauft.", "korean": "저는 어제 새 신발을 샀어요." }
+      ]},
+      "ja": { "word": "靴", "reading": "くつ", "romaji": "kutsu", "examples": [
+        { "text": "この靴はとても楽です。", "reading": "この くつは とても らくです。", "korean": "이 신발은 아주 편해요." },
+        { "text": "昨日新しい靴を買いました。", "reading": "きのう あたらしい くつを かいました。", "korean": "어제 새 신발을 샀어요." }
+      ]},
+      "zh": { "word": "鞋子", "pinyin": "xiézi", "examples": [
+        { "text": "这双鞋子很舒服。", "pinyin": "Zhè shuāng xiézi hěn shūfu.", "korean": "이 신발은 아주 편해요." },
+        { "text": "我昨天买了新鞋子。", "pinyin": "Wǒ zuótiān mǎile xīn xiézi.", "korean": "저는 어제 새 신발을 샀어요." }
+      ]}
+    },
+    {
+      "id": 30, "category": "daily", "korean": "가격",
+      "en": { "word": "price", "ipa": "/praɪs/", "examples": [
+        { "text": "What's the price of this bag?", "korean": "이 가방 가격이 얼마예요?" },
+        { "text": "The price went up again.", "korean": "가격이 또 올랐어요." }
+      ]},
+      "de": { "word": "Preis", "article": "der", "plural": "Preise", "examples": [
+        { "text": "Was ist der Preis für diese Tasche?", "korean": "이 가방 가격이 얼마예요?" },
+        { "text": "Der Preis ist wieder gestiegen.", "korean": "가격이 또 올랐어요." }
+      ]},
+      "ja": { "word": "値段", "reading": "ねだん", "romaji": "nedan", "examples": [
+        { "text": "このバッグの値段はいくらですか。", "reading": "この バッグの ねだんは いくらですか。", "korean": "이 가방 가격이 얼마예요?" },
+        { "text": "値段がまた上がりました。", "reading": "ねだんが また あがりました。", "korean": "가격이 또 올랐어요." }
+      ]},
+      "zh": { "word": "价格", "pinyin": "jiàgé", "examples": [
+        { "text": "这个包的价格是多少?", "pinyin": "Zhège bāo de jiàgé shì duōshao?", "korean": "이 가방 가격이 얼마예요?" },
+        { "text": "价格又涨了。", "pinyin": "Jiàgé yòu zhǎng le.", "korean": "가격이 또 올랐어요." }
+      ]}
+    },
+    {
+      "id": 31, "category": "daily", "korean": "돈",
+      "en": { "word": "money", "ipa": "/ˈmʌn.i/", "examples": [
+        { "text": "I don't have much money right now.", "korean": "지금 저는 돈이 많지 않아요." },
+        { "text": "How much money do you need?", "korean": "돈이 얼마나 필요해요?" }
+      ]},
+      "de": { "word": "Geld", "article": "das", "plural": "", "examples": [
+        { "text": "Ich habe gerade nicht viel Geld.", "korean": "지금 저는 돈이 많지 않아요." },
+        { "text": "Wie viel Geld brauchst du?", "korean": "돈이 얼마나 필요해요?" }
+      ]},
+      "ja": { "word": "お金", "reading": "おかね", "romaji": "okane", "examples": [
+        { "text": "今はお金があまりありません。", "reading": "いまは おかねが あまり ありません。", "korean": "지금은 돈이 많지 않아요." },
+        { "text": "お金はどのくらい必要ですか。", "reading": "おかねは どのくらい ひつようですか。", "korean": "돈이 얼마나 필요해요?" }
+      ]},
+      "zh": { "word": "钱", "pinyin": "qián", "examples": [
+        { "text": "我现在钱不多。", "pinyin": "Wǒ xiànzài qián bù duō.", "korean": "지금 저는 돈이 많지 않아요." },
+        { "text": "你需要多少钱?", "pinyin": "Nǐ xūyào duōshao qián?", "korean": "돈이 얼마나 필요해요?" }
+      ]}
+    },
+    {
+      "id": 32, "category": "daily", "korean": "은행",
+      "en": { "word": "bank", "ipa": "/bæŋk/", "examples": [
+        { "text": "I need to go to the bank today.", "korean": "저는 오늘 은행에 가야 해요." },
+        { "text": "The bank closes at four.", "korean": "은행은 4시에 문을 닫아요." }
+      ]},
+      "de": { "word": "Bank", "article": "die", "plural": "Banken", "examples": [
+        { "text": "Ich muss heute zur Bank gehen.", "korean": "저는 오늘 은행에 가야 해요." },
+        { "text": "Die Bank schließt um vier Uhr.", "korean": "은행은 4시에 문을 닫아요." }
+      ]},
+      "ja": { "word": "銀行", "reading": "ぎんこう", "romaji": "ginkou", "examples": [
+        { "text": "今日は銀行に行かなければなりません。", "reading": "きょうは ぎんこうに いかなければ なりません。", "korean": "오늘은 은행에 가야 해요." },
+        { "text": "銀行は四時に閉まります。", "reading": "ぎんこうは よじに しまります。", "korean": "은행은 4시에 문을 닫아요." }
+      ]},
+      "zh": { "word": "银行", "pinyin": "yínháng", "examples": [
+        { "text": "我今天要去银行。", "pinyin": "Wǒ jīntiān yào qù yínháng.", "korean": "저는 오늘 은행에 가야 해요." },
+        { "text": "银行四点关门。", "pinyin": "Yínháng sì diǎn guānmén.", "korean": "은행은 4시에 문을 닫아요." }
+      ]}
+    },
+    {
+      "id": 33, "category": "daily", "korean": "우체국",
+      "en": { "word": "post office", "ipa": "/poʊst ˈɒf.ɪs/", "examples": [
+        { "text": "I need to send this package at the post office.", "korean": "저는 우체국에서 이 소포를 보내야 해요." },
+        { "text": "Is the post office open on Saturdays?", "korean": "우체국은 토요일에 열어요?" }
+      ]},
+      "de": { "word": "Post", "article": "die", "plural": "", "examples": [
+        { "text": "Ich muss dieses Paket bei der Post abgeben.", "korean": "저는 우체국에서 이 소포를 보내야 해요." },
+        { "text": "Hat die Post samstags geöffnet?", "korean": "우체국은 토요일에 열어요?" }
+      ]},
+      "ja": { "word": "郵便局", "reading": "ゆうびんきょく", "romaji": "yuubinkyoku", "examples": [
+        { "text": "郵便局でこの荷物を送らなければなりません。", "reading": "ゆうびんきょくで この にもつを おくらなければ なりません。", "korean": "우체국에서 이 짐을 보내야 해요." },
+        { "text": "郵便局は土曜日に開いていますか。", "reading": "ゆうびんきょくは どようびに あいていますか。", "korean": "우체국은 토요일에 열어요?" }
+      ]},
+      "zh": { "word": "邮局", "pinyin": "yóujú", "examples": [
+        { "text": "我要在邮局寄这个包裹。", "pinyin": "Wǒ yào zài yóujú jì zhège bāoguǒ.", "korean": "저는 우체국에서 이 소포를 보내야 해요." },
+        { "text": "邮局星期六开门吗?", "pinyin": "Yóujú xīngqīliù kāimén ma?", "korean": "우체국은 토요일에 열어요?" }
+      ]}
+    },
+    {
+      "id": 34, "category": "daily", "korean": "생일",
+      "en": { "word": "birthday", "ipa": "/ˈbɜːθ.deɪ/", "examples": [
+        { "text": "Happy birthday!", "korean": "생일 축하해요!" },
+        { "text": "My birthday is in March.", "korean": "제 생일은 3월이에요." }
+      ]},
+      "de": { "word": "Geburtstag", "article": "der", "plural": "Geburtstage", "examples": [
+        { "text": "Alles Gute zum Geburtstag!", "korean": "생일 축하해요!" },
+        { "text": "Mein Geburtstag ist im März.", "korean": "제 생일은 3월이에요." }
+      ]},
+      "ja": { "word": "誕生日", "reading": "たんじょうび", "romaji": "tanjoubi", "examples": [
+        { "text": "お誕生日おめでとうございます!", "reading": "おたんじょうび おめでとうございます!", "korean": "생일 축하해요!" },
+        { "text": "私の誕生日は三月です。", "reading": "わたしの たんじょうびは さんがつです。", "korean": "제 생일은 3월이에요." }
+      ]},
+      "zh": { "word": "生日", "pinyin": "shēngrì", "examples": [
+        { "text": "生日快乐!", "pinyin": "Shēngrì kuàilè!", "korean": "생일 축하해요!" },
+        { "text": "我的生日是三月。", "pinyin": "Wǒ de shēngrì shì sānyuè.", "korean": "제 생일은 3월이에요." }
+      ]}
+    },
+    {
+      "id": 35, "category": "daily", "korean": "선물",
+      "en": { "word": "gift", "ipa": "/ɡɪft/", "examples": [
+        { "text": "I bought a gift for my friend.", "korean": "저는 친구를 위한 선물을 샀어요." },
+        { "text": "Thank you for the lovely gift.", "korean": "멋진 선물 고마워요." }
+      ]},
+      "de": { "word": "Geschenk", "article": "das", "plural": "Geschenke", "examples": [
+        { "text": "Ich habe ein Geschenk für meinen Freund gekauft.", "korean": "저는 친구를 위한 선물을 샀어요." },
+        { "text": "Danke für das schöne Geschenk.", "korean": "멋진 선물 고마워요." }
+      ]},
+      "ja": { "word": "プレゼント", "reading": "プレゼント", "romaji": "purezento", "examples": [
+        { "text": "友達のためにプレゼントを買いました。", "reading": "ともだちの ために プレゼントを かいました。", "korean": "친구를 위해 선물을 샀어요." },
+        { "text": "素敵なプレゼントをありがとうございます。", "reading": "すてきな プレゼントを ありがとうございます。", "korean": "멋진 선물 고마워요." }
+      ]},
+      "zh": { "word": "礼物", "pinyin": "lǐwù", "examples": [
+        { "text": "我给朋友买了一个礼物。", "pinyin": "Wǒ gěi péngyou mǎile yí gè lǐwù.", "korean": "저는 친구에게 줄 선물을 샀어요." },
+        { "text": "谢谢你的礼物,很漂亮。", "pinyin": "Xièxie nǐ de lǐwù, hěn piàoliang.", "korean": "멋진 선물 고마워요." }
+      ]}
+    },
+    {
+      "id": 36, "category": "daily", "korean": "파티",
+      "en": { "word": "party", "ipa": "/ˈpɑːr.ti/", "examples": [
+        { "text": "We're having a party this Friday.", "korean": "이번 금요일에 파티를 할 거예요." },
+        { "text": "Thanks for inviting me to the party.", "korean": "파티에 초대해줘서 고마워요." }
+      ]},
+      "de": { "word": "Party", "article": "die", "plural": "Partys", "examples": [
+        { "text": "Wir feiern diesen Freitag eine Party.", "korean": "이번 금요일에 파티를 할 거예요." },
+        { "text": "Danke, dass du mich zur Party eingeladen hast.", "korean": "파티에 초대해줘서 고마워요." }
+      ]},
+      "ja": { "word": "パーティー", "reading": "パーティー", "romaji": "paatii", "examples": [
+        { "text": "今週の金曜日にパーティーをします。", "reading": "こんしゅうの きんようびに パーティーを します。", "korean": "이번 금요일에 파티를 해요." },
+        { "text": "パーティーに招待してくれてありがとう。", "reading": "パーティーに しょうたいしてくれて ありがとう。", "korean": "파티에 초대해줘서 고마워요." }
+      ]},
+      "zh": { "word": "派对", "pinyin": "pàiduì", "examples": [
+        { "text": "这个星期五我们要开派对。", "pinyin": "Zhège xīngqīwǔ wǒmen yào kāi pàiduì.", "korean": "이번 금요일에 파티를 열 거예요." },
+        { "text": "谢谢你邀请我参加派对。", "pinyin": "Xièxie nǐ yāoqǐng wǒ cānjiā pàiduì.", "korean": "파티에 초대해줘서 고마워요." }
+      ]}
+    },
+    {
+      "id": 37, "category": "daily", "korean": "주말",
+      "en": { "word": "weekend", "ipa": "/ˈwiːk.end/", "examples": [
+        { "text": "What are you doing this weekend?", "korean": "이번 주말에 뭐 해요?" },
+        { "text": "I usually relax on weekends.", "korean": "저는 보통 주말에 쉬어요." }
+      ]},
+      "de": { "word": "Wochenende", "article": "das", "plural": "Wochenenden", "examples": [
+        { "text": "Was machst du dieses Wochenende?", "korean": "이번 주말에 뭐 해요?" },
+        { "text": "Ich entspanne mich meistens am Wochenende.", "korean": "저는 보통 주말에 쉬어요." }
+      ]},
+      "ja": { "word": "週末", "reading": "しゅうまつ", "romaji": "shuumatsu", "examples": [
+        { "text": "今週末は何をしますか。", "reading": "こんしゅうまつは なにを しますか。", "korean": "이번 주말에 뭐 해요?" },
+        { "text": "私はたいてい週末に休みます。", "reading": "わたしは たいてい しゅうまつに やすみます。", "korean": "저는 보통 주말에 쉬어요." }
+      ]},
+      "zh": { "word": "周末", "pinyin": "zhōumò", "examples": [
+        { "text": "这个周末你要做什么?", "pinyin": "Zhège zhōumò nǐ yào zuò shénme?", "korean": "이번 주말에 뭐 할 거예요?" },
+        { "text": "我周末通常休息。", "pinyin": "Wǒ zhōumò tōngcháng xiūxi.", "korean": "저는 주말에 보통 쉬어요." }
+      ]}
+    },
+    {
+      "id": 38, "category": "daily", "korean": "아침",
+      "en": { "word": "morning", "ipa": "/ˈmɔːr.nɪŋ/", "examples": [
+        { "text": "I go for a walk every morning.", "korean": "저는 매일 아침 산책해요." },
+        { "text": "Good morning! Did you sleep well?", "korean": "좋은 아침이에요! 잘 잤어요?" }
+      ]},
+      "de": { "word": "Morgen", "article": "der", "plural": "Morgen", "examples": [
+        { "text": "Ich mache jeden Morgen einen Spaziergang.", "korean": "저는 매일 아침 산책해요." },
+        { "text": "Guten Morgen! Hast du gut geschlafen?", "korean": "좋은 아침이에요! 잘 잤어요?" }
+      ]},
+      "ja": { "word": "朝", "reading": "あさ", "romaji": "asa", "examples": [
+        { "text": "私は毎朝散歩します。", "reading": "わたしは まいあさ さんぽします。", "korean": "저는 매일 아침 산책해요." },
+        { "text": "おはようございます!よく眠れましたか。", "reading": "おはようございます!よく ねむれましたか。", "korean": "좋은 아침이에요! 잘 잤어요?" }
+      ]},
+      "zh": { "word": "早上", "pinyin": "zǎoshang", "examples": [
+        { "text": "我每天早上散步。", "pinyin": "Wǒ měitiān zǎoshang sànbù.", "korean": "저는 매일 아침 산책해요." },
+        { "text": "早上好!你睡得好吗?", "pinyin": "Zǎoshang hǎo! Nǐ shuì de hǎo ma?", "korean": "좋은 아침이에요! 잘 잤어요?" }
+      ]}
+    },
+    {
+      "id": 39, "category": "daily", "korean": "저녁",
+      "en": { "word": "evening", "ipa": "/ˈiːv.nɪŋ/", "examples": [
+        { "text": "Let's have dinner together this evening.", "korean": "오늘 저녁에 같이 식사해요." },
+        { "text": "I usually read books in the evening.", "korean": "저는 보통 저녁에 책을 읽어요." }
+      ]},
+      "de": { "word": "Abend", "article": "der", "plural": "Abende", "examples": [
+        { "text": "Lass uns heute Abend zusammen essen.", "korean": "오늘 저녁에 같이 식사해요." },
+        { "text": "Ich lese abends normalerweise Bücher.", "korean": "저는 보통 저녁에 책을 읽어요." }
+      ]},
+      "ja": { "word": "夕方", "reading": "ゆうがた", "romaji": "yuugata", "examples": [
+        { "text": "今日の夕方一緒に晩ご飯を食べましょう。", "reading": "きょうの ゆうがた いっしょに ばんごはんを たべましょう。", "korean": "오늘 저녁에 같이 식사해요." },
+        { "text": "私はたいてい夕方に本を読みます。", "reading": "わたしは たいてい ゆうがたに ほんを よみます。", "korean": "저는 보통 저녁에 책을 읽어요." }
+      ]},
+      "zh": { "word": "晚上", "pinyin": "wǎnshang", "examples": [
+        { "text": "今天晚上我们一起吃饭吧。", "pinyin": "Jīntiān wǎnshang wǒmen yìqǐ chīfàn ba.", "korean": "오늘 저녁에 같이 식사해요." },
+        { "text": "我通常晚上看书。", "pinyin": "Wǒ tōngcháng wǎnshang kànshū.", "korean": "저는 보통 저녁에 책을 읽어요." }
+      ]}
+    },
+    {
+      "id": 40, "category": "daily", "korean": "잠",
+      "en": { "word": "sleep", "ipa": "/sliːp/", "examples": [
+        { "text": "I need more sleep.", "korean": "저는 잠이 더 필요해요." },
+        { "text": "I didn't sleep well last night.", "korean": "어젯밤에 잠을 잘 못 잤어요." }
+      ]},
+      "de": { "word": "Schlaf", "article": "der", "plural": "", "examples": [
+        { "text": "Ich brauche mehr Schlaf.", "korean": "저는 잠이 더 필요해요." },
+        { "text": "Ich habe letzte Nacht schlecht geschlafen.", "korean": "어젯밤에 잠을 잘 못 잤어요." }
+      ]},
+      "ja": { "word": "睡眠", "reading": "すいみん", "romaji": "suimin", "examples": [
+        { "text": "もっと睡眠が必要です。", "reading": "もっと すいみんが ひつようです。", "korean": "잠이 더 필요해요." },
+        { "text": "昨夜はよく眠れませんでした。", "reading": "さくやは よく ねむれませんでした。", "korean": "어젯밤에는 잠을 잘 못 잤어요." }
+      ]},
+      "zh": { "word": "睡眠", "pinyin": "shuìmián", "examples": [
+        { "text": "我需要更多睡眠。", "pinyin": "Wǒ xūyào gèng duō shuìmián.", "korean": "저는 잠이 더 필요해요." },
+        { "text": "昨晚我睡得不好。", "pinyin": "Zuówǎn wǒ shuì de bù hǎo.", "korean": "어젯밤에 잠을 잘 못 잤어요." }
+      ]}
+    },
+    {
+      "id": 41, "category": "daily", "korean": "꿈",
+      "en": { "word": "dream", "ipa": "/driːm/", "examples": [
+        { "text": "I had a strange dream last night.", "korean": "어젯밤에 이상한 꿈을 꿨어요." },
+        { "text": "My dream is to travel around the world.", "korean": "제 꿈은 세계 여행을 하는 거예요." }
+      ]},
+      "de": { "word": "Traum", "article": "der", "plural": "Träume", "examples": [
+        { "text": "Ich hatte letzte Nacht einen seltsamen Traum.", "korean": "어젯밤에 이상한 꿈을 꿨어요." },
+        { "text": "Mein Traum ist, um die Welt zu reisen.", "korean": "제 꿈은 세계 여행을 하는 거예요." }
+      ]},
+      "ja": { "word": "夢", "reading": "ゆめ", "romaji": "yume", "examples": [
+        { "text": "昨夜変な夢を見ました。", "reading": "さくや へんな ゆめを みました。", "korean": "어젯밤에 이상한 꿈을 꿨어요." },
+        { "text": "私の夢は世界を旅行することです。", "reading": "わたしの ゆめは せかいを りょこうすることです。", "korean": "제 꿈은 세계 여행을 하는 거예요." }
+      ]},
+      "zh": { "word": "梦", "pinyin": "mèng", "examples": [
+        { "text": "昨晚我做了一个奇怪的梦。", "pinyin": "Zuówǎn wǒ zuòle yí gè qíguài de mèng.", "korean": "어젯밤에 이상한 꿈을 꿨어요." },
+        { "text": "我的梦想是环游世界。", "pinyin": "Wǒ de mèngxiǎng shì huányóu shìjiè.", "korean": "제 꿈은 세계 여행을 하는 거예요." }
+      ]}
+    },
+    {
+      "id": 42, "category": "daily", "korean": "건강",
+      "en": { "word": "health", "ipa": "/helθ/", "examples": [
+        { "text": "Health is more important than money.", "korean": "건강이 돈보다 중요해요." },
+        { "text": "Take care of your health.", "korean": "건강 조심하세요." }
+      ]},
+      "de": { "word": "Gesundheit", "article": "die", "plural": "", "examples": [
+        { "text": "Gesundheit ist wichtiger als Geld.", "korean": "건강이 돈보다 중요해요." },
+        { "text": "Achte auf deine Gesundheit.", "korean": "건강 조심하세요." }
+      ]},
+      "ja": { "word": "健康", "reading": "けんこう", "romaji": "kenkou", "examples": [
+        { "text": "健康はお金より大切です。", "reading": "けんこうは おかねより たいせつです。", "korean": "건강이 돈보다 중요해요." },
+        { "text": "健康に気をつけてください。", "reading": "けんこうに きをつけて ください。", "korean": "건강 조심하세요." }
+      ]},
+      "zh": { "word": "健康", "pinyin": "jiànkāng", "examples": [
+        { "text": "健康比钱更重要。", "pinyin": "Jiànkāng bǐ qián gèng zhòngyào.", "korean": "건강이 돈보다 중요해요." },
+        { "text": "请注意你的健康。", "pinyin": "Qǐng zhùyì nǐ de jiànkāng.", "korean": "건강 조심하세요." }
+      ]}
+    },
+    {
+      "id": 43, "category": "daily", "korean": "감기",
+      "en": { "word": "cold", "ipa": "/koʊld/", "examples": [
+        { "text": "I have a bad cold.", "korean": "저는 감기가 심하게 걸렸어요." },
+        { "text": "Drink warm water when you have a cold.", "korean": "감기에 걸리면 따뜻한 물을 마셔요." }
+      ]},
+      "de": { "word": "Erkältung", "article": "die", "plural": "Erkältungen", "examples": [
+        { "text": "Ich habe eine schlimme Erkältung.", "korean": "저는 감기가 심하게 걸렸어요." },
+        { "text": "Trink warmes Wasser, wenn du eine Erkältung hast.", "korean": "감기에 걸리면 따뜻한 물을 마셔요." }
+      ]},
+      "ja": { "word": "風邪", "reading": "かぜ", "romaji": "kaze", "examples": [
+        { "text": "ひどい風邪をひきました。", "reading": "ひどい かぜを ひきました。", "korean": "심한 감기에 걸렸어요." },
+        { "text": "風邪をひいたら温かい水を飲んでください。", "reading": "かぜを ひいたら あたたかい みずを のんで ください。", "korean": "감기에 걸리면 따뜻한 물을 마셔요." }
+      ]},
+      "zh": { "word": "感冒", "pinyin": "gǎnmào", "examples": [
+        { "text": "我感冒很严重。", "pinyin": "Wǒ gǎnmào hěn yánzhòng.", "korean": "저는 감기가 심하게 걸렸어요." },
+        { "text": "感冒的时候要多喝温水。", "pinyin": "Gǎnmào de shíhou yào duō hē wēnshuǐ.", "korean": "감기에 걸리면 따뜻한 물을 많이 마셔야 해요." }
+      ]}
+    },
+    {
+      "id": 44, "category": "daily", "korean": "약",
+      "en": { "word": "medicine", "ipa": "/ˈmed.ɪ.sən/", "examples": [
+        { "text": "Did you take your medicine?", "korean": "약 먹었어요?" },
+        { "text": "This medicine helps with headaches.", "korean": "이 약은 두통에 도움이 돼요." }
+      ]},
+      "de": { "word": "Medikament", "article": "das", "plural": "Medikamente", "examples": [
+        { "text": "Hast du dein Medikament genommen?", "korean": "약 먹었어요?" },
+        { "text": "Dieses Medikament hilft gegen Kopfschmerzen.", "korean": "이 약은 두통에 도움이 돼요." }
+      ]},
+      "ja": { "word": "薬", "reading": "くすり", "romaji": "kusuri", "examples": [
+        { "text": "薬を飲みましたか。", "reading": "くすりを のみましたか。", "korean": "약 먹었어요?" },
+        { "text": "この薬は頭痛に効きます。", "reading": "この くすりは ずつうに ききます。", "korean": "이 약은 두통에 효과가 있어요." }
+      ]},
+      "zh": { "word": "药", "pinyin": "yào", "examples": [
+        { "text": "你吃药了吗?", "pinyin": "Nǐ chī yào le ma?", "korean": "약 먹었어요?" },
+        { "text": "这个药对头痛有效。", "pinyin": "Zhège yào duì tóutòng yǒuxiào.", "korean": "이 약은 두통에 효과가 있어요." }
+      ]}
+    },
+    {
+      "id": 45, "category": "daily", "korean": "의사",
+      "en": { "word": "doctor", "ipa": "/ˈdɒk.tər/", "examples": [
+        { "text": "I need to see a doctor.", "korean": "저는 의사를 만나야 해요." },
+        { "text": "The doctor said I need more rest.", "korean": "의사가 더 쉬어야 한다고 했어요." }
+      ]},
+      "de": { "word": "Arzt", "article": "der", "plural": "Ärzte", "examples": [
+        { "text": "Ich muss einen Arzt aufsuchen.", "korean": "저는 의사를 만나야 해요." },
+        { "text": "Der Arzt sagte, ich brauche mehr Ruhe.", "korean": "의사가 더 쉬어야 한다고 했어요." }
+      ]},
+      "ja": { "word": "医者", "reading": "いしゃ", "romaji": "isha", "examples": [
+        { "text": "医者に会わなければなりません。", "reading": "いしゃに あわなければ なりません。", "korean": "의사를 만나야 해요." },
+        { "text": "医者はもっと休む必要があると言いました。", "reading": "いしゃは もっと やすむ ひつようが あると いいました。", "korean": "의사가 더 쉬어야 한다고 했어요." }
+      ]},
+      "zh": { "word": "医生", "pinyin": "yīshēng", "examples": [
+        { "text": "我需要去看医生。", "pinyin": "Wǒ xūyào qù kàn yīshēng.", "korean": "저는 의사를 만나러 가야 해요." },
+        { "text": "医生说我需要多休息。", "pinyin": "Yīshēng shuō wǒ xūyào duō xiūxi.", "korean": "의사가 더 쉬어야 한다고 했어요." }
+      ]}
+    },
+    {
+      "id": 46, "category": "daily", "korean": "간호사",
+      "en": { "word": "nurse", "ipa": "/nɜːrs/", "examples": [
+        { "text": "The nurse checked my temperature.", "korean": "간호사가 제 체온을 확인했어요." },
+        { "text": "She has worked as a nurse for ten years.", "korean": "그녀는 10년 동안 간호사로 일했어요." }
+      ]},
+      "de": { "word": "Krankenschwester", "article": "die", "plural": "Krankenschwestern", "examples": [
+        { "text": "Die Krankenschwester hat meine Temperatur gemessen.", "korean": "간호사가 제 체온을 확인했어요." },
+        { "text": "Sie arbeitet seit zehn Jahren als Krankenschwester.", "korean": "그녀는 10년 동안 간호사로 일했어요." }
+      ]},
+      "ja": { "word": "看護師", "reading": "かんごし", "romaji": "kangoshi", "examples": [
+        { "text": "看護師が私の体温を測りました。", "reading": "かんごしが わたしの たいおんを はかりました。", "korean": "간호사가 제 체온을 측정했어요." },
+        { "text": "彼女は十年間看護師として働いています。", "reading": "かのじょは じゅうねんかん かんごしとして はたらいています。", "korean": "그녀는 10년 동안 간호사로 일하고 있어요." }
+      ]},
+      "zh": { "word": "护士", "pinyin": "hùshi", "examples": [
+        { "text": "护士给我测了体温。", "pinyin": "Hùshi gěi wǒ cèle tǐwēn.", "korean": "간호사가 제 체온을 측정했어요." },
+        { "text": "她当了十年护士。", "pinyin": "Tā dāngle shí nián hùshi.", "korean": "그녀는 10년 동안 간호사로 일했어요." }
+      ]}
+    },
+    {
+      "id": 47, "category": "daily", "korean": "사진",
+      "en": { "word": "photo", "ipa": "/ˈfoʊ.toʊ/", "examples": [
+        { "text": "Can you take a photo of us?", "korean": "저희 사진 찍어 주실 수 있어요?" },
+        { "text": "I love looking at old photos.", "korean": "저는 오래된 사진 보는 걸 좋아해요." }
+      ]},
+      "de": { "word": "Foto", "article": "das", "plural": "Fotos", "examples": [
+        { "text": "Kannst du ein Foto von uns machen?", "korean": "저희 사진 찍어 주실 수 있어요?" },
+        { "text": "Ich mag es, alte Fotos anzusehen.", "korean": "저는 오래된 사진 보는 걸 좋아해요." }
+      ]},
+      "ja": { "word": "写真", "reading": "しゃしん", "romaji": "shashin", "examples": [
+        { "text": "私たちの写真を撮ってもらえますか。", "reading": "わたしたちの しゃしんを とって もらえますか。", "korean": "저희 사진 찍어 주실 수 있어요?" },
+        { "text": "古い写真を見るのが好きです。", "reading": "ふるい しゃしんを みるのが すきです。", "korean": "오래된 사진 보는 걸 좋아해요." }
+      ]},
+      "zh": { "word": "照片", "pinyin": "zhàopiàn", "examples": [
+        { "text": "你能帮我们拍张照片吗?", "pinyin": "Nǐ néng bāng wǒmen pāi zhāng zhàopiàn ma?", "korean": "저희 사진 찍어 주실 수 있어요?" },
+        { "text": "我喜欢看老照片。", "pinyin": "Wǒ xǐhuan kàn lǎo zhàopiàn.", "korean": "저는 오래된 사진 보는 걸 좋아해요." }
+      ]}
+    },
+    {
+      "id": 48, "category": "daily", "korean": "카메라",
+      "en": { "word": "camera", "ipa": "/ˈkæm.rə/", "examples": [
+        { "text": "I bought a new camera.", "korean": "저는 새 카메라를 샀어요." },
+        { "text": "This camera takes great photos.", "korean": "이 카메라는 사진이 잘 나와요." }
+      ]},
+      "de": { "word": "Kamera", "article": "die", "plural": "Kameras", "examples": [
+        { "text": "Ich habe eine neue Kamera gekauft.", "korean": "저는 새 카메라를 샀어요." },
+        { "text": "Diese Kamera macht tolle Fotos.", "korean": "이 카메라는 사진이 잘 나와요." }
+      ]},
+      "ja": { "word": "カメラ", "reading": "カメラ", "romaji": "kamera", "examples": [
+        { "text": "新しいカメラを買いました。", "reading": "あたらしい カメラを かいました。", "korean": "새 카메라를 샀어요." },
+        { "text": "このカメラはきれいに撮れます。", "reading": "この カメラは きれいに とれます。", "korean": "이 카메라는 사진이 예쁘게 찍혀요." }
+      ]},
+      "zh": { "word": "相机", "pinyin": "xiàngjī", "examples": [
+        { "text": "我买了一个新相机。", "pinyin": "Wǒ mǎile yí gè xīn xiàngjī.", "korean": "저는 새 카메라를 샀어요." },
+        { "text": "这个相机拍得很好。", "pinyin": "Zhège xiàngjī pāi de hěn hǎo.", "korean": "이 카메라는 사진이 잘 나와요." }
+      ]}
+    },
+    {
+      "id": 49, "category": "daily", "korean": "거리",
+      "en": { "word": "street", "ipa": "/striːt/", "examples": [
+        { "text": "There's a nice cafe on this street.", "korean": "이 거리에 멋진 카페가 있어요." },
+        { "text": "Be careful crossing the street.", "korean": "길 건널 때 조심하세요." }
+      ]},
+      "de": { "word": "Straße", "article": "die", "plural": "Straßen", "examples": [
+        { "text": "In dieser Straße gibt es ein schönes Café.", "korean": "이 거리에 멋진 카페가 있어요." },
+        { "text": "Sei vorsichtig beim Überqueren der Straße.", "korean": "길 건널 때 조심하세요." }
+      ]},
+      "ja": { "word": "通り", "reading": "とおり", "romaji": "toori", "examples": [
+        { "text": "この通りにいいカフェがあります。", "reading": "この とおりに いい カフェが あります。", "korean": "이 거리에 좋은 카페가 있어요." },
+        { "text": "道を渡るときは気をつけてください。", "reading": "みちを わたるときは きをつけて ください。", "korean": "길 건널 때 조심하세요." }
+      ]},
+      "zh": { "word": "街", "pinyin": "jiē", "examples": [
+        { "text": "这条街上有一家不错的咖啡馆。", "pinyin": "Zhè tiáo jiē shàng yǒu yì jiā búcuò de kāfēiguǎn.", "korean": "이 거리에 좋은 카페가 있어요." },
+        { "text": "过街的时候要小心。", "pinyin": "Guò jiē de shíhou yào xiǎoxīn.", "korean": "길 건널 때 조심하세요." }
+      ]}
+    },
+    {
+      "id": 50, "category": "daily", "korean": "공원",
+      "en": { "word": "park", "ipa": "/pɑːrk/", "examples": [
+        { "text": "We often walk in the park.", "korean": "우리는 자주 공원에서 산책해요." },
+        { "text": "There's a nice park near my house.", "korean": "저희 집 근처에 좋은 공원이 있어요." }
+      ]},
+      "de": { "word": "Park", "article": "der", "plural": "Parks", "examples": [
+        { "text": "Wir gehen oft im Park spazieren.", "korean": "우리는 자주 공원에서 산책해요." },
+        { "text": "In der Nähe meines Hauses gibt es einen schönen Park.", "korean": "저희 집 근처에 좋은 공원이 있어요." }
+      ]},
+      "ja": { "word": "公園", "reading": "こうえん", "romaji": "kouen", "examples": [
+        { "text": "私たちはよく公園を散歩します。", "reading": "わたしたちは よく こうえんを さんぽします。", "korean": "우리는 자주 공원에서 산책해요." },
+        { "text": "私の家の近くにいい公園があります。", "reading": "わたしの いえの ちかくに いい こうえんが あります。", "korean": "저희 집 근처에 좋은 공원이 있어요." }
+      ]},
+      "zh": { "word": "公园", "pinyin": "gōngyuán", "examples": [
+        { "text": "我们经常在公园散步。", "pinyin": "Wǒmen jīngcháng zài gōngyuán sànbù.", "korean": "우리는 자주 공원에서 산책해요." },
+        { "text": "我家附近有一个很好的公园。", "pinyin": "Wǒ jiā fùjìn yǒu yí gè hěn hǎo de gōngyuán.", "korean": "저희 집 근처에 좋은 공원이 있어요." }
+      ]}
+    },
+    {
+      "id": 51, "category": "daily", "korean": "바다",
+      "en": { "word": "sea", "ipa": "/siː/", "examples": [
+        { "text": "I want to see the sea this summer.", "korean": "이번 여름에 바다를 보러 가고 싶어요." },
+        { "text": "The sea was very calm today.", "korean": "오늘 바다가 아주 잔잔했어요." }
+      ]},
+      "de": { "word": "Meer", "article": "das", "plural": "Meere", "examples": [
+        { "text": "Ich möchte diesen Sommer das Meer sehen.", "korean": "이번 여름에 바다를 보고 싶어요." },
+        { "text": "Das Meer war heute sehr ruhig.", "korean": "오늘 바다가 아주 잔잔했어요." }
+      ]},
+      "ja": { "word": "海", "reading": "うみ", "romaji": "umi", "examples": [
+        { "text": "今年の夏は海を見に行きたいです。", "reading": "こんねんの なつは うみを みに いきたいです。", "korean": "이번 여름에는 바다를 보러 가고 싶어요." },
+        { "text": "今日は海がとても静かでした。", "reading": "きょうは うみが とても しずかでした。", "korean": "오늘은 바다가 아주 잔잔했어요." }
+      ]},
+      "zh": { "word": "海", "pinyin": "hǎi", "examples": [
+        { "text": "今年夏天我想去看海。", "pinyin": "Jīnnián xiàtiān wǒ xiǎng qù kàn hǎi.", "korean": "올해 여름에 바다를 보러 가고 싶어요." },
+        { "text": "今天海很平静。", "pinyin": "Jīntiān hǎi hěn píngjìng.", "korean": "오늘 바다가 아주 잔잔했어요." }
+      ]}
+    },
+    {
+      "id": 52, "category": "daily", "korean": "산",
+      "en": { "word": "mountain", "ipa": "/ˈmaʊn.tən/", "examples": [
+        { "text": "We climbed the mountain last weekend.", "korean": "저희는 지난 주말에 산에 올랐어요." },
+        { "text": "The view from the mountain was amazing.", "korean": "산에서 본 풍경이 정말 멋졌어요." }
+      ]},
+      "de": { "word": "Berg", "article": "der", "plural": "Berge", "examples": [
+        { "text": "Wir sind letztes Wochenende auf den Berg gestiegen.", "korean": "저희는 지난 주말에 산에 올랐어요." },
+        { "text": "Die Aussicht vom Berg war fantastisch.", "korean": "산에서 본 풍경이 정말 멋졌어요." }
+      ]},
+      "ja": { "word": "山", "reading": "やま", "romaji": "yama", "examples": [
+        { "text": "私たちは先週末山に登りました。", "reading": "わたしたちは せんしゅうまつ やまに のぼりました。", "korean": "저희는 지난 주말에 산에 올랐어요." },
+        { "text": "山からの景色はとても素晴らしかったです。", "reading": "やまからの けしきは とても すばらしかったです。", "korean": "산에서 본 풍경이 정말 멋졌어요." }
+      ]},
+      "zh": { "word": "山", "pinyin": "shān", "examples": [
+        { "text": "我们上周末爬了山。", "pinyin": "Wǒmen shàng zhōumò pále shān.", "korean": "저희는 지난 주말에 산에 올랐어요." },
+        { "text": "山上的风景非常美。", "pinyin": "Shānshàng de fēngjǐng fēicháng měi.", "korean": "산 위의 풍경이 정말 아름다웠어요." }
+      ]}
+    },
+    {
+      "id": 53, "category": "daily", "korean": "계절",
+      "en": { "word": "season", "ipa": "/ˈsiː.zən/", "examples": [
+        { "text": "Which season do you like the most?", "korean": "어느 계절을 가장 좋아해요?" },
+        { "text": "Autumn is my favorite season.", "korean": "가을은 제가 가장 좋아하는 계절이에요." }
+      ]},
+      "de": { "word": "Jahreszeit", "article": "die", "plural": "Jahreszeiten", "examples": [
+        { "text": "Welche Jahreszeit magst du am meisten?", "korean": "어느 계절을 가장 좋아해요?" },
+        { "text": "Der Herbst ist meine liebste Jahreszeit.", "korean": "가을은 제가 가장 좋아하는 계절이에요." }
+      ]},
+      "ja": { "word": "季節", "reading": "きせつ", "romaji": "kisetsu", "examples": [
+        { "text": "どの季節が一番好きですか。", "reading": "どの きせつが いちばん すきですか。", "korean": "어느 계절을 가장 좋아해요?" },
+        { "text": "秋は私が一番好きな季節です。", "reading": "あきは わたしが いちばん すきな きせつです。", "korean": "가을은 제가 가장 좋아하는 계절이에요." }
+      ]},
+      "zh": { "word": "季节", "pinyin": "jìjié", "examples": [
+        { "text": "你最喜欢哪个季节?", "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?", "korean": "어느 계절을 가장 좋아해요?" },
+        { "text": "秋天是我最喜欢的季节。", "pinyin": "Qiūtiān shì wǒ zuì xǐhuan de jìjié.", "korean": "가을은 제가 가장 좋아하는 계절이에요." }
+      ]}
+    },
+    {
+      "id": 54, "category": "daily", "korean": "겨울",
+      "en": { "word": "winter", "ipa": "/ˈwɪn.tər/", "examples": [
+        { "text": "It snows a lot in winter here.", "korean": "여기는 겨울에 눈이 많이 와요." },
+        { "text": "I love drinking hot tea in winter.", "korean": "저는 겨울에 따뜻한 차 마시는 걸 좋아해요." }
+      ]},
+      "de": { "word": "Winter", "article": "der", "plural": "Winter", "examples": [
+        { "text": "Hier schneit es im Winter viel.", "korean": "여기는 겨울에 눈이 많이 와요." },
+        { "text": "Ich liebe es, im Winter heißen Tee zu trinken.", "korean": "저는 겨울에 따뜻한 차 마시는 걸 좋아해요." }
+      ]},
+      "ja": { "word": "冬", "reading": "ふゆ", "romaji": "fuyu", "examples": [
+        { "text": "ここは冬にたくさん雪が降ります。", "reading": "ここは ふゆに たくさん ゆきが ふります。", "korean": "여기는 겨울에 눈이 많이 내려요." },
+        { "text": "冬に温かいお茶を飲むのが好きです。", "reading": "ふゆに あたたかい おちゃを のむのが すきです。", "korean": "겨울에 따뜻한 차 마시는 걸 좋아해요." }
+      ]},
+      "zh": { "word": "冬天", "pinyin": "dōngtiān", "examples": [
+        { "text": "这里冬天下很多雪。", "pinyin": "Zhèlǐ dōngtiān xià hěn duō xuě.", "korean": "여기는 겨울에 눈이 많이 내려요." },
+        { "text": "我喜欢冬天喝热茶。", "pinyin": "Wǒ xǐhuan dōngtiān hē rè chá.", "korean": "저는 겨울에 따뜻한 차 마시는 걸 좋아해요." }
+      ]}
+    },
+    {
+      "id": 55, "category": "daily", "korean": "여름",
+      "en": { "word": "summer", "ipa": "/ˈsʌm.ər/", "examples": [
+        { "text": "Summer in Korea is very hot and humid.", "korean": "한국의 여름은 아주 덥고 습해요." },
+        { "text": "We go to the beach every summer.", "korean": "우리는 매년 여름마다 해변에 가요." }
+      ]},
+      "de": { "word": "Sommer", "article": "der", "plural": "Sommer", "examples": [
+        { "text": "Der Sommer in Korea ist sehr heiß und feucht.", "korean": "한국의 여름은 아주 덥고 습해요." },
+        { "text": "Wir gehen jeden Sommer an den Strand.", "korean": "우리는 매년 여름마다 해변에 가요." }
+      ]},
+      "ja": { "word": "夏", "reading": "なつ", "romaji": "natsu", "examples": [
+        { "text": "韓国の夏はとても暑くて湿気が多いです。", "reading": "かんこくの なつは とても あつくて しっきが おおいです。", "korean": "한국의 여름은 아주 덥고 습기가 많아요." },
+        { "text": "私たちは毎年夏にビーチに行きます。", "reading": "わたしたちは まいとし なつに ビーチに いきます。", "korean": "우리는 매년 여름마다 해변에 가요." }
+      ]},
+      "zh": { "word": "夏天", "pinyin": "xiàtiān", "examples": [
+        { "text": "韩国的夏天又热又湿。", "pinyin": "Hánguó de xiàtiān yòu rè yòu shī.", "korean": "한국의 여름은 덥고 습해요." },
+        { "text": "我们每年夏天都去海边。", "pinyin": "Wǒmen měinián xiàtiān dōu qù hǎibiān.", "korean": "우리는 매년 여름마다 해변에 가요." }
+      ]}
+    },
+    {
+      "id": 56, "category": "daily", "korean": "우산",
+      "en": { "word": "umbrella", "ipa": "/ʌmˈbrel.ə/", "examples": [
+        { "text": "Did you bring your umbrella?", "korean": "우산 가져왔어요?" },
+        { "text": "I forgot my umbrella at home.", "korean": "저는 집에 우산을 두고 왔어요." }
+      ]},
+      "de": { "word": "Regenschirm", "article": "der", "plural": "Regenschirme", "examples": [
+        { "text": "Hast du deinen Regenschirm mitgebracht?", "korean": "우산 가져왔어요?" },
+        { "text": "Ich habe meinen Regenschirm zu Hause vergessen.", "korean": "저는 집에 우산을 두고 왔어요." }
+      ]},
+      "ja": { "word": "傘", "reading": "かさ", "romaji": "kasa", "examples": [
+        { "text": "傘を持ってきましたか。", "reading": "かさを もってきましたか。", "korean": "우산 가져왔어요?" },
+        { "text": "家に傘を忘れてしまいました。", "reading": "いえに かさを わすれてしまいました。", "korean": "집에 우산을 두고 왔어요." }
+      ]},
+      "zh": { "word": "雨伞", "pinyin": "yǔsǎn", "examples": [
+        { "text": "你带雨伞了吗?", "pinyin": "Nǐ dài yǔsǎn le ma?", "korean": "우산 가져왔어요?" },
+        { "text": "我把雨伞忘在家里了。", "pinyin": "Wǒ bǎ yǔsǎn wàng zài jiālǐ le.", "korean": "저는 집에 우산을 두고 왔어요." }
+      ]}
+    },
+    {
+      "id": 57, "category": "daily", "korean": "길",
+      "en": { "word": "way", "ipa": "/weɪ/", "examples": [
+        { "text": "Could you show me the way to the station?", "korean": "역까지 가는 길을 알려주실 수 있어요?" },
+        { "text": "I lost my way in the city.", "korean": "저는 도시에서 길을 잃었어요." }
+      ]},
+      "de": { "word": "Weg", "article": "der", "plural": "Wege", "examples": [
+        { "text": "Könnten Sie mir den Weg zum Bahnhof zeigen?", "korean": "역까지 가는 길을 알려주실 수 있어요?" },
+        { "text": "Ich habe mich in der Stadt verlaufen.", "korean": "저는 도시에서 길을 잃었어요." }
+      ]},
+      "ja": { "word": "道", "reading": "みち", "romaji": "michi", "examples": [
+        { "text": "駅までの道を教えてもらえますか。", "reading": "えきまでの みちを おしえて もらえますか。", "korean": "역까지 가는 길을 알려주실 수 있어요?" },
+        { "text": "街で道に迷いました。", "reading": "まちで みちに まよいました。", "korean": "도시에서 길을 잃었어요." }
+      ]},
+      "zh": { "word": "路", "pinyin": "lù", "examples": [
+        { "text": "你能告诉我去车站的路吗?", "pinyin": "Nǐ néng gàosu wǒ qù chēzhàn de lù ma?", "korean": "역까지 가는 길을 알려주실 수 있어요?" },
+        { "text": "我在城市里迷路了。", "pinyin": "Wǒ zài chéngshì lǐ mílù le.", "korean": "저는 도시에서 길을 잃었어요." }
+      ]}
+    },
+    {
+      "id": 58, "category": "daily", "korean": "이웃",
+      "en": { "word": "neighbor", "ipa": "/ˈneɪ.bər/", "examples": [
+        { "text": "My neighbor is very kind.", "korean": "저희 이웃은 아주 친절해요." },
+        { "text": "I met my new neighbor yesterday.", "korean": "저는 어제 새 이웃을 만났어요." }
+      ]},
+      "de": { "word": "Nachbar", "article": "der", "plural": "Nachbarn", "examples": [
+        { "text": "Mein Nachbar ist sehr freundlich.", "korean": "저희 이웃은 아주 친절해요." },
+        { "text": "Ich habe gestern meinen neuen Nachbarn getroffen.", "korean": "저는 어제 새 이웃을 만났어요." }
+      ]},
+      "ja": { "word": "お隣さん", "reading": "おとなりさん", "romaji": "otonarisan", "examples": [
+        { "text": "私のお隣さんはとても親切です。", "reading": "わたしの おとなりさんは とても しんせつです。", "korean": "저희 이웃은 아주 친절해요." },
+        { "text": "昨日新しいお隣さんに会いました。", "reading": "きのう あたらしい おとなりさんに あいました。", "korean": "어제 새 이웃을 만났어요." }
+      ]},
+      "zh": { "word": "邻居", "pinyin": "línjū", "examples": [
+        { "text": "我的邻居很友好。", "pinyin": "Wǒ de línjū hěn yǒuhǎo.", "korean": "저희 이웃은 아주 친절해요." },
+        { "text": "我昨天认识了新邻居。", "pinyin": "Wǒ zuótiān rènshile xīn línjū.", "korean": "저는 어제 새 이웃을 알게 됐어요." }
+      ]}
+    },
+    {
+      "id": 59, "category": "daily", "korean": "지갑",
+      "en": { "word": "wallet", "ipa": "/ˈwɒl.ɪt/", "examples": [
+        { "text": "I think I lost my wallet.", "korean": "저 지갑을 잃어버린 것 같아요." },
+        { "text": "My wallet is in my bag.", "korean": "제 지갑은 가방 안에 있어요." }
+      ]},
+      "de": { "word": "Geldbörse", "article": "die", "plural": "Geldbörsen", "examples": [
+        { "text": "Ich glaube, ich habe meine Geldbörse verloren.", "korean": "저 지갑을 잃어버린 것 같아요." },
+        { "text": "Meine Geldbörse ist in meiner Tasche.", "korean": "제 지갑은 가방 안에 있어요." }
+      ]},
+      "ja": { "word": "財布", "reading": "さいふ", "romaji": "saifu", "examples": [
+        { "text": "財布をなくしたと思います。", "reading": "さいふを なくした と おもいます。", "korean": "지갑을 잃어버린 것 같아요." },
+        { "text": "私の財布はバッグの中にあります。", "reading": "わたしの さいふは バッグの なかに あります。", "korean": "제 지갑은 가방 안에 있어요." }
+      ]},
+      "zh": { "word": "钱包", "pinyin": "qiánbāo", "examples": [
+        { "text": "我好像把钱包丢了。", "pinyin": "Wǒ hǎoxiàng bǎ qiánbāo diū le.", "korean": "저 지갑을 잃어버린 것 같아요." },
+        { "text": "我的钱包在包里。", "pinyin": "Wǒ de qiánbāo zài bāo lǐ.", "korean": "제 지갑은 가방 안에 있어요." }
+      ]}
+    },
+    {
+      "id": 60, "category": "daily", "korean": "안경",
+      "en": { "word": "glasses", "ipa": "/ˈɡlæs.ɪz/", "examples": [
+        { "text": "I can't see without my glasses.", "korean": "저는 안경 없이 잘 안 보여요." },
+        { "text": "These glasses suit you well.", "korean": "이 안경이 당신한테 잘 어울려요." }
+      ]},
+      "de": { "word": "Brille", "article": "die", "plural": "Brillen", "examples": [
+        { "text": "Ohne meine Brille kann ich nicht gut sehen.", "korean": "저는 안경 없이 잘 안 보여요." },
+        { "text": "Diese Brille passt gut zu dir.", "korean": "이 안경이 당신한테 잘 어울려요." }
+      ]},
+      "ja": { "word": "眼鏡", "reading": "めがね", "romaji": "megane", "examples": [
+        { "text": "眼鏡がないと、よく見えません。", "reading": "めがねが ないと、よく みえません。", "korean": "안경이 없으면 잘 안 보여요." },
+        { "text": "その眼鏡はあなたによく似合います。", "reading": "その めがねは あなたに よく にあいます。", "korean": "그 안경이 당신한테 잘 어울려요." }
+      ]},
+      "zh": { "word": "眼镜", "pinyin": "yǎnjìng", "examples": [
+        { "text": "没有眼镜我看不清楚。", "pinyin": "Méiyǒu yǎnjìng wǒ kàn bu qīngchu.", "korean": "안경이 없으면 잘 안 보여요." },
+        { "text": "这副眼镜很适合你。", "pinyin": "Zhè fù yǎnjìng hěn shìhé nǐ.", "korean": "이 안경이 당신한테 잘 어울려요." }
+      ]}
+    },
+    {
+      "id": 61, "category": "business", "korean": "회의",
+      "en": { "word": "meeting", "ipa": "/ˈmiː.tɪŋ/", "examples": [
+        { "text": "Let's schedule the meeting for Monday morning.", "korean": "회의를 월요일 오전으로 잡아요." },
+        { "text": "The meeting ran longer than expected.", "korean": "회의가 예상보다 길어졌어요." }
+      ]},
+      "de": { "word": "Besprechung", "article": "die", "plural": "Besprechungen", "examples": [
+        { "text": "Lass uns die Besprechung für Montagmorgen planen.", "korean": "회의를 월요일 오전으로 잡아요." },
+        { "text": "Die Besprechung hat länger gedauert als erwartet.", "korean": "회의가 예상보다 길어졌어요." }
+      ]},
+      "ja": { "word": "会議", "reading": "かいぎ", "romaji": "kaigi", "examples": [
+        { "text": "会議を月曜日の朝に設定しましょう。", "reading": "かいぎを げつようびの あさに せっていしましょう。", "korean": "회의를 월요일 아침으로 설정해요." },
+        { "text": "会議は予想より長引きました。", "reading": "かいぎは よそうより ながびきました。", "korean": "회의가 예상보다 길어졌어요." }
+      ]},
+      "zh": { "word": "会议", "pinyin": "huìyì", "examples": [
+        { "text": "我们把会议安排在周一上午吧。", "pinyin": "Wǒmen bǎ huìyì ānpái zài zhōuyī shàngwǔ ba.", "korean": "회의를 월요일 오전으로 잡아요." },
+        { "text": "会议比预期的时间长。", "pinyin": "Huìyì bǐ yùqī de shíjiān cháng.", "korean": "회의가 예상보다 길어졌어요." }
+      ]}
+    },
+    {
+      "id": 62, "category": "business", "korean": "이메일",
+      "en": { "word": "email", "ipa": "/ˈiː.meɪl/", "examples": [
+        { "text": "I'll send you the email right away.", "korean": "바로 이메일을 보내드릴게요." },
+        { "text": "Did you check my email?", "korean": "제 이메일 확인했어요?" }
+      ]},
+      "de": { "word": "E-Mail", "article": "die", "plural": "E-Mails", "examples": [
+        { "text": "Ich schicke dir sofort die E-Mail.", "korean": "바로 이메일을 보내드릴게요." },
+        { "text": "Hast du meine E-Mail gecheckt?", "korean": "제 이메일 확인했어요?" }
+      ]},
+      "ja": { "word": "メール", "reading": "メール", "romaji": "meeru", "examples": [
+        { "text": "すぐにメールをお送りします。", "reading": "すぐに メールを おおくりします。", "korean": "바로 이메일을 보내드릴게요." },
+        { "text": "私のメールを確認しましたか。", "reading": "わたしの メールを かくにんしましたか。", "korean": "제 이메일 확인했어요?" }
+      ]},
+      "zh": { "word": "邮件", "pinyin": "yóujiàn", "examples": [
+        { "text": "我马上把邮件发给你。", "pinyin": "Wǒ mǎshàng bǎ yóujiàn fā gěi nǐ.", "korean": "바로 이메일을 보내드릴게요." },
+        { "text": "你看了我的邮件吗?", "pinyin": "Nǐ kànle wǒ de yóujiàn ma?", "korean": "제 이메일 확인했어요?" }
+      ]}
+    },
+    {
+      "id": 63, "category": "business", "korean": "계약",
+      "en": { "word": "contract", "ipa": "/ˈkɒn.trækt/", "examples": [
+        { "text": "We signed the contract yesterday.", "korean": "저희는 어제 계약을 체결했어요." },
+        { "text": "Please review the contract carefully.", "korean": "계약서를 꼼꼼히 검토해주세요." }
+      ]},
+      "de": { "word": "Vertrag", "article": "der", "plural": "Verträge", "examples": [
+        { "text": "Wir haben gestern den Vertrag unterschrieben.", "korean": "저희는 어제 계약을 체결했어요." },
+        { "text": "Bitte prüfen Sie den Vertrag sorgfältig.", "korean": "계약서를 꼼꼼히 검토해주세요." }
+      ]},
+      "ja": { "word": "契約", "reading": "けいやく", "romaji": "keiyaku", "examples": [
+        { "text": "私たちは昨日契約を結びました。", "reading": "わたしたちは きのう けいやくを むすびました。", "korean": "저희는 어제 계약을 체결했어요." },
+        { "text": "契約書を注意深く確認してください。", "reading": "けいやくしょを ちゅういぶかく かくにんしてください。", "korean": "계약서를 꼼꼼히 확인해주세요." }
+      ]},
+      "zh": { "word": "合同", "pinyin": "hétóng", "examples": [
+        { "text": "我们昨天签了合同。", "pinyin": "Wǒmen zuótiān qiānle hétóng.", "korean": "저희는 어제 계약을 체결했어요." },
+        { "text": "请仔细检查合同。", "pinyin": "Qǐng zǐxì jiǎnchá hétóng.", "korean": "계약서를 꼼꼼히 검토해주세요." }
+      ]}
+    },
+    {
+      "id": 64, "category": "business", "korean": "협상",
+      "en": { "word": "negotiation", "ipa": "/nɪˌɡoʊ.ʃiˈeɪ.ʃən/", "examples": [
+        { "text": "The negotiation took three hours.", "korean": "협상은 세 시간이 걸렸어요." },
+        { "text": "We reached an agreement after tough negotiations.", "korean": "치열한 협상 끝에 합의에 도달했어요." }
+      ]},
+      "de": { "word": "Verhandlung", "article": "die", "plural": "Verhandlungen", "examples": [
+        { "text": "Die Verhandlung dauerte drei Stunden.", "korean": "협상은 세 시간이 걸렸어요." },
+        { "text": "Nach harten Verhandlungen haben wir eine Einigung erzielt.", "korean": "치열한 협상 끝에 합의에 도달했어요." }
+      ]},
+      "ja": { "word": "交渉", "reading": "こうしょう", "romaji": "koushou", "examples": [
+        { "text": "交渉は三時間かかりました。", "reading": "こうしょうは さんじかん かかりました。", "korean": "협상은 3시간이 걸렸어요." },
+        { "text": "激しい交渉の末、合意に達しました。", "reading": "はげしい こうしょうの すえ、ごういに たっしました。", "korean": "치열한 협상 끝에 합의에 도달했어요." }
+      ]},
+      "zh": { "word": "谈判", "pinyin": "tánpàn", "examples": [
+        { "text": "谈判花了三个小时。", "pinyin": "Tánpàn huāle sān gè xiǎoshí.", "korean": "협상은 세 시간이 걸렸어요." },
+        { "text": "经过激烈的谈判,我们达成了协议。", "pinyin": "Jīngguò jīliè de tánpàn, wǒmen dáchéngle xiéyì.", "korean": "치열한 협상을 거쳐 합의에 도달했어요." }
+      ]}
+    },
+    {
+      "id": 65, "category": "business", "korean": "보고서",
+      "en": { "word": "report", "ipa": "/rɪˈpɔːrt/", "examples": [
+        { "text": "Please submit the report by Friday.", "korean": "금요일까지 보고서를 제출해주세요." },
+        { "text": "I'm still writing the monthly report.", "korean": "저는 아직 월간 보고서를 작성하고 있어요." }
+      ]},
+      "de": { "word": "Bericht", "article": "der", "plural": "Berichte", "examples": [
+        { "text": "Bitte reichen Sie den Bericht bis Freitag ein.", "korean": "금요일까지 보고서를 제출해주세요." },
+        { "text": "Ich schreibe noch den Monatsbericht.", "korean": "저는 아직 월간 보고서를 작성하고 있어요." }
+      ]},
+      "ja": { "word": "報告書", "reading": "ほうこくしょ", "romaji": "houkokusho", "examples": [
+        { "text": "金曜日までに報告書を提出してください。", "reading": "きんようびまでに ほうこくしょを ていしゅつしてください。", "korean": "금요일까지 보고서를 제출해주세요." },
+        { "text": "まだ月次報告書を作成中です。", "reading": "まだ げつじ ほうこくしょを さくせいちゅうです。", "korean": "아직 월간 보고서를 작성 중이에요." }
+      ]},
+      "zh": { "word": "报告", "pinyin": "bàogào", "examples": [
+        { "text": "请在周五之前提交报告。", "pinyin": "Qǐng zài zhōuwǔ zhīqián tíjiāo bàogào.", "korean": "금요일까지 보고서를 제출해주세요." },
+        { "text": "我还在写月度报告。", "pinyin": "Wǒ hái zài xiě yuèdù bàogào.", "korean": "저는 아직 월간 보고서를 작성 중이에요." }
+      ]}
+    },
+    {
+      "id": 66, "category": "business", "korean": "마감일",
+      "en": { "word": "deadline", "ipa": "/ˈded.laɪn/", "examples": [
+        { "text": "The deadline for this project is next Monday.", "korean": "이 프로젝트의 마감일은 다음 주 월요일이에요." },
+        { "text": "We can't miss this deadline.", "korean": "이 마감일을 놓치면 안 돼요." }
+      ]},
+      "de": { "word": "Frist", "article": "die", "plural": "Fristen", "examples": [
+        { "text": "Die Frist für dieses Projekt ist nächsten Montag.", "korean": "이 프로젝트의 마감일은 다음 주 월요일이에요." },
+        { "text": "Wir dürfen diese Frist nicht verpassen.", "korean": "이 마감일을 놓치면 안 돼요." }
+      ]},
+      "ja": { "word": "締め切り", "reading": "しめきり", "romaji": "shimekiri", "examples": [
+        { "text": "このプロジェクトの締め切りは来週の月曜日です。", "reading": "この プロジェクトの しめきりは らいしゅうの げつようびです。", "korean": "이 프로젝트의 마감일은 다음 주 월요일이에요." },
+        { "text": "この締め切りを逃してはいけません。", "reading": "この しめきりを のがしては いけません。", "korean": "이 마감일을 놓치면 안 돼요." }
+      ]},
+      "zh": { "word": "截止日期", "pinyin": "jiézhǐ rìqī", "examples": [
+        { "text": "这个项目的截止日期是下周一。", "pinyin": "Zhège xiàngmù de jiézhǐ rìqī shì xià zhōuyī.", "korean": "이 프로젝트의 마감일은 다음 주 월요일이에요." },
+        { "text": "我们不能错过这个截止日期。", "pinyin": "Wǒmen bùnéng cuòguò zhège jiézhǐ rìqī.", "korean": "이 마감일을 놓치면 안 돼요." }
+      ]}
+    },
+    {
+      "id": 67, "category": "business", "korean": "예산",
+      "en": { "word": "budget", "ipa": "/ˈbʌdʒ.ɪt/", "examples": [
+        { "text": "We need to stay within budget.", "korean": "저희는 예산 안에서 진행해야 해요." },
+        { "text": "The marketing budget was increased this year.", "korean": "올해 마케팅 예산이 늘었어요." }
+      ]},
+      "de": { "word": "Budget", "article": "das", "plural": "Budgets", "examples": [
+        { "text": "Wir müssen innerhalb des Budgets bleiben.", "korean": "저희는 예산 안에서 진행해야 해요." },
+        { "text": "Das Marketingbudget wurde dieses Jahr erhöht.", "korean": "올해 마케팅 예산이 늘었어요." }
+      ]},
+      "ja": { "word": "予算", "reading": "よさん", "romaji": "yosan", "examples": [
+        { "text": "予算内でやらなければなりません。", "reading": "よさんないで やらなければ なりません。", "korean": "예산 안에서 진행해야 해요." },
+        { "text": "今年マーケティング予算が増えました。", "reading": "こんねん マーケティングよさんが ふえました。", "korean": "올해 마케팅 예산이 늘었어요." }
+      ]},
+      "zh": { "word": "预算", "pinyin": "yùsuàn", "examples": [
+        { "text": "我们需要控制在预算之内。", "pinyin": "Wǒmen xūyào kòngzhì zài yùsuàn zhī nèi.", "korean": "저희는 예산 안에서 진행해야 해요." },
+        { "text": "今年市场营销预算增加了。", "pinyin": "Jīnnián shìchǎng yíngxiāo yùsuàn zēngjiā le.", "korean": "올해 마케팅 예산이 늘었어요." }
+      ]}
+    },
+    {
+      "id": 68, "category": "business", "korean": "매출",
+      "en": { "word": "revenue", "ipa": "/ˈrev.ə.nuː/", "examples": [
+        { "text": "Our revenue grew by 20% this quarter.", "korean": "이번 분기에 매출이 20% 증가했어요." },
+        { "text": "We need to boost revenue next quarter.", "korean": "다음 분기에는 매출을 늘려야 해요." }
+      ]},
+      "de": { "word": "Umsatz", "article": "der", "plural": "Umsätze", "examples": [
+        { "text": "Unser Umsatz ist in diesem Quartal um 20% gestiegen.", "korean": "이번 분기에 매출이 20% 증가했어요." },
+        { "text": "Wir müssen den Umsatz im nächsten Quartal steigern.", "korean": "다음 분기에는 매출을 늘려야 해요." }
+      ]},
+      "ja": { "word": "売上", "reading": "うりあげ", "romaji": "uriage", "examples": [
+        { "text": "今四半期の売上は20%増加しました。", "reading": "こんしはんきの うりあげは にじゅっパーセント ぞうかしました。", "korean": "이번 분기 매출이 20% 증가했어요." },
+        { "text": "来四半期は売上を伸ばす必要があります。", "reading": "らいしはんきは うりあげを のばす ひつようが あります。", "korean": "다음 분기에는 매출을 늘려야 해요." }
+      ]},
+      "zh": { "word": "营收", "pinyin": "yíngshōu", "examples": [
+        { "text": "这个季度我们的营收增长了20%。", "pinyin": "Zhège jìdù wǒmen de yíngshōu zēngzhǎngle bǎifēnzhī èrshí.", "korean": "이번 분기에 매출이 20% 증가했어요." },
+        { "text": "下个季度我们需要提高营收。", "pinyin": "Xià gè jìdù wǒmen xūyào tígāo yíngshōu.", "korean": "다음 분기에는 매출을 늘려야 해요." }
+      ]}
+    },
+    {
+      "id": 69, "category": "business", "korean": "이익",
+      "en": { "word": "profit", "ipa": "/ˈprɒf.ɪt/", "examples": [
+        { "text": "The company made a big profit this year.", "korean": "그 회사는 올해 큰 이익을 냈어요." },
+        { "text": "Our profit margin is quite low.", "korean": "저희 이익률은 꽤 낮아요." }
+      ]},
+      "de": { "word": "Gewinn", "article": "der", "plural": "Gewinne", "examples": [
+        { "text": "Das Unternehmen hat dieses Jahr einen großen Gewinn gemacht.", "korean": "그 회사는 올해 큰 이익을 냈어요." },
+        { "text": "Unsere Gewinnmarge ist ziemlich niedrig.", "korean": "저희 이익률은 꽤 낮아요." }
+      ]},
+      "ja": { "word": "利益", "reading": "りえき", "romaji": "rieki", "examples": [
+        { "text": "その会社は今年大きな利益を上げました。", "reading": "その かいしゃは こんねん おおきな りえきを あげました。", "korean": "그 회사는 올해 큰 이익을 냈어요." },
+        { "text": "私たちの利益率はかなり低いです。", "reading": "わたしたちの りえきりつは かなり ひくいです。", "korean": "저희 이익률은 꽤 낮아요." }
+      ]},
+      "zh": { "word": "利润", "pinyin": "lìrùn", "examples": [
+        { "text": "那家公司今年赚了很多利润。", "pinyin": "Nà jiā gōngsī jīnnián zhuànle hěn duō lìrùn.", "korean": "그 회사는 올해 큰 이익을 냈어요." },
+        { "text": "我们的利润率相当低。", "pinyin": "Wǒmen de lìrùn lǜ xiāngdāng dī.", "korean": "저희 이익률은 꽤 낮아요." }
+      ]}
+    },
+    {
+      "id": 70, "category": "business", "korean": "손실",
+      "en": { "word": "loss", "ipa": "/lɒs/", "examples": [
+        { "text": "The company reported a loss last quarter.", "korean": "그 회사는 지난 분기에 손실을 보고했어요." },
+        { "text": "We need to minimize losses.", "korean": "저희는 손실을 최소화해야 해요." }
+      ]},
+      "de": { "word": "Verlust", "article": "der", "plural": "Verluste", "examples": [
+        { "text": "Das Unternehmen meldete letztes Quartal einen Verlust.", "korean": "그 회사는 지난 분기에 손실을 보고했어요." },
+        { "text": "Wir müssen die Verluste minimieren.", "korean": "저희는 손실을 최소화해야 해요." }
+      ]},
+      "ja": { "word": "損失", "reading": "そんしつ", "romaji": "sonshitsu", "examples": [
+        { "text": "その会社は前四半期に損失を報告しました。", "reading": "その かいしゃは ぜんしはんきに そんしつを ほうこくしました。", "korean": "그 회사는 지난 분기에 손실을 보고했어요." },
+        { "text": "私たちは損失を最小限にする必要があります。", "reading": "わたしたちは そんしつを さいしょうげんに する ひつようが あります。", "korean": "저희는 손실을 최소화해야 해요." }
+      ]},
+      "zh": { "word": "亏损", "pinyin": "kūnsǔn", "examples": [
+        { "text": "那家公司上个季度出现了亏损。", "pinyin": "Nà jiā gōngsī shàng gè jìdù chūxiànle kūnsǔn.", "korean": "그 회사는 지난 분기에 손실을 냈어요." },
+        { "text": "我们需要把亏损降到最低。", "pinyin": "Wǒmen xūyào bǎ kūnsǔn jiàng dào zuìdī.", "korean": "저희는 손실을 최소화해야 해요." }
+      ]}
+    },
+    {
+      "id": 71, "category": "business", "korean": "투자",
+      "en": { "word": "investment", "ipa": "/ɪnˈvest.mənt/", "examples": [
+        { "text": "This is a long-term investment.", "korean": "이것은 장기적인 투자예요." },
+        { "text": "We're looking for new investment opportunities.", "korean": "저희는 새로운 투자 기회를 찾고 있어요." }
+      ]},
+      "de": { "word": "Investition", "article": "die", "plural": "Investitionen", "examples": [
+        { "text": "Das ist eine langfristige Investition.", "korean": "이것은 장기적인 투자예요." },
+        { "text": "Wir suchen nach neuen Investitionsmöglichkeiten.", "korean": "저희는 새로운 투자 기회를 찾고 있어요." }
+      ]},
+      "ja": { "word": "投資", "reading": "とうし", "romaji": "toushi", "examples": [
+        { "text": "これは長期的な投資です。", "reading": "これは ちょうきてきな とうしです。", "korean": "이것은 장기적인 투자예요." },
+        { "text": "私たちは新しい投資機会を探しています。", "reading": "わたしたちは あたらしい とうしきかいを さがしています。", "korean": "저희는 새로운 투자 기회를 찾고 있어요." }
+      ]},
+      "zh": { "word": "投资", "pinyin": "tóuzī", "examples": [
+        { "text": "这是一项长期投资。", "pinyin": "Zhè shì yí xiàng chángqī tóuzī.", "korean": "이것은 장기적인 투자예요." },
+        { "text": "我们在寻找新的投资机会。", "pinyin": "Wǒmen zài xúnzhǎo xīn de tóuzī jīhuì.", "korean": "저희는 새로운 투자 기회를 찾고 있어요." }
+      ]}
+    },
+    {
+      "id": 72, "category": "business", "korean": "고객",
+      "en": { "word": "client", "ipa": "/ˈklaɪ.ənt/", "examples": [
+        { "text": "The client requested some changes.", "korean": "고객이 몇 가지 수정을 요청했어요." },
+        { "text": "We have a meeting with an important client.", "korean": "저희는 중요한 고객과 회의가 있어요." }
+      ]},
+      "de": { "word": "Kunde", "article": "der", "plural": "Kunden", "examples": [
+        { "text": "Der Kunde hat einige Änderungen angefordert.", "korean": "고객이 몇 가지 수정을 요청했어요." },
+        { "text": "Wir haben eine Besprechung mit einem wichtigen Kunden.", "korean": "저희는 중요한 고객과 회의가 있어요." }
+      ]},
+      "ja": { "word": "顧客", "reading": "こきゃく", "romaji": "kokyaku", "examples": [
+        { "text": "顧客はいくつかの変更を要望しました。", "reading": "こきゃくは いくつかの へんこうを ようぼうしました。", "korean": "고객이 몇 가지 변경을 요청했어요." },
+        { "text": "私たちは重要な顧客との会議があります。", "reading": "わたしたちは じゅうような こきゃくとの かいぎが あります。", "korean": "저희는 중요한 고객과의 회의가 있어요." }
+      ]},
+      "zh": { "word": "客户", "pinyin": "kèhù", "examples": [
+        { "text": "客户要求做一些修改。", "pinyin": "Kèhù yāoqiú zuò yìxiē xiūgǎi.", "korean": "고객이 몇 가지 수정을 요청했어요." },
+        { "text": "我们和一位重要客户有一个会议。", "pinyin": "Wǒmen hé yí wèi zhòngyào kèhù yǒu yí gè huìyì.", "korean": "저희는 중요한 고객과 회의가 있어요." }
+      ]}
+    },
+    {
+      "id": 73, "category": "business", "korean": "공급업체",
+      "en": { "word": "supplier", "ipa": "/səˈplaɪ.ər/", "examples": [
+        { "text": "We changed our supplier last month.", "korean": "저희는 지난달에 공급업체를 바꿨어요." },
+        { "text": "Our supplier offers a good discount.", "korean": "저희 공급업체가 좋은 할인을 제공해요." }
+      ]},
+      "de": { "word": "Lieferant", "article": "der", "plural": "Lieferanten", "examples": [
+        { "text": "Wir haben letzten Monat unseren Lieferanten gewechselt.", "korean": "저희는 지난달에 공급업체를 바꿨어요." },
+        { "text": "Unser Lieferant bietet einen guten Rabatt an.", "korean": "저희 공급업체가 좋은 할인을 제공해요." }
+      ]},
+      "ja": { "word": "仕入先", "reading": "しいれさき", "romaji": "shiiresaki", "examples": [
+        { "text": "私たちは先月仕入先を変更しました。", "reading": "わたしたちは せんげつ しいれさきを へんこうしました。", "korean": "저희는 지난달에 공급업체를 바꿨어요." },
+        { "text": "私たちの仕入先はいい割引を提供してくれます。", "reading": "わたしたちの しいれさきは いい わりびきを ていきょうしてくれます。", "korean": "저희 공급업체가 좋은 할인을 제공해줘요." }
+      ]},
+      "zh": { "word": "供应商", "pinyin": "gōngyìngshāng", "examples": [
+        { "text": "我们上个月换了供应商。", "pinyin": "Wǒmen shàng gè yuè huànle gōngyìngshāng.", "korean": "저희는 지난달에 공급업체를 바꿨어요." },
+        { "text": "我们的供应商提供很好的折扣。", "pinyin": "Wǒmen de gōngyìngshāng tígōng hěn hǎo de zhékòu.", "korean": "저희 공급업체가 좋은 할인을 제공해요." }
+      ]}
+    },
+    {
+      "id": 74, "category": "business", "korean": "거래처",
+      "en": { "word": "business partner", "ipa": "/ˈbɪz.nɪs ˈpɑːrt.nər/", "examples": [
+        { "text": "We're visiting a business partner in Tokyo.", "korean": "저희는 도쿄에 있는 거래처를 방문해요." },
+        { "text": "This business partner has worked with us for years.", "korean": "이 거래처는 수년간 저희와 함께 일했어요." }
+      ]},
+      "de": { "word": "Geschäftspartner", "article": "der", "plural": "Geschäftspartner", "examples": [
+        { "text": "Wir besuchen einen Geschäftspartner in Tokio.", "korean": "저희는 도쿄에 있는 거래처를 방문해요." },
+        { "text": "Dieser Geschäftspartner arbeitet seit Jahren mit uns zusammen.", "korean": "이 거래처는 수년간 저희와 함께 일했어요." }
+      ]},
+      "ja": { "word": "取引先", "reading": "とりひきさき", "romaji": "torihikisaki", "examples": [
+        { "text": "私たちは東京の取引先を訪問します。", "reading": "わたしたちは とうきょうの とりひきさきを ほうもんします。", "korean": "저희는 도쿄에 있는 거래처를 방문해요." },
+        { "text": "この取引先は長年私たちと仕事をしてきました。", "reading": "この とりひきさきは ながねん わたしたちと しごとを してきました。", "korean": "이 거래처는 오랫동안 저희와 일해왔어요." }
+      ]},
+      "zh": { "word": "合作伙伴", "pinyin": "hézuò huǒbàn", "examples": [
+        { "text": "我们要去拜访东京的一个合作伙伴。", "pinyin": "Wǒmen yào qù bàifǎng Dōngjīng de yí gè hézuò huǒbàn.", "korean": "저희는 도쿄에 있는 거래처를 방문해요." },
+        { "text": "这个合作伙伴和我们合作多年了。", "pinyin": "Zhège hézuò huǒbàn hé wǒmen hézuò duōnián le.", "korean": "이 거래처는 수년간 저희와 협력해왔어요." }
+      ]}
+    },
+    {
+      "id": 75, "category": "business", "korean": "제안서",
+      "en": { "word": "proposal", "ipa": "/prəˈpoʊ.zəl/", "examples": [
+        { "text": "We submitted our proposal last week.", "korean": "저희는 지난주에 제안서를 제출했어요." },
+        { "text": "The client liked our proposal.", "korean": "고객이 저희 제안서를 좋아했어요." }
+      ]},
+      "de": { "word": "Angebot", "article": "das", "plural": "Angebote", "examples": [
+        { "text": "Wir haben unser Angebot letzte Woche eingereicht.", "korean": "저희는 지난주에 제안서를 제출했어요." },
+        { "text": "Der Kunde mochte unser Angebot.", "korean": "고객이 저희 제안서를 좋아했어요." }
+      ]},
+      "ja": { "word": "提案書", "reading": "ていあんしょ", "romaji": "teianshyo", "examples": [
+        { "text": "私たちは先週提案書を提出しました。", "reading": "わたしたちは せんしゅう ていあんしょを ていしゅつしました。", "korean": "저희는 지난주에 제안서를 제출했어요." },
+        { "text": "顧客は私たちの提案書を気に入りました。", "reading": "こきゃくは わたしたちの ていあんしょを きにいりました。", "korean": "고객이 저희 제안서를 좋아했어요." }
+      ]},
+      "zh": { "word": "提案", "pinyin": "tí'àn", "examples": [
+        { "text": "我们上周提交了提案。", "pinyin": "Wǒmen shàng zhōu tíjiāole tí'àn.", "korean": "저희는 지난주에 제안서를 제출했어요." },
+        { "text": "客户很喜欢我们的提案。", "pinyin": "Kèhù hěn xǐhuan wǒmen de tí'àn.", "korean": "고객이 저희 제안서를 좋아했어요." }
+      ]}
+    },
+    {
+      "id": 76, "category": "business", "korean": "견적",
+      "en": { "word": "quote", "ipa": "/kwoʊt/", "examples": [
+        { "text": "Could you send us a quote for this order?", "korean": "이 주문에 대한 견적을 보내주실 수 있어요?" },
+        { "text": "The quote seems a bit high.", "korean": "견적이 좀 높은 것 같아요." }
+      ]},
+      "de": { "word": "Kostenvoranschlag", "article": "der", "plural": "Kostenvoranschläge", "examples": [
+        { "text": "Könnten Sie uns einen Kostenvoranschlag für diese Bestellung senden?", "korean": "이 주문에 대한 견적을 보내주실 수 있어요?" },
+        { "text": "Der Kostenvoranschlag scheint etwas hoch zu sein.", "korean": "견적이 좀 높은 것 같아요." }
+      ]},
+      "ja": { "word": "見積もり", "reading": "みつもり", "romaji": "mitsumori", "examples": [
+        { "text": "この注文の見積もりを送ってもらえますか。", "reading": "この ちゅうもんの みつもりを おくって もらえますか。", "korean": "이 주문에 대한 견적을 보내주실 수 있어요?" },
+        { "text": "見積もりが少し高いようです。", "reading": "みつもりが すこし たかい ようです。", "korean": "견적이 좀 높은 것 같아요." }
+      ]},
+      "zh": { "word": "报价", "pinyin": "bàojià", "examples": [
+        { "text": "您能给我们发一份这个订单的报价吗?", "pinyin": "Nín néng gěi wǒmen fā yí fèn zhège dìngdān de bàojià ma?", "korean": "이 주문에 대한 견적을 보내주실 수 있어요?" },
+        { "text": "这个报价似乎有点高。", "pinyin": "Zhège bàojià sìhū yǒudiǎn gāo.", "korean": "견적이 좀 높은 것 같아요." }
+      ]}
+    },
+    {
+      "id": 77, "category": "business", "korean": "송장",
+      "en": { "word": "invoice", "ipa": "/ˈɪn.vɔɪs/", "examples": [
+        { "text": "I attached the invoice to this email.", "korean": "이 이메일에 송장을 첨부했어요." },
+        { "text": "The invoice amount seems incorrect.", "korean": "송장 금액이 잘못된 것 같아요." }
+      ]},
+      "de": { "word": "Rechnung", "article": "die", "plural": "Rechnungen", "examples": [
+        { "text": "Ich habe die Rechnung an diese E-Mail angehängt.", "korean": "이 이메일에 송장을 첨부했어요." },
+        { "text": "Der Rechnungsbetrag scheint falsch zu sein.", "korean": "송장 금액이 잘못된 것 같아요." }
+      ]},
+      "ja": { "word": "請求書", "reading": "せいきゅうしょ", "romaji": "seikyuusho", "examples": [
+        { "text": "このメールに請求書を添付しました。", "reading": "この メールに せいきゅうしょを てんぷしました。", "korean": "이 이메일에 청구서를 첨부했어요." },
+        { "text": "請求書の金額が間違っているようです。", "reading": "せいきゅうしょの きんがくが まちがっている ようです。", "korean": "청구서 금액이 잘못된 것 같아요." }
+      ]},
+      "zh": { "word": "账单", "pinyin": "zhàngdān", "examples": [
+        { "text": "我把账单附在这封邮件里了。", "pinyin": "Wǒ bǎ zhàngdān fù zài zhè fēng yóujiàn lǐ le.", "korean": "이 이메일에 송장을 첨부했어요." },
+        { "text": "账单金额好像不对。", "pinyin": "Zhàngdān jīn'é hǎoxiàng bú duì.", "korean": "송장 금액이 잘못된 것 같아요." }
+      ]}
+    },
+    {
+      "id": 78, "category": "business", "korean": "결제",
+      "en": { "word": "payment", "ipa": "/ˈpeɪ.mənt/", "examples": [
+        { "text": "We received your payment today.", "korean": "오늘 결제를 받았어요." },
+        { "text": "Payment is due within 30 days.", "korean": "결제는 30일 이내에 이루어져야 해요." }
+      ]},
+      "de": { "word": "Zahlung", "article": "die", "plural": "Zahlungen", "examples": [
+        { "text": "Wir haben heute Ihre Zahlung erhalten.", "korean": "오늘 결제를 받았어요." },
+        { "text": "Die Zahlung ist innerhalb von 30 Tagen fällig.", "korean": "결제는 30일 이내에 이루어져야 해요." }
+      ]},
+      "ja": { "word": "支払い", "reading": "しはらい", "romaji": "shiharai", "examples": [
+        { "text": "本日お支払いを確認しました。", "reading": "ほんじつ おしはらいを かくにんしました。", "korean": "오늘 결제를 확인했어요." },
+        { "text": "支払いは30日以内に行う必要があります。", "reading": "しはらいは さんじゅうにち いないに おこなう ひつようが あります。", "korean": "결제는 30일 이내에 이루어져야 해요." }
+      ]},
+      "zh": { "word": "付款", "pinyin": "fùkuǎn", "examples": [
+        { "text": "我们今天收到了您的付款。", "pinyin": "Wǒmen jīntiān shōudàole nín de fùkuǎn.", "korean": "오늘 결제를 받았어요." },
+        { "text": "付款需要在30天内完成。", "pinyin": "Fùkuǎn xūyào zài sānshí tiān nèi wánchéng.", "korean": "결제는 30일 이내에 이루어져야 해요." }
+      ]}
+    },
+    {
+      "id": 79, "category": "business", "korean": "영수증",
+      "en": { "word": "receipt", "ipa": "/rɪˈsiːt/", "examples": [
+        { "text": "Could I get a receipt, please?", "korean": "영수증 받을 수 있을까요?" },
+        { "text": "Please keep your receipt for the refund.", "korean": "환불을 위해 영수증을 보관해주세요." }
+      ]},
+      "de": { "word": "Quittung", "article": "die", "plural": "Quittungen", "examples": [
+        { "text": "Könnte ich bitte eine Quittung bekommen?", "korean": "영수증 받을 수 있을까요?" },
+        { "text": "Bitte bewahren Sie Ihre Quittung für die Rückerstattung auf.", "korean": "환불을 위해 영수증을 보관해주세요." }
+      ]},
+      "ja": { "word": "レシート", "reading": "レシート", "romaji": "reshiito", "examples": [
+        { "text": "レシートをいただけますか。", "reading": "レシートを いただけますか。", "korean": "영수증 받을 수 있을까요?" },
+        { "text": "返金のためにレシートを保管してください。", "reading": "へんきんの ために レシートを ほかんしてください。", "korean": "환불을 위해 영수증을 보관해주세요." }
+      ]},
+      "zh": { "word": "收据", "pinyin": "shōujù", "examples": [
+        { "text": "可以给我一张收据吗?", "pinyin": "Kěyǐ gěi wǒ yì zhāng shōujù ma?", "korean": "영수증 받을 수 있을까요?" },
+        { "text": "请保留收据以便退款。", "pinyin": "Qǐng bǎoliú shōujù yǐbiàn tuìkuǎn.", "korean": "환불을 위해 영수증을 보관해주세요." }
+      ]}
+    },
+    {
+      "id": 80, "category": "business", "korean": "재고",
+      "en": { "word": "inventory", "ipa": "/ˈɪn.vən.tɔːr.i/", "examples": [
+        { "text": "We need to check the inventory this week.", "korean": "이번 주에 재고를 확인해야 해요." },
+        { "text": "Our inventory is running low.", "korean": "저희 재고가 부족해지고 있어요." }
+      ]},
+      "de": { "word": "Bestand", "article": "der", "plural": "Bestände", "examples": [
+        { "text": "Wir müssen diese Woche den Bestand überprüfen.", "korean": "이번 주에 재고를 확인해야 해요." },
+        { "text": "Unser Bestand wird knapp.", "korean": "저희 재고가 부족해지고 있어요." }
+      ]},
+      "ja": { "word": "在庫", "reading": "ざいこ", "romaji": "zaiko", "examples": [
+        { "text": "今週在庫を確認する必要があります。", "reading": "こんしゅう ざいこを かくにんする ひつようが あります。", "korean": "이번 주에 재고를 확인해야 해요." },
+        { "text": "私たちの在庫が少なくなっています。", "reading": "わたしたちの ざいこが すくなくなっています。", "korean": "저희 재고가 부족해지고 있어요." }
+      ]},
+      "zh": { "word": "库存", "pinyin": "kùcún", "examples": [
+        { "text": "我们这周需要检查库存。", "pinyin": "Wǒmen zhè zhōu xūyào jiǎnchá kùcún.", "korean": "이번 주에 재고를 확인해야 해요." },
+        { "text": "我们的库存快不够了。", "pinyin": "Wǒmen de kùcún kuài bú gòu le.", "korean": "저희 재고가 부족해지고 있어요." }
+      ]}
+    },
+    {
+      "id": 81, "category": "business", "korean": "품질",
+      "en": { "word": "quality", "ipa": "/ˈkwɒl.ə.ti/", "examples": [
+        { "text": "We focus on product quality.", "korean": "저희는 제품 품질에 집중해요." },
+        { "text": "The quality of this material is excellent.", "korean": "이 소재의 품질이 훌륭해요." }
+      ]},
+      "de": { "word": "Qualität", "article": "die", "plural": "Qualitäten", "examples": [
+        { "text": "Wir legen Wert auf Produktqualität.", "korean": "저희는 제품 품질에 집중해요." },
+        { "text": "Die Qualität dieses Materials ist ausgezeichnet.", "korean": "이 소재의 품질이 훌륭해요." }
+      ]},
+      "ja": { "word": "品質", "reading": "ひんしつ", "romaji": "hinshitsu", "examples": [
+        { "text": "私たちは製品の品質に注力しています。", "reading": "わたしたちは せいひんの ひんしつに ちゅうりょくしています。", "korean": "저희는 제품 품질에 집중하고 있어요." },
+        { "text": "この素材の品質は素晴らしいです。", "reading": "この そざいの ひんしつは すばらしいです。", "korean": "이 소재의 품질이 훌륭해요." }
+      ]},
+      "zh": { "word": "质量", "pinyin": "zhìliàng", "examples": [
+        { "text": "我们专注于产品质量。", "pinyin": "Wǒmen zhuānzhù yú chǎnpǐn zhìliàng.", "korean": "저희는 제품 품질에 집중해요." },
+        { "text": "这种材料的质量非常好。", "pinyin": "Zhè zhǒng cáiliào de zhìliàng fēicháng hǎo.", "korean": "이 소재의 품질이 아주 좋아요." }
+      ]}
+    },
+    {
+      "id": 82, "category": "business", "korean": "전략",
+      "en": { "word": "strategy", "ipa": "/ˈstræt.ə.dʒi/", "examples": [
+        { "text": "We need a new marketing strategy.", "korean": "저희는 새로운 마케팅 전략이 필요해요." },
+        { "text": "Our strategy worked very well.", "korean": "저희 전략이 아주 효과가 있었어요." }
+      ]},
+      "de": { "word": "Strategie", "article": "die", "plural": "Strategien", "examples": [
+        { "text": "Wir brauchen eine neue Marketingstrategie.", "korean": "저희는 새로운 마케팅 전략이 필요해요." },
+        { "text": "Unsere Strategie hat sehr gut funktioniert.", "korean": "저희 전략이 아주 효과가 있었어요." }
+      ]},
+      "ja": { "word": "戦略", "reading": "せんりゃく", "romaji": "senryaku", "examples": [
+        { "text": "新しいマーケティング戦略が必要です。", "reading": "あたらしい マーケティングせんりゃくが ひつようです。", "korean": "새로운 마케팅 전략이 필요해요." },
+        { "text": "私たちの戦略はとてもうまく機能しました。", "reading": "わたしたちの せんりゃくは とても うまく きのうしました。", "korean": "저희 전략이 아주 효과가 있었어요." }
+      ]},
+      "zh": { "word": "战略", "pinyin": "zhànlüè", "examples": [
+        { "text": "我们需要一个新的营销战略。", "pinyin": "Wǒmen xūyào yí gè xīn de yíngxiāo zhànlüè.", "korean": "저희는 새로운 마케팅 전략이 필요해요." },
+        { "text": "我们的战略效果很好。", "pinyin": "Wǒmen de zhànlüè xiàoguǒ hěn hǎo.", "korean": "저희 전략이 효과가 아주 좋았어요." }
+      ]}
+    },
+    {
+      "id": 83, "category": "business", "korean": "목표",
+      "en": { "word": "goal", "ipa": "/ɡoʊl/", "examples": [
+        { "text": "Our goal is to increase sales by 10%.", "korean": "저희 목표는 매출을 10% 늘리는 거예요." },
+        { "text": "We achieved our goal this quarter.", "korean": "저희는 이번 분기에 목표를 달성했어요." }
+      ]},
+      "de": { "word": "Ziel", "article": "das", "plural": "Ziele", "examples": [
+        { "text": "Unser Ziel ist es, den Umsatz um 10% zu steigern.", "korean": "저희 목표는 매출을 10% 늘리는 거예요." },
+        { "text": "Wir haben unser Ziel in diesem Quartal erreicht.", "korean": "저희는 이번 분기에 목표를 달성했어요." }
+      ]},
+      "ja": { "word": "目標", "reading": "もくひょう", "romaji": "mokuhyou", "examples": [
+        { "text": "私たちの目標は売上を10%増やすことです。", "reading": "わたしたちの もくひょうは うりあげを じゅっパーセント ふやすことです。", "korean": "저희 목표는 매출을 10% 늘리는 거예요." },
+        { "text": "今四半期に目標を達成しました。", "reading": "こんしはんきに もくひょうを たっせいしました。", "korean": "이번 분기에 목표를 달성했어요." }
+      ]},
+      "zh": { "word": "目标", "pinyin": "mùbiāo", "examples": [
+        { "text": "我们的目标是把销售额提高10%。", "pinyin": "Wǒmen de mùbiāo shì bǎ xiāoshòu'é tígāo bǎifēnzhī shí.", "korean": "저희 목표는 매출을 10% 늘리는 거예요." },
+        { "text": "我们这个季度实现了目标。", "pinyin": "Wǒmen zhège jìdù shíxiànle mùbiāo.", "korean": "저희는 이번 분기에 목표를 달성했어요." }
+      ]}
+    },
+    {
+      "id": 84, "category": "business", "korean": "성과",
+      "en": { "word": "performance", "ipa": "/pərˈfɔːr.məns/", "examples": [
+        { "text": "Your performance this year was excellent.", "korean": "올해 당신의 성과가 훌륭했어요." },
+        { "text": "We review performance every quarter.", "korean": "저희는 매 분기마다 성과를 검토해요." }
+      ]},
+      "de": { "word": "Leistung", "article": "die", "plural": "Leistungen", "examples": [
+        { "text": "Ihre Leistung in diesem Jahr war ausgezeichnet.", "korean": "올해 당신의 성과가 훌륭했어요." },
+        { "text": "Wir überprüfen die Leistung jedes Quartal.", "korean": "저희는 매 분기마다 성과를 검토해요." }
+      ]},
+      "ja": { "word": "成果", "reading": "せいか", "romaji": "seika", "examples": [
+        { "text": "今年のあなたの成果は素晴らしかったです。", "reading": "こんねんの あなたの せいかは すばらしかったです。", "korean": "올해 당신의 성과가 훌륭했어요." },
+        { "text": "私たちは四半期ごとに成果を確認します。", "reading": "わたしたちは しはんきごとに せいかを かくにんします。", "korean": "저희는 분기마다 성과를 확인해요." }
+      ]},
+      "zh": { "word": "业绩", "pinyin": "yèjì", "examples": [
+        { "text": "你今年的业绩非常出色。", "pinyin": "Nǐ jīnnián de yèjì fēicháng chūsè.", "korean": "올해 당신의 성과가 훌륭했어요." },
+        { "text": "我们每个季度都会评估业绩。", "pinyin": "Wǒmen měi gè jìdù dōu huì pínggū yèjì.", "korean": "저희는 매 분기마다 성과를 평가해요." }
+      ]}
+    },
+    {
+      "id": 85, "category": "business", "korean": "승진",
+      "en": { "word": "promotion", "ipa": "/prəˈmoʊ.ʃən/", "examples": [
+        { "text": "Congratulations on your promotion!", "korean": "승진 축하해요!" },
+        { "text": "She got a promotion last month.", "korean": "그녀는 지난달에 승진했어요." }
+      ]},
+      "de": { "word": "Beförderung", "article": "die", "plural": "Beförderungen", "examples": [
+        { "text": "Herzlichen Glückwunsch zu deiner Beförderung!", "korean": "승진 축하해요!" },
+        { "text": "Sie wurde letzten Monat befördert.", "korean": "그녀는 지난달에 승진했어요." }
+      ]},
+      "ja": { "word": "昇進", "reading": "しょうしん", "romaji": "shoushin", "examples": [
+        { "text": "昇進おめでとうございます!", "reading": "しょうしん おめでとうございます!", "korean": "승진 축하해요!" },
+        { "text": "彼女は先月昇進しました。", "reading": "かのじょは せんげつ しょうしんしました。", "korean": "그녀는 지난달에 승진했어요." }
+      ]},
+      "zh": { "word": "升职", "pinyin": "shēngzhí", "examples": [
+        { "text": "恭喜你升职!", "pinyin": "Gōngxǐ nǐ shēngzhí!", "korean": "승진 축하해요!" },
+        { "text": "她上个月升职了。", "pinyin": "Tā shàng gè yuè shēngzhí le.", "korean": "그녀는 지난달에 승진했어요." }
+      ]}
+    },
+    {
+      "id": 86, "category": "business", "korean": "퇴사",
+      "en": { "word": "resignation", "ipa": "/ˌrez.ɪɡˈneɪ.ʃən/", "examples": [
+        { "text": "He submitted his resignation yesterday.", "korean": "그는 어제 퇴사 신청서를 제출했어요." },
+        { "text": "I'm thinking about resignation.", "korean": "저는 퇴사를 고민하고 있어요." }
+      ]},
+      "de": { "word": "Kündigung", "article": "die", "plural": "Kündigungen", "examples": [
+        { "text": "Er hat gestern seine Kündigung eingereicht.", "korean": "그는 어제 퇴사 신청서를 제출했어요." },
+        { "text": "Ich denke über meine Kündigung nach.", "korean": "저는 퇴사를 고민하고 있어요." }
+      ]},
+      "ja": { "word": "退職", "reading": "たいしょく", "romaji": "taishoku", "examples": [
+        { "text": "彼は昨日退職届を提出しました。", "reading": "かれは きのう たいしょくとどけを ていしゅつしました。", "korean": "그는 어제 퇴사 신청서를 제출했어요." },
+        { "text": "私は退職を考えています。", "reading": "わたしは たいしょくを かんがえています。", "korean": "저는 퇴사를 고민하고 있어요." }
+      ]},
+      "zh": { "word": "离职", "pinyin": "lízhí", "examples": [
+        { "text": "他昨天提交了离职申请。", "pinyin": "Tā zuótiān tíjiāole lízhí shēnqǐng.", "korean": "그는 어제 퇴사 신청서를 제출했어요." },
+        { "text": "我在考虑离职。", "pinyin": "Wǒ zài kǎolǜ lízhí.", "korean": "저는 퇴사를 고민하고 있어요." }
+      ]}
+    },
+    {
+      "id": 87, "category": "business", "korean": "채용",
+      "en": { "word": "hiring", "ipa": "/ˈhaɪər.ɪŋ/", "examples": [
+        { "text": "We're hiring new engineers this month.", "korean": "저희는 이번 달에 새 엔지니어를 채용해요." },
+        { "text": "The hiring process takes about a month.", "korean": "채용 과정은 약 한 달 걸려요." }
+      ]},
+      "de": { "word": "Einstellung", "article": "die", "plural": "Einstellungen", "examples": [
+        { "text": "Wir stellen diesen Monat neue Ingenieure ein.", "korean": "저희는 이번 달에 새 엔지니어를 채용해요." },
+        { "text": "Der Einstellungsprozess dauert etwa einen Monat.", "korean": "채용 과정은 약 한 달 걸려요." }
+      ]},
+      "ja": { "word": "採用", "reading": "さいよう", "romaji": "saiyou", "examples": [
+        { "text": "私たちは今月新しいエンジニアを採用します。", "reading": "わたしたちは こんげつ あたらしい エンジニアを さいようします。", "korean": "저희는 이번 달에 새 엔지니어를 채용해요." },
+        { "text": "採用プロセスは約一ヶ月かかります。", "reading": "さいよう プロセスは やく いっかげつ かかります。", "korean": "채용 과정은 약 한 달 걸려요." }
+      ]},
+      "zh": { "word": "招聘", "pinyin": "zhāopìn", "examples": [
+        { "text": "我们这个月要招聘新的工程师。", "pinyin": "Wǒmen zhège yuè yào zhāopìn xīn de gōngchéngshī.", "korean": "저희는 이번 달에 새 엔지니어를 채용해요." },
+        { "text": "招聘流程大约需要一个月。", "pinyin": "Zhāopìn liúchéng dàyuē xūyào yí gè yuè.", "korean": "채용 과정은 약 한 달 걸려요." }
+      ]}
+    },
+    {
+      "id": 88, "category": "business", "korean": "면접",
+      "en": { "word": "interview", "ipa": "/ˈɪn.tər.vjuː/", "examples": [
+        { "text": "I have a job interview tomorrow.", "korean": "저는 내일 면접이 있어요." },
+        { "text": "The interview went really well.", "korean": "면접이 정말 잘 됐어요." }
+      ]},
+      "de": { "word": "Vorstellungsgespräch", "article": "das", "plural": "Vorstellungsgespräche", "examples": [
+        { "text": "Ich habe morgen ein Vorstellungsgespräch.", "korean": "저는 내일 면접이 있어요." },
+        { "text": "Das Vorstellungsgespräch ist wirklich gut gelaufen.", "korean": "면접이 정말 잘 됐어요." }
+      ]},
+      "ja": { "word": "面接", "reading": "めんせつ", "romaji": "mensetsu", "examples": [
+        { "text": "明日面接があります。", "reading": "あした めんせつが あります。", "korean": "내일 면접이 있어요." },
+        { "text": "面接は本当にうまくいきました。", "reading": "めんせつは ほんとうに うまく いきました。", "korean": "면접이 정말 잘 됐어요." }
+      ]},
+      "zh": { "word": "面试", "pinyin": "miànshì", "examples": [
+        { "text": "我明天有一个面试。", "pinyin": "Wǒ míngtiān yǒu yí gè miànshì.", "korean": "저는 내일 면접이 있어요." },
+        { "text": "面试进行得很顺利。", "pinyin": "Miànshì jìnxíng de hěn shùnlì.", "korean": "면접이 정말 순조롭게 진행됐어요." }
+      ]}
+    },
+    {
+      "id": 89, "category": "business", "korean": "이력서",
+      "en": { "word": "resume", "ipa": "/ˈrez.ʊ.meɪ/", "examples": [
+        { "text": "Please send your resume by email.", "korean": "이력서를 이메일로 보내주세요." },
+        { "text": "I updated my resume last week.", "korean": "저는 지난주에 이력서를 업데이트했어요." }
+      ]},
+      "de": { "word": "Lebenslauf", "article": "der", "plural": "Lebensläufe", "examples": [
+        { "text": "Bitte senden Sie Ihren Lebenslauf per E-Mail.", "korean": "이력서를 이메일로 보내주세요." },
+        { "text": "Ich habe meinen Lebenslauf letzte Woche aktualisiert.", "korean": "저는 지난주에 이력서를 업데이트했어요." }
+      ]},
+      "ja": { "word": "履歴書", "reading": "りれきしょ", "romaji": "rirekisho", "examples": [
+        { "text": "履歴書をメールで送ってください。", "reading": "りれきしょを メールで おくってください。", "korean": "이력서를 이메일로 보내주세요." },
+        { "text": "先週履歴書を更新しました。", "reading": "せんしゅう りれきしょを こうしんしました。", "korean": "지난주에 이력서를 업데이트했어요." }
+      ]},
+      "zh": { "word": "简历", "pinyin": "jiǎnlì", "examples": [
+        { "text": "请把简历通过邮件发给我。", "pinyin": "Qǐng bǎ jiǎnlì tōngguò yóujiàn fā gěi wǒ.", "korean": "이력서를 이메일로 보내주세요." },
+        { "text": "我上周更新了我的简历。", "pinyin": "Wǒ shàng zhōu gēngxīnle wǒ de jiǎnlì.", "korean": "저는 지난주에 이력서를 업데이트했어요." }
+      ]}
+    },
+    {
+      "id": 90, "category": "business", "korean": "출근",
+      "en": { "word": "go to work", "ipa": "/ɡoʊ tə wɜːrk/", "examples": [
+        { "text": "I go to work at eight every day.", "korean": "저는 매일 8시에 출근해요." },
+        { "text": "I take the subway to work.", "korean": "저는 지하철을 타고 출근해요." }
+      ]},
+      "de": { "word": "zur Arbeit gehen", "article": "", "plural": "", "examples": [
+        { "text": "Ich gehe jeden Tag um acht Uhr zur Arbeit.", "korean": "저는 매일 8시에 출근해요." },
+        { "text": "Ich fahre mit der U-Bahn zur Arbeit.", "korean": "저는 지하철을 타고 출근해요." }
+      ]},
+      "ja": { "word": "出勤", "reading": "しゅっきん", "romaji": "shukkin", "examples": [
+        { "text": "私は毎日八時に出勤します。", "reading": "わたしは まいにち はちじに しゅっきんします。", "korean": "저는 매일 8시에 출근해요." },
+        { "text": "地下鉄に乗って出勤します。", "reading": "ちかてつに のって しゅっきんします。", "korean": "지하철을 타고 출근해요." }
+      ]},
+      "zh": { "word": "上班", "pinyin": "shàngbān", "examples": [
+        { "text": "我每天八点上班。", "pinyin": "Wǒ měitiān bā diǎn shàngbān.", "korean": "저는 매일 8시에 출근해요." },
+        { "text": "我坐地铁去上班。", "pinyin": "Wǒ zuò dìtiě qù shàngbān.", "korean": "저는 지하철을 타고 출근해요." }
+      ]}
+    },
+    {
+      "id": 91, "category": "business", "korean": "퇴근",
+      "en": { "word": "leave work", "ipa": "/liːv wɜːrk/", "examples": [
+        { "text": "I usually leave work at six.", "korean": "저는 보통 6시에 퇴근해요." },
+        { "text": "Let's leave work early today.", "korean": "오늘은 일찍 퇴근해요." }
+      ]},
+      "de": { "word": "Feierabend", "article": "der", "plural": "", "examples": [
+        { "text": "Ich mache normalerweise um sechs Uhr Feierabend.", "korean": "저는 보통 6시에 퇴근해요." },
+        { "text": "Lass uns heute früher Feierabend machen.", "korean": "오늘은 일찍 퇴근해요." }
+      ]},
+      "ja": { "word": "退勤", "reading": "たいきん", "romaji": "taikin", "examples": [
+        { "text": "私はたいてい六時に退勤します。", "reading": "わたしは たいてい ろくじに たいきんします。", "korean": "저는 보통 6시에 퇴근해요." },
+        { "text": "今日は早く退勤しましょう。", "reading": "きょうは はやく たいきんしましょう。", "korean": "오늘은 일찍 퇴근해요." }
+      ]},
+      "zh": { "word": "下班", "pinyin": "xiàbān", "examples": [
+        { "text": "我通常六点下班。", "pinyin": "Wǒ tōngcháng liù diǎn xiàbān.", "korean": "저는 보통 6시에 퇴근해요." },
+        { "text": "今天我们早点下班吧。", "pinyin": "Jīntiān wǒmen zǎodiǎn xiàbān ba.", "korean": "오늘은 일찍 퇴근해요." }
+      ]}
+    },
+    {
+      "id": 92, "category": "business", "korean": "출장",
+      "en": { "word": "business trip", "ipa": "/ˈbɪz.nɪs trɪp/", "examples": [
+        { "text": "I'm going on a business trip to China.", "korean": "저는 중국으로 출장을 가요." },
+        { "text": "How was your business trip?", "korean": "출장은 어땠어요?" }
+      ]},
+      "de": { "word": "Geschäftsreise", "article": "die", "plural": "Geschäftsreisen", "examples": [
+        { "text": "Ich mache eine Geschäftsreise nach China.", "korean": "저는 중국으로 출장을 가요." },
+        { "text": "Wie war deine Geschäftsreise?", "korean": "출장은 어땠어요?" }
+      ]},
+      "ja": { "word": "出張", "reading": "しゅっちょう", "romaji": "shucchou", "examples": [
+        { "text": "中国に出張に行きます。", "reading": "ちゅうごくに しゅっちょうに いきます。", "korean": "중국으로 출장 가요." },
+        { "text": "出張はどうでしたか。", "reading": "しゅっちょうは どうでしたか。", "korean": "출장은 어땠어요?" }
+      ]},
+      "zh": { "word": "出差", "pinyin": "chūchāi", "examples": [
+        { "text": "我要去中国出差。", "pinyin": "Wǒ yào qù Zhōngguó chūchāi.", "korean": "저는 중국으로 출장을 가요." },
+        { "text": "你的出差怎么样?", "pinyin": "Nǐ de chūchāi zěnmeyàng?", "korean": "출장은 어땠어요?" }
+      ]}
+    },
+    {
+      "id": 93, "category": "business", "korean": "연봉",
+      "en": { "word": "annual salary", "ipa": "/ˈæn.ju.əl ˈsæl.ər.i/", "examples": [
+        { "text": "What's the annual salary for this position?", "korean": "이 직책의 연봉은 얼마예요?" },
+        { "text": "My annual salary increased this year.", "korean": "제 연봉이 올해 올랐어요." }
+      ]},
+      "de": { "word": "Jahresgehalt", "article": "das", "plural": "Jahresgehälter", "examples": [
+        { "text": "Wie hoch ist das Jahresgehalt für diese Position?", "korean": "이 직책의 연봉은 얼마예요?" },
+        { "text": "Mein Jahresgehalt ist dieses Jahr gestiegen.", "korean": "제 연봉이 올해 올랐어요." }
+      ]},
+      "ja": { "word": "年収", "reading": "ねんしゅう", "romaji": "nenshuu", "examples": [
+        { "text": "このポジションの年収はいくらですか。", "reading": "この ポジションの ねんしゅうは いくらですか。", "korean": "이 직책의 연봉은 얼마예요?" },
+        { "text": "今年私の年収が上がりました。", "reading": "こんねん わたしの ねんしゅうが あがりました。", "korean": "올해 제 연봉이 올랐어요." }
+      ]},
+      "zh": { "word": "年薪", "pinyin": "niánxīn", "examples": [
+        { "text": "这个职位的年薪是多少?", "pinyin": "Zhège zhíwèi de niánxīn shì duōshao?", "korean": "이 직책의 연봉은 얼마예요?" },
+        { "text": "我今年的年薪涨了。", "pinyin": "Wǒ jīnnián de niánxīn zhǎng le.", "korean": "올해 제 연봉이 올랐어요." }
+      ]}
+    },
+    {
+      "id": 94, "category": "business", "korean": "복지",
+      "en": { "word": "benefits", "ipa": "/ˈben.ɪ.fɪts/", "examples": [
+        { "text": "This company offers great benefits.", "korean": "이 회사는 복지가 좋아요." },
+        { "text": "Health insurance is part of our benefits.", "korean": "건강보험은 저희 복지의 일부예요." }
+      ]},
+      "de": { "word": "Sozialleistungen", "article": "die", "plural": "", "examples": [
+        { "text": "Diese Firma bietet großartige Sozialleistungen.", "korean": "이 회사는 복지가 좋아요." },
+        { "text": "Die Krankenversicherung gehört zu unseren Sozialleistungen.", "korean": "건강보험은 저희 복지의 일부예요." }
+      ]},
+      "ja": { "word": "福利厚生", "reading": "ふくりこうせい", "romaji": "fukurikousei", "examples": [
+        { "text": "この会社は福利厚生が充実しています。", "reading": "この かいしゃは ふくりこうせいが じゅうじつしています。", "korean": "이 회사는 복지가 충실해요." },
+        { "text": "健康保険は私たちの福利厚生の一部です。", "reading": "けんこうほけんは わたしたちの ふくりこうせいの いちぶです。", "korean": "건강보험은 저희 복지의 일부예요." }
+      ]},
+      "zh": { "word": "福利", "pinyin": "fúlì", "examples": [
+        { "text": "这家公司的福利很好。", "pinyin": "Zhè jiā gōngsī de fúlì hěn hǎo.", "korean": "이 회사는 복지가 좋아요." },
+        { "text": "医疗保险是我们福利的一部分。", "pinyin": "Yīliáo bǎoxiǎn shì wǒmen fúlì de yí bùfen.", "korean": "건강보험은 저희 복지의 일부예요." }
+      ]}
+    },
+    {
+      "id": 95, "category": "business", "korean": "팀워크",
+      "en": { "word": "teamwork", "ipa": "/ˈtiːm.wɜːrk/", "examples": [
+        { "text": "Good teamwork made this project successful.", "korean": "좋은 팀워크가 이 프로젝트를 성공시켰어요." },
+        { "text": "We value teamwork in our company.", "korean": "저희 회사는 팀워크를 중요하게 생각해요." }
+      ]},
+      "de": { "word": "Teamarbeit", "article": "die", "plural": "", "examples": [
+        { "text": "Gute Teamarbeit hat dieses Projekt erfolgreich gemacht.", "korean": "좋은 팀워크가 이 프로젝트를 성공시켰어요." },
+        { "text": "Wir legen Wert auf Teamarbeit in unserem Unternehmen.", "korean": "저희 회사는 팀워크를 중요하게 생각해요." }
+      ]},
+      "ja": { "word": "チームワーク", "reading": "チームワーク", "romaji": "chiimuwaaku", "examples": [
+        { "text": "良いチームワークがこのプロジェクトを成功させました。", "reading": "よい チームワークが この プロジェクトを せいこうさせました。", "korean": "좋은 팀워크가 이 프로젝트를 성공시켰어요." },
+        { "text": "私たちの会社はチームワークを重視しています。", "reading": "わたしたちの かいしゃは チームワークを じゅうししています。", "korean": "저희 회사는 팀워크를 중시해요." }
+      ]},
+      "zh": { "word": "团队合作", "pinyin": "tuánduì hézuò", "examples": [
+        { "text": "良好的团队合作让这个项目取得了成功。", "pinyin": "Liánghǎo de tuánduì hézuò ràng zhège xiàngmù qǔdéle chénggōng.", "korean": "좋은 팀워크가 이 프로젝트를 성공시켰어요." },
+        { "text": "我们公司很重视团队合作。", "pinyin": "Wǒmen gōngsī hěn zhòngshì tuánduì hézuò.", "korean": "저희 회사는 팀워크를 중요하게 생각해요." }
+      ]}
+    },
+    {
+      "id": 96, "category": "business", "korean": "부서",
+      "en": { "word": "department", "ipa": "/dɪˈpɑːrt.mənt/", "examples": [
+        { "text": "Which department do you work in?", "korean": "어느 부서에서 일해요?" },
+        { "text": "Our department is hiring two new people.", "korean": "저희 부서는 새 직원 두 명을 채용해요." }
+      ]},
+      "de": { "word": "Abteilung", "article": "die", "plural": "Abteilungen", "examples": [
+        { "text": "In welcher Abteilung arbeiten Sie?", "korean": "어느 부서에서 일해요?" },
+        { "text": "Unsere Abteilung stellt zwei neue Mitarbeiter ein.", "korean": "저희 부서는 새 직원 두 명을 채용해요." }
+      ]},
+      "ja": { "word": "部署", "reading": "ぶしょ", "romaji": "busho", "examples": [
+        { "text": "どの部署で働いていますか。", "reading": "どの ぶしょで はたらいていますか。", "korean": "어느 부서에서 일해요?" },
+        { "text": "私たちの部署は二人の新しいスタッフを採用します。", "reading": "わたしたちの ぶしょは ふたりの あたらしい スタッフを さいようします。", "korean": "저희 부서는 새 직원 두 명을 채용해요." }
+      ]},
+      "zh": { "word": "部门", "pinyin": "bùmén", "examples": [
+        { "text": "你在哪个部门工作?", "pinyin": "Nǐ zài nǎge bùmén gōngzuò?", "korean": "어느 부서에서 일해요?" },
+        { "text": "我们部门要招两名新员工。", "pinyin": "Wǒmen bùmén yào zhāo liǎng míng xīn yuángōng.", "korean": "저희 부서는 새 직원 두 명을 채용해요." }
+      ]}
+    },
+    {
+      "id": 97, "category": "business", "korean": "상사",
+      "en": { "word": "boss", "ipa": "/bɒs/", "examples": [
+        { "text": "My boss is very supportive.", "korean": "저희 상사는 아주 지원을 잘해줘요." },
+        { "text": "I need to talk to my boss about this.", "korean": "저는 이 일에 대해 상사와 이야기해야 해요." }
+      ]},
+      "de": { "word": "Chef", "article": "der", "plural": "Chefs", "examples": [
+        { "text": "Mein Chef unterstützt mich sehr.", "korean": "저희 상사는 아주 지원을 잘해줘요." },
+        { "text": "Ich muss mit meinem Chef darüber sprechen.", "korean": "저는 이 일에 대해 상사와 이야기해야 해요." }
+      ]},
+      "ja": { "word": "上司", "reading": "じょうし", "romaji": "joushi", "examples": [
+        { "text": "私の上司はとても協力的です。", "reading": "わたしの じょうしは とても きょうりょくてきです。", "korean": "제 상사는 아주 협조적이에요." },
+        { "text": "このことについて上司と話す必要があります。", "reading": "この ことについて じょうしと はなす ひつようが あります。", "korean": "이 일에 대해 상사와 이야기해야 해요." }
+      ]},
+      "zh": { "word": "上司", "pinyin": "shàngsi", "examples": [
+        { "text": "我的上司很支持我。", "pinyin": "Wǒ de shàngsi hěn zhīchí wǒ.", "korean": "제 상사는 저를 잘 지원해줘요." },
+        { "text": "关于这件事我需要和上司谈谈。", "pinyin": "Guānyú zhè jiàn shì wǒ xūyào hé shàngsi tántan.", "korean": "이 일에 대해 상사와 이야기해야 해요." }
+      ]}
+    },
+    {
+      "id": 98, "category": "business", "korean": "동료",
+      "en": { "word": "colleague", "ipa": "/ˈkɒl.iːɡ/", "examples": [
+        { "text": "I had lunch with a colleague.", "korean": "저는 동료와 점심을 먹었어요." },
+        { "text": "My colleagues are very friendly.", "korean": "제 동료들은 아주 친절해요." }
+      ]},
+      "de": { "word": "Kollege", "article": "der", "plural": "Kollegen", "examples": [
+        { "text": "Ich habe mit einem Kollegen zu Mittag gegessen.", "korean": "저는 동료와 점심을 먹었어요." },
+        { "text": "Meine Kollegen sind sehr freundlich.", "korean": "제 동료들은 아주 친절해요." }
+      ]},
+      "ja": { "word": "同僚", "reading": "どうりょう", "romaji": "douryou", "examples": [
+        { "text": "同僚と一緒に昼食を食べました。", "reading": "どうりょうと いっしょに ちゅうしょくを たべました。", "korean": "동료와 함께 점심을 먹었어요." },
+        { "text": "私の同僚たちはとても親切です。", "reading": "わたしの どうりょうたちは とても しんせつです。", "korean": "제 동료들은 아주 친절해요." }
+      ]},
+      "zh": { "word": "同事", "pinyin": "tóngshì", "examples": [
+        { "text": "我和同事一起吃了午饭。", "pinyin": "Wǒ hé tóngshì yìqǐ chīle wǔfàn.", "korean": "저는 동료와 함께 점심을 먹었어요." },
+        { "text": "我的同事们都很友好。", "pinyin": "Wǒ de tóngshìmen dōu hěn yǒuhǎo.", "korean": "제 동료들은 모두 아주 친절해요." }
+      ]}
+    },
+    {
+      "id": 99, "category": "business", "korean": "거래",
+      "en": { "word": "deal", "ipa": "/diːl/", "examples": [
+        { "text": "We closed the deal yesterday.", "korean": "저희는 어제 거래를 체결했어요." },
+        { "text": "This is a great deal for both companies.", "korean": "이건 양쪽 회사에 좋은 거래예요." }
+      ]},
+      "de": { "word": "Geschäft", "article": "das", "plural": "Geschäfte", "examples": [
+        { "text": "Wir haben das Geschäft gestern abgeschlossen.", "korean": "저희는 어제 거래를 체결했어요." },
+        { "text": "Das ist ein gutes Geschäft für beide Unternehmen.", "korean": "이건 양쪽 회사에 좋은 거래예요." }
+      ]},
+      "ja": { "word": "取引", "reading": "とりひき", "romaji": "torihiki", "examples": [
+        { "text": "私たちは昨日取引を成立させました。", "reading": "わたしたちは きのう とりひきを せいりつさせました。", "korean": "저희는 어제 거래를 체결했어요." },
+        { "text": "これは両社にとって良い取引です。", "reading": "これは りょうしゃに とって よい とりひきです。", "korean": "이건 양쪽 회사에 좋은 거래예요." }
+      ]},
+      "zh": { "word": "交易", "pinyin": "jiāoyì", "examples": [
+        { "text": "我们昨天完成了交易。", "pinyin": "Wǒmen zuótiān wánchéngle jiāoyì.", "korean": "저희는 어제 거래를 완료했어요." },
+        { "text": "这对两家公司都是一笔好交易。", "pinyin": "Zhè duì liǎng jiā gōngsī dōu shì yì bǐ hǎo jiāoyì.", "korean": "이건 양쪽 회사에 좋은 거래예요." }
+      ]}
+    },
+    {
+      "id": 100, "category": "business", "korean": "파트너십",
+      "en": { "word": "partnership", "ipa": "/ˈpɑːrt.nər.ʃɪp/", "examples": [
+        { "text": "We signed a new partnership agreement.", "korean": "저희는 새로운 파트너십 계약을 체결했어요." },
+        { "text": "This partnership benefits both sides.", "korean": "이 파트너십은 양쪽 모두에게 도움이 돼요." }
+      ]},
+      "de": { "word": "Partnerschaft", "article": "die", "plural": "Partnerschaften", "examples": [
+        { "text": "Wir haben ein neues Partnerschaftsabkommen unterschrieben.", "korean": "저희는 새로운 파트너십 계약을 체결했어요." },
+        { "text": "Diese Partnerschaft nützt beiden Seiten.", "korean": "이 파트너십은 양쪽 모두에게 도움이 돼요." }
+      ]},
+      "ja": { "word": "提携", "reading": "ていけい", "romaji": "teikei", "examples": [
+        { "text": "私たちは新しい提携契約を結びました。", "reading": "わたしたちは あたらしい ていけいけいやくを むすびました。", "korean": "저희는 새로운 파트너십 계약을 체결했어요." },
+        { "text": "この提携は両方にとって有益です。", "reading": "この ていけいは りょうほうに とって ゆうえきです。", "korean": "이 파트너십은 양쪽 모두에게 유익해요." }
+      ]},
+      "zh": { "word": "合作关系", "pinyin": "hézuò guānxi", "examples": [
+        { "text": "我们签署了新的合作关系协议。", "pinyin": "Wǒmen qiānshǔle xīn de hézuò guānxi xiéyì.", "korean": "저희는 새로운 파트너십 계약을 체결했어요." },
+        { "text": "这个合作关系对双方都有好处。", "pinyin": "Zhège hézuò guānxi duì shuāngfāng dōu yǒu hǎochù.", "korean": "이 파트너십은 양쪽 모두에게 도움이 돼요." }
+      ]}
+    },
+    {
+      "id": 101, "category": "business", "korean": "시장",
+      "en": { "word": "market", "ipa": "/ˈmɑːr.kɪt/", "examples": [
+        { "text": "The market is growing fast.", "korean": "시장이 빠르게 성장하고 있어요." },
+        { "text": "We need to understand the market better.", "korean": "저희는 시장을 더 잘 이해해야 해요." }
+      ]},
+      "de": { "word": "Markt", "article": "der", "plural": "Märkte", "examples": [
+        { "text": "Der Markt wächst schnell.", "korean": "시장이 빠르게 성장하고 있어요." },
+        { "text": "Wir müssen den Markt besser verstehen.", "korean": "저희는 시장을 더 잘 이해해야 해요." }
+      ]},
+      "ja": { "word": "市場", "reading": "しじょう", "romaji": "shijou", "examples": [
+        { "text": "市場は急速に成長しています。", "reading": "しじょうは きゅうそくに せいちょうしています。", "korean": "시장이 빠르게 성장하고 있어요." },
+        { "text": "私たちは市場をもっと理解する必要があります。", "reading": "わたしたちは しじょうを もっと りかいする ひつようが あります。", "korean": "저희는 시장을 더 잘 이해해야 해요." }
+      ]},
+      "zh": { "word": "市场", "pinyin": "shìchǎng", "examples": [
+        { "text": "市场正在快速增长。", "pinyin": "Shìchǎng zhèngzài kuàisù zēngzhǎng.", "korean": "시장이 빠르게 성장하고 있어요." },
+        { "text": "我们需要更好地了解市场。", "pinyin": "Wǒmen xūyào gèng hǎo de liǎojiě shìchǎng.", "korean": "저희는 시장을 더 잘 이해해야 해요." }
+      ]}
+    },
+    {
+      "id": 102, "category": "business", "korean": "경쟁사",
+      "en": { "word": "competitor", "ipa": "/kəmˈpet.ɪ.tər/", "examples": [
+        { "text": "Our competitor launched a new product.", "korean": "저희 경쟁사가 신제품을 출시했어요." },
+        { "text": "We need to watch our competitors closely.", "korean": "저희는 경쟁사를 자세히 지켜봐야 해요." }
+      ]},
+      "de": { "word": "Wettbewerber", "article": "der", "plural": "Wettbewerber", "examples": [
+        { "text": "Unser Wettbewerber hat ein neues Produkt eingeführt.", "korean": "저희 경쟁사가 신제품을 출시했어요." },
+        { "text": "Wir müssen unsere Wettbewerber genau beobachten.", "korean": "저희는 경쟁사를 자세히 지켜봐야 해요." }
+      ]},
+      "ja": { "word": "競合他社", "reading": "きょうごうたしゃ", "romaji": "kyougoutasha", "examples": [
+        { "text": "私たちの競合他社が新製品を発売しました。", "reading": "わたしたちの きょうごうたしゃが しんせいひんを はつばいしました。", "korean": "저희 경쟁사가 신제품을 출시했어요." },
+        { "text": "競合他社を注意深く観察する必要があります。", "reading": "きょうごうたしゃを ちゅういぶかく かんさつする ひつようが あります。", "korean": "경쟁사를 자세히 관찰해야 해요." }
+      ]},
+      "zh": { "word": "竞争对手", "pinyin": "jìngzhēng duìshǒu", "examples": [
+        { "text": "我们的竞争对手推出了新产品。", "pinyin": "Wǒmen de jìngzhēng duìshǒu tuīchūle xīn chǎnpǐn.", "korean": "저희 경쟁사가 신제품을 출시했어요." },
+        { "text": "我们需要密切关注竞争对手。", "pinyin": "Wǒmen xūyào mìqiè guānzhù jìngzhēng duìshǒu.", "korean": "저희는 경쟁사를 자세히 지켜봐야 해요." }
+      ]}
+    },
+    {
+      "id": 103, "category": "business", "korean": "브랜드",
+      "en": { "word": "brand", "ipa": "/brænd/", "examples": [
+        { "text": "This brand is very popular among young people.", "korean": "이 브랜드는 젊은 사람들 사이에서 인기가 많아요." },
+        { "text": "We want to build a strong brand.", "korean": "저희는 강력한 브랜드를 만들고 싶어요." }
+      ]},
+      "de": { "word": "Marke", "article": "die", "plural": "Marken", "examples": [
+        { "text": "Diese Marke ist bei jungen Leuten sehr beliebt.", "korean": "이 브랜드는 젊은 사람들 사이에서 인기가 많아요." },
+        { "text": "Wir wollen eine starke Marke aufbauen.", "korean": "저희는 강력한 브랜드를 만들고 싶어요." }
+      ]},
+      "ja": { "word": "ブランド", "reading": "ブランド", "romaji": "burando", "examples": [
+        { "text": "このブランドは若者の間でとても人気があります。", "reading": "この ブランドは わかものの あいだで とても にんきが あります。", "korean": "이 브랜드는 젊은 사람들 사이에서 인기가 많아요." },
+        { "text": "私たちは強いブランドを作りたいです。", "reading": "わたしたちは つよい ブランドを つくりたいです。", "korean": "저희는 강력한 브랜드를 만들고 싶어요." }
+      ]},
+      "zh": { "word": "品牌", "pinyin": "pǐnpái", "examples": [
+        { "text": "这个品牌在年轻人中很受欢迎。", "pinyin": "Zhège pǐnpái zài niánqīngrén zhōng hěn shòu huānyíng.", "korean": "이 브랜드는 젊은 사람들 사이에서 인기가 많아요." },
+        { "text": "我们想打造一个强大的品牌。", "pinyin": "Wǒmen xiǎng dǎzào yí gè qiángdà de pǐnpái.", "korean": "저희는 강력한 브랜드를 만들고 싶어요." }
+      ]}
+    },
+    {
+      "id": 104, "category": "business", "korean": "마케팅",
+      "en": { "word": "marketing", "ipa": "/ˈmɑːr.kɪ.tɪŋ/", "examples": [
+        { "text": "Our marketing team did a great job.", "korean": "저희 마케팅 팀이 아주 잘했어요." },
+        { "text": "We're changing our marketing strategy.", "korean": "저희는 마케팅 전략을 바꾸고 있어요." }
+      ]},
+      "de": { "word": "Marketing", "article": "das", "plural": "", "examples": [
+        { "text": "Unser Marketingteam hat großartige Arbeit geleistet.", "korean": "저희 마케팅 팀이 아주 잘했어요." },
+        { "text": "Wir ändern unsere Marketingstrategie.", "korean": "저희는 마케팅 전략을 바꾸고 있어요." }
+      ]},
+      "ja": { "word": "マーケティング", "reading": "マーケティング", "romaji": "maaketingu", "examples": [
+        { "text": "私たちのマーケティングチームは素晴らしい仕事をしました。", "reading": "わたしたちの マーケティングチームは すばらしい しごとを しました。", "korean": "저희 마케팅 팀이 아주 훌륭한 일을 했어요." },
+        { "text": "私たちはマーケティング戦略を変えています。", "reading": "わたしたちは マーケティングせんりゃくを かえています。", "korean": "저희는 마케팅 전략을 바꾸고 있어요." }
+      ]},
+      "zh": { "word": "营销", "pinyin": "yíngxiāo", "examples": [
+        { "text": "我们的营销团队做得很好。", "pinyin": "Wǒmen de yíngxiāo tuánduì zuò de hěn hǎo.", "korean": "저희 마케팅 팀이 아주 잘했어요." },
+        { "text": "我们正在改变营销策略。", "pinyin": "Wǒmen zhèngzài gǎibiàn yíngxiāo cèlüè.", "korean": "저희는 마케팅 전략을 바꾸고 있어요." }
+      ]}
+    },
+    {
+      "id": 105, "category": "business", "korean": "광고",
+      "en": { "word": "advertisement", "ipa": "/ˌæd.vərˈtaɪz.mənt/", "examples": [
+        { "text": "We saw your advertisement online.", "korean": "저희는 온라인에서 귀사의 광고를 봤어요." },
+        { "text": "This advertisement is very effective.", "korean": "이 광고는 아주 효과적이에요." }
+      ]},
+      "de": { "word": "Werbung", "article": "die", "plural": "", "examples": [
+        { "text": "Wir haben Ihre Werbung online gesehen.", "korean": "저희는 온라인에서 귀사의 광고를 봤어요." },
+        { "text": "Diese Werbung ist sehr wirkungsvoll.", "korean": "이 광고는 아주 효과적이에요." }
+      ]},
+      "ja": { "word": "広告", "reading": "こうこく", "romaji": "koukoku", "examples": [
+        { "text": "オンラインで貴社の広告を見ました。", "reading": "オンラインで きしゃの こうこくを みました。", "korean": "온라인에서 귀사의 광고를 봤어요." },
+        { "text": "この広告はとても効果的です。", "reading": "この こうこくは とても こうかてきです。", "korean": "이 광고는 아주 효과적이에요." }
+      ]},
+      "zh": { "word": "广告", "pinyin": "guǎnggào", "examples": [
+        { "text": "我们在网上看到了你们的广告。", "pinyin": "Wǒmen zài wǎngshàng kàndàole nǐmen de guǎnggào.", "korean": "저희는 온라인에서 귀사의 광고를 봤어요." },
+        { "text": "这个广告非常有效。", "pinyin": "Zhège guǎnggào fēicháng yǒuxiào.", "korean": "이 광고는 아주 효과적이에요." }
+      ]}
+    },
+    {
+      "id": 106, "category": "business", "korean": "발표",
+      "en": { "word": "presentation", "ipa": "/ˌprez.ənˈteɪ.ʃən/", "examples": [
+        { "text": "I have a presentation tomorrow morning.", "korean": "저는 내일 아침에 발표가 있어요." },
+        { "text": "Your presentation was very clear.", "korean": "당신의 발표는 아주 명확했어요." }
+      ]},
+      "de": { "word": "Präsentation", "article": "die", "plural": "Präsentationen", "examples": [
+        { "text": "Ich habe morgen früh eine Präsentation.", "korean": "저는 내일 아침에 발표가 있어요." },
+        { "text": "Ihre Präsentation war sehr klar.", "korean": "당신의 발표는 아주 명확했어요." }
+      ]},
+      "ja": { "word": "発表", "reading": "はっぴょう", "romaji": "happyou", "examples": [
+        { "text": "明日の朝発表があります。", "reading": "あしたの あさ はっぴょうが あります。", "korean": "내일 아침에 발표가 있어요." },
+        { "text": "あなたの発表はとても明確でした。", "reading": "あなたの はっぴょうは とても めいかくでした。", "korean": "당신의 발표는 아주 명확했어요." }
+      ]},
+      "zh": { "word": "演示", "pinyin": "yǎnshì", "examples": [
+        { "text": "我明天早上有一个演示。", "pinyin": "Wǒ míngtiān zǎoshang yǒu yí gè yǎnshì.", "korean": "저는 내일 아침에 발표가 있어요." },
+        { "text": "你的演示非常清楚。", "pinyin": "Nǐ de yǎnshì fēicháng qīngchu.", "korean": "당신의 발표는 아주 명확했어요." }
+      ]}
+    },
+    {
+      "id": 107, "category": "business", "korean": "회계",
+      "en": { "word": "accounting", "ipa": "/əˈkaʊn.tɪŋ/", "examples": [
+        { "text": "She works in the accounting department.", "korean": "그녀는 회계 부서에서 일해요." },
+        { "text": "Accounting rules can be complicated.", "korean": "회계 규정은 복잡할 수 있어요." }
+      ]},
+      "de": { "word": "Buchhaltung", "article": "die", "plural": "", "examples": [
+        { "text": "Sie arbeitet in der Buchhaltung.", "korean": "그녀는 회계 부서에서 일해요." },
+        { "text": "Die Regeln der Buchhaltung können kompliziert sein.", "korean": "회계 규정은 복잡할 수 있어요." }
+      ]},
+      "ja": { "word": "会計", "reading": "かいけい", "romaji": "kaikei", "examples": [
+        { "text": "彼女は会計部門で働いています。", "reading": "かのじょは かいけいぶもんで はたらいています。", "korean": "그녀는 회계 부서에서 일해요." },
+        { "text": "会計の規則は複雑な場合があります。", "reading": "かいけいの きそくは ふくざつな ばあいが あります。", "korean": "회계 규정은 복잡할 수 있어요." }
+      ]},
+      "zh": { "word": "会计", "pinyin": "kuàijì", "examples": [
+        { "text": "她在会计部门工作。", "pinyin": "Tā zài kuàijì bùmén gōngzuò.", "korean": "그녀는 회계 부서에서 일해요." },
+        { "text": "会计规则有时会很复杂。", "pinyin": "Kuàijì guīzé yǒushí huì hěn fùzá.", "korean": "회계 규정은 가끔 복잡할 수 있어요." }
+      ]}
+    },
+    {
+      "id": 108, "category": "business", "korean": "세금",
+      "en": { "word": "tax", "ipa": "/tæks/", "examples": [
+        { "text": "We need to pay taxes by the end of the month.", "korean": "저희는 이달 말까지 세금을 내야 해요." },
+        { "text": "The new tax policy affects small businesses.", "korean": "새로운 세금 정책이 소규모 사업체에 영향을 줘요." }
+      ]},
+      "de": { "word": "Steuer", "article": "die", "plural": "Steuern", "examples": [
+        { "text": "Wir müssen die Steuern bis Ende des Monats zahlen.", "korean": "저희는 이달 말까지 세금을 내야 해요." },
+        { "text": "Die neue Steuerpolitik betrifft kleine Unternehmen.", "korean": "새로운 세금 정책이 소규모 사업체에 영향을 줘요." }
+      ]},
+      "ja": { "word": "税金", "reading": "ぜいきん", "romaji": "zeikin", "examples": [
+        { "text": "月末までに税金を払わなければなりません。", "reading": "げつまつまでに ぜいきんを はらわなければ なりません。", "korean": "이달 말까지 세금을 내야 해요." },
+        { "text": "新しい税金政策は中小企業に影響します。", "reading": "あたらしい ぜいきんせいさくは ちゅうしょうきぎょうに えいきょうします。", "korean": "새로운 세금 정책이 중소기업에 영향을 줘요." }
+      ]},
+      "zh": { "word": "税", "pinyin": "shuì", "examples": [
+        { "text": "我们需要在月底前交税。", "pinyin": "Wǒmen xūyào zài yuèdǐ qián jiāo shuì.", "korean": "저희는 이달 말까지 세금을 내야 해요." },
+        { "text": "新的税收政策影响了小企业。", "pinyin": "Xīn de shuìshōu zhèngcè yǐngxiǎngle xiǎo qǐyè.", "korean": "새로운 세금 정책이 소규모 기업에 영향을 줘요." }
+      ]}
+    },
+    {
+      "id": 109, "category": "business", "korean": "감사",
+      "en": { "word": "audit", "ipa": "/ˈɔː.dɪt/", "examples": [
+        { "text": "The company is preparing for an audit.", "korean": "그 회사는 감사를 준비하고 있어요." },
+        { "text": "The audit found no major issues.", "korean": "감사 결과 큰 문제는 없었어요." }
+      ]},
+      "de": { "word": "Audit", "article": "das", "plural": "Audits", "examples": [
+        { "text": "Das Unternehmen bereitet sich auf ein Audit vor.", "korean": "그 회사는 감사를 준비하고 있어요." },
+        { "text": "Das Audit ergab keine größeren Probleme.", "korean": "감사 결과 큰 문제는 없었어요." }
+      ]},
+      "ja": { "word": "監査", "reading": "かんさ", "romaji": "kansa", "examples": [
+        { "text": "その会社は監査の準備をしています。", "reading": "その かいしゃは かんさの じゅんびを しています。", "korean": "그 회사는 감사를 준비하고 있어요." },
+        { "text": "監査では大きな問題は見つかりませんでした。", "reading": "かんさでは おおきな もんだいは みつかりませんでした。", "korean": "감사에서 큰 문제는 발견되지 않았어요." }
+      ]},
+      "zh": { "word": "审计", "pinyin": "shěnjì", "examples": [
+        { "text": "那家公司在准备审计。", "pinyin": "Nà jiā gōngsī zài zhǔnbèi shěnjì.", "korean": "그 회사는 감사를 준비하고 있어요." },
+        { "text": "审计没有发现重大问题。", "pinyin": "Shěnjì méiyǒu fāxiàn zhòngdà wèntí.", "korean": "감사에서 큰 문제는 발견되지 않았어요." }
+      ]}
+    },
+    {
+      "id": 110, "category": "business", "korean": "규정",
+      "en": { "word": "regulation", "ipa": "/ˌreɡ.jəˈleɪ.ʃən/", "examples": [
+        { "text": "We must follow safety regulations.", "korean": "저희는 안전 규정을 따라야 해요." },
+        { "text": "New regulations will take effect next month.", "korean": "새로운 규정이 다음 달에 시행돼요." }
+      ]},
+      "de": { "word": "Vorschrift", "article": "die", "plural": "Vorschriften", "examples": [
+        { "text": "Wir müssen die Sicherheitsvorschriften befolgen.", "korean": "저희는 안전 규정을 따라야 해요." },
+        { "text": "Neue Vorschriften treten nächsten Monat in Kraft.", "korean": "새로운 규정이 다음 달에 시행돼요." }
+      ]},
+      "ja": { "word": "規定", "reading": "きてい", "romaji": "kitei", "examples": [
+        { "text": "私たちは安全規定に従わなければなりません。", "reading": "わたしたちは あんぜんきていに したがわなければ なりません。", "korean": "저희는 안전 규정을 따라야 해요." },
+        { "text": "新しい規定が来月施行されます。", "reading": "あたらしい きていが らいげつ しこうされます。", "korean": "새로운 규정이 다음 달에 시행돼요." }
+      ]},
+      "zh": { "word": "规定", "pinyin": "guīdìng", "examples": [
+        { "text": "我们必须遵守安全规定。", "pinyin": "Wǒmen bìxū zūnshǒu ānquán guīdìng.", "korean": "저희는 안전 규정을 따라야 해요." },
+        { "text": "新规定下个月开始实施。", "pinyin": "Xīn guīdìng xià gè yuè kāishǐ shíshī.", "korean": "새로운 규정이 다음 달에 시행돼요." }
+      ]}
+    },
+    {
+      "id": 111, "category": "business", "korean": "정책",
+      "en": { "word": "policy", "ipa": "/ˈpɒl.ə.si/", "examples": [
+        { "text": "The company changed its remote work policy.", "korean": "회사가 원격 근무 정책을 바꿨어요." },
+        { "text": "Please check our refund policy.", "korean": "저희 환불 정책을 확인해주세요." }
+      ]},
+      "de": { "word": "Richtlinie", "article": "die", "plural": "Richtlinien", "examples": [
+        { "text": "Das Unternehmen hat seine Richtlinie zur Remote-Arbeit geändert.", "korean": "회사가 원격 근무 정책을 바꿨어요." },
+        { "text": "Bitte prüfen Sie unsere Rückerstattungsrichtlinie.", "korean": "저희 환불 정책을 확인해주세요." }
+      ]},
+      "ja": { "word": "方針", "reading": "ほうしん", "romaji": "houshin", "examples": [
+        { "text": "会社はリモートワークの方針を変更しました。", "reading": "かいしゃは リモートワークの ほうしんを へんこうしました。", "korean": "회사가 원격 근무 방침을 바꿨어요." },
+        { "text": "弊社の返金方針をご確認ください。", "reading": "へいしゃの へんきんほうしんを ごかくにんください。", "korean": "저희 환불 정책을 확인해주세요." }
+      ]},
+      "zh": { "word": "政策", "pinyin": "zhèngcè", "examples": [
+        { "text": "公司改变了远程工作政策。", "pinyin": "Gōngsī gǎibiànle yuǎnchéng gōngzuò zhèngcè.", "korean": "회사가 원격 근무 정책을 바꿨어요." },
+        { "text": "请查看我们的退款政策。", "pinyin": "Qǐng chákàn wǒmen de tuìkuǎn zhèngcè.", "korean": "저희 환불 정책을 확인해주세요." }
+      ]}
+    },
+    {
+      "id": 112, "category": "business", "korean": "일정",
+      "en": { "word": "schedule", "ipa": "/ˈskedʒ.uːl/", "examples": [
+        { "text": "Could you send me your schedule for next week?", "korean": "다음 주 일정을 보내주실 수 있어요?" },
+        { "text": "Our schedule is quite tight this month.", "korean": "이번 달 일정이 꽤 빡빡해요." }
+      ]},
+      "de": { "word": "Zeitplan", "article": "der", "plural": "Zeitpläne", "examples": [
+        { "text": "Könnten Sie mir Ihren Zeitplan für nächste Woche schicken?", "korean": "다음 주 일정을 보내주실 수 있어요?" },
+        { "text": "Unser Zeitplan ist diesen Monat ziemlich eng.", "korean": "이번 달 일정이 꽤 빡빡해요." }
+      ]},
+      "ja": { "word": "予定", "reading": "よてい", "romaji": "yotei", "examples": [
+        { "text": "来週の予定を送ってもらえますか。", "reading": "らいしゅうの よていを おくって もらえますか。", "korean": "다음 주 일정을 보내주실 수 있어요?" },
+        { "text": "今月の予定はかなり忙しいです。", "reading": "こんげつの よていは かなり いそがしいです。", "korean": "이번 달 일정이 꽤 바빠요." }
+      ]},
+      "zh": { "word": "日程", "pinyin": "rìchéng", "examples": [
+        { "text": "你能把下周的日程发给我吗?", "pinyin": "Nǐ néng bǎ xià zhōu de rìchéng fā gěi wǒ ma?", "korean": "다음 주 일정을 보내주실 수 있어요?" },
+        { "text": "这个月的日程很紧张。", "pinyin": "Zhège yuè de rìchéng hěn jǐnzhāng.", "korean": "이번 달 일정이 꽤 빡빡해요." }
+      ]}
+    },
+    {
+      "id": 113, "category": "business", "korean": "진행 상황",
+      "en": { "word": "progress", "ipa": "/ˈprɒɡ.res/", "examples": [
+        { "text": "Please update me on the project's progress.", "korean": "프로젝트 진행 상황을 알려주세요." },
+        { "text": "We're making good progress.", "korean": "저희는 순조롭게 진행하고 있어요." }
+      ]},
+      "de": { "word": "Fortschritt", "article": "der", "plural": "Fortschritte", "examples": [
+        { "text": "Bitte informieren Sie mich über den Fortschritt des Projekts.", "korean": "프로젝트 진행 상황을 알려주세요." },
+        { "text": "Wir machen gute Fortschritte.", "korean": "저희는 순조롭게 진행하고 있어요." }
+      ]},
+      "ja": { "word": "進捗", "reading": "しんちょく", "romaji": "shinchoku", "examples": [
+        { "text": "プロジェクトの進捗を教えてください。", "reading": "プロジェクトの しんちょくを おしえてください。", "korean": "프로젝트 진행 상황을 알려주세요." },
+        { "text": "私たちは順調に進んでいます。", "reading": "わたしたちは じゅんちょうに すすんでいます。", "korean": "저희는 순조롭게 진행하고 있어요." }
+      ]},
+      "zh": { "word": "进度", "pinyin": "jìndù", "examples": [
+        { "text": "请告诉我项目的进度。", "pinyin": "Qǐng gàosu wǒ xiàngmù de jìndù.", "korean": "프로젝트 진행 상황을 알려주세요." },
+        { "text": "我们进展得很顺利。", "pinyin": "Wǒmen jìnzhǎn de hěn shùnlì.", "korean": "저희는 순조롭게 진행하고 있어요." }
+      ]}
+    },
+    {
+      "id": 114, "category": "business", "korean": "피드백",
+      "en": { "word": "feedback", "ipa": "/ˈfiːd.bæk/", "examples": [
+        { "text": "Thank you for your valuable feedback.", "korean": "귀중한 피드백 감사합니다." },
+        { "text": "We'd like some feedback on this design.", "korean": "이 디자인에 대한 피드백을 받고 싶어요." }
+      ]},
+      "de": { "word": "Feedback", "article": "das", "plural": "Feedbacks", "examples": [
+        { "text": "Danke für Ihr wertvolles Feedback.", "korean": "귀중한 피드백 감사합니다." },
+        { "text": "Wir würden gerne Feedback zu diesem Design erhalten.", "korean": "이 디자인에 대한 피드백을 받고 싶어요." }
+      ]},
+      "ja": { "word": "フィードバック", "reading": "フィードバック", "romaji": "fiidobakku", "examples": [
+        { "text": "貴重なフィードバックをありがとうございます。", "reading": "きちょうな フィードバックを ありがとうございます。", "korean": "귀중한 피드백 감사합니다." },
+        { "text": "このデザインについてフィードバックをいただきたいです。", "reading": "この デザインについて フィードバックを いただきたいです。", "korean": "이 디자인에 대한 피드백을 받고 싶어요." }
+      ]},
+      "zh": { "word": "反馈", "pinyin": "fǎnkuì", "examples": [
+        { "text": "感谢您宝贵的反馈。", "pinyin": "Gǎnxiè nín bǎoguì de fǎnkuì.", "korean": "귀중한 피드백 감사합니다." },
+        { "text": "我们想听听关于这个设计的反馈。", "pinyin": "Wǒmen xiǎng tīngting guānyú zhège shèjì de fǎnkuì.", "korean": "이 디자인에 대한 피드백을 듣고 싶어요." }
+      ]}
+    },
+    {
+      "id": 115, "category": "business", "korean": "승인",
+      "en": { "word": "approval", "ipa": "/əˈpruː.vəl/", "examples": [
+        { "text": "We're waiting for the manager's approval.", "korean": "저희는 매니저의 승인을 기다리고 있어요." },
+        { "text": "The budget received final approval.", "korean": "예산이 최종 승인을 받았어요." }
+      ]},
+      "de": { "word": "Genehmigung", "article": "die", "plural": "Genehmigungen", "examples": [
+        { "text": "Wir warten auf die Genehmigung des Managers.", "korean": "저희는 매니저의 승인을 기다리고 있어요." },
+        { "text": "Das Budget hat die endgültige Genehmigung erhalten.", "korean": "예산이 최종 승인을 받았어요." }
+      ]},
+      "ja": { "word": "承認", "reading": "しょうにん", "romaji": "shounin", "examples": [
+        { "text": "マネージャーの承認を待っています。", "reading": "マネージャーの しょうにんを まっています。", "korean": "매니저의 승인을 기다리고 있어요." },
+        { "text": "予算は最終承認を受けました。", "reading": "よさんは さいしゅう しょうにんを うけました。", "korean": "예산이 최종 승인을 받았어요." }
+      ]},
+      "zh": { "word": "批准", "pinyin": "pīzhǔn", "examples": [
+        { "text": "我们正在等待经理的批准。", "pinyin": "Wǒmen zhèngzài děngdài jīnglǐ de pīzhǔn.", "korean": "저희는 매니저의 승인을 기다리고 있어요." },
+        { "text": "预算获得了最终批准。", "pinyin": "Yùsuàn huòdéle zuìzhōng pīzhǔn.", "korean": "예산이 최종 승인을 받았어요." }
+      ]}
+    },
+    {
+      "id": 116, "category": "business", "korean": "보류",
+      "en": { "word": "on hold", "ipa": "/ɒn hoʊld/", "examples": [
+        { "text": "This project is currently on hold.", "korean": "이 프로젝트는 현재 보류 중이에요." },
+        { "text": "Let's put this decision on hold for now.", "korean": "이 결정은 일단 보류해요." }
+      ]},
+      "de": { "word": "in der Warteschleife", "article": "", "plural": "", "examples": [
+        { "text": "Dieses Projekt befindet sich derzeit in der Warteschleife.", "korean": "이 프로젝트는 현재 보류 중이에요." },
+        { "text": "Lassen wir diese Entscheidung vorerst in der Warteschleife.", "korean": "이 결정은 일단 보류해요." }
+      ]},
+      "ja": { "word": "保留", "reading": "ほりゅう", "romaji": "horyuu", "examples": [
+        { "text": "このプロジェクトは現在保留中です。", "reading": "この プロジェクトは げんざい ほりゅうちゅうです。", "korean": "이 프로젝트는 현재 보류 중이에요." },
+        { "text": "この決定は一旦保留しましょう。", "reading": "この けっていは いったん ほりゅうしましょう。", "korean": "이 결정은 일단 보류해요." }
+      ]},
+      "zh": { "word": "搁置", "pinyin": "gēzhì", "examples": [
+        { "text": "这个项目目前被搁置了。", "pinyin": "Zhège xiàngmù mùqián bèi gēzhì le.", "korean": "이 프로젝트는 현재 보류 중이에요." },
+        { "text": "我们先把这个决定搁置一下吧。", "pinyin": "Wǒmen xiān bǎ zhège juédìng gēzhì yíxià ba.", "korean": "이 결정은 일단 보류해요." }
+      ]}
+    },
+    {
+      "id": 117, "category": "business", "korean": "리스크",
+      "en": { "word": "risk", "ipa": "/rɪsk/", "examples": [
+        { "text": "We need to assess the risk before investing.", "korean": "투자 전에 리스크를 평가해야 해요." },
+        { "text": "This plan involves a high risk.", "korean": "이 계획은 리스크가 높아요." }
+      ]},
+      "de": { "word": "Risiko", "article": "das", "plural": "Risiken", "examples": [
+        { "text": "Wir müssen das Risiko vor der Investition bewerten.", "korean": "투자 전에 리스크를 평가해야 해요." },
+        { "text": "Dieser Plan beinhaltet ein hohes Risiko.", "korean": "이 계획은 리스크가 높아요." }
+      ]},
+      "ja": { "word": "リスク", "reading": "リスク", "romaji": "risuku", "examples": [
+        { "text": "投資する前にリスクを評価する必要があります。", "reading": "とうしする まえに リスクを ひょうかする ひつようが あります。", "korean": "투자하기 전에 리스크를 평가해야 해요." },
+        { "text": "この計画はリスクが高いです。", "reading": "この けいかくは リスクが たかいです。", "korean": "이 계획은 리스크가 높아요." }
+      ]},
+      "zh": { "word": "风险", "pinyin": "fēngxiǎn", "examples": [
+        { "text": "投资前我们需要评估风险。", "pinyin": "Tóuzī qián wǒmen xūyào pínggū fēngxiǎn.", "korean": "투자 전에 리스크를 평가해야 해요." },
+        { "text": "这个计划的风险很高。", "pinyin": "Zhège jìhuà de fēngxiǎn hěn gāo.", "korean": "이 계획은 리스크가 높아요." }
+      ]}
+    },
+    {
+      "id": 118, "category": "business", "korean": "해결책",
+      "en": { "word": "solution", "ipa": "/səˈluː.ʃən/", "examples": [
+        { "text": "We found a good solution to the problem.", "korean": "저희는 그 문제에 좋은 해결책을 찾았어요." },
+        { "text": "Do you have any other solutions?", "korean": "다른 해결책이 있어요?" }
+      ]},
+      "de": { "word": "Lösung", "article": "die", "plural": "Lösungen", "examples": [
+        { "text": "Wir haben eine gute Lösung für das Problem gefunden.", "korean": "저희는 그 문제에 좋은 해결책을 찾았어요." },
+        { "text": "Haben Sie andere Lösungen?", "korean": "다른 해결책이 있어요?" }
+      ]},
+      "ja": { "word": "解決策", "reading": "かいけつさく", "romaji": "kaiketsusaku", "examples": [
+        { "text": "私たちはその問題に良い解決策を見つけました。", "reading": "わたしたちは その もんだいに よい かいけつさくを みつけました。", "korean": "저희는 그 문제에 좋은 해결책을 찾았어요." },
+        { "text": "他に解決策はありますか。", "reading": "ほかに かいけつさくは ありますか。", "korean": "다른 해결책이 있어요?" }
+      ]},
+      "zh": { "word": "解决方案", "pinyin": "jiějué fāng'àn", "examples": [
+        { "text": "我们找到了一个很好的解决方案。", "pinyin": "Wǒmen zhǎodàole yí gè hěn hǎo de jiějué fāng'àn.", "korean": "저희는 좋은 해결책을 찾았어요." },
+        { "text": "还有其他解决方案吗?", "pinyin": "Hái yǒu qítā jiějué fāng'àn ma?", "korean": "다른 해결책이 있어요?" }
+      ]}
+    },
+    {
+      "id": 119, "category": "business", "korean": "명함",
+      "en": { "word": "business card", "ipa": "/ˈbɪz.nɪs kɑːrd/", "examples": [
+        { "text": "Could I have your business card?", "korean": "명함을 받을 수 있을까요?" },
+        { "text": "I forgot to bring my business cards.", "korean": "저는 명함을 챙기는 걸 잊어버렸어요." }
+      ]},
+      "de": { "word": "Visitenkarte", "article": "die", "plural": "Visitenkarten", "examples": [
+        { "text": "Könnte ich Ihre Visitenkarte haben?", "korean": "명함을 받을 수 있을까요?" },
+        { "text": "Ich habe vergessen, meine Visitenkarten mitzubringen.", "korean": "저는 명함을 챙기는 걸 잊어버렸어요." }
+      ]},
+      "ja": { "word": "名刺", "reading": "めいし", "romaji": "meishi", "examples": [
+        { "text": "名刺をいただけますか。", "reading": "めいしを いただけますか。", "korean": "명함을 받을 수 있을까요?" },
+        { "text": "名刺を持ってくるのを忘れました。", "reading": "めいしを もってくるのを わすれました。", "korean": "명함을 챙기는 걸 잊어버렸어요." }
+      ]},
+      "zh": { "word": "名片", "pinyin": "míngpiàn", "examples": [
+        { "text": "可以给我您的名片吗?", "pinyin": "Kěyǐ gěi wǒ nín de míngpiàn ma?", "korean": "명함을 받을 수 있을까요?" },
+        { "text": "我忘了带名片。", "pinyin": "Wǒ wàngle dài míngpiàn.", "korean": "저는 명함을 챙기는 걸 잊어버렸어요." }
+      ]}
+    },
+    {
+      "id": 120, "category": "business", "korean": "야근",
+      "en": { "word": "overtime", "ipa": "/ˈoʊ.vər.taɪm/", "examples": [
+        { "text": "I had to work overtime yesterday.", "korean": "저는 어제 야근을 해야 했어요." },
+        { "text": "We get paid extra for overtime.", "korean": "야근에는 추가 수당을 받아요." }
+      ]},
+      "de": { "word": "Überstunde", "article": "die", "plural": "Überstunden", "examples": [
+        { "text": "Ich musste gestern Überstunden machen.", "korean": "저는 어제 야근을 해야 했어요." },
+        { "text": "Wir bekommen extra Geld für Überstunden.", "korean": "야근에는 추가 수당을 받아요." }
+      ]},
+      "ja": { "word": "残業", "reading": "ざんぎょう", "romaji": "zangyou", "examples": [
+        { "text": "昨日残業しなければなりませんでした。", "reading": "きのう ざんぎょうしなければ なりませんでした。", "korean": "어제 야근을 해야 했어요." },
+        { "text": "残業には追加の手当がつきます。", "reading": "ざんぎょうには ついかの てあてが つきます。", "korean": "야근에는 추가 수당이 붙어요." }
+      ]},
+      "zh": { "word": "加班", "pinyin": "jiābān", "examples": [
+        { "text": "我昨天得加班。", "pinyin": "Wǒ zuótiān děi jiābān.", "korean": "저는 어제 야근을 해야 했어요." },
+        { "text": "加班会有额外的津贴。", "pinyin": "Jiābān huì yǒu éwài de jīntiē.", "korean": "야근에는 추가 수당이 있어요." }
+      ]}
+    }
+  ]
+}
