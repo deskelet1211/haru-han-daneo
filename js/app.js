@@ -11,8 +11,7 @@
     category: "daily",
     currentDate: startOfDay(new Date()),
     favorites: loadFavorites(),
-    hideKorean: localStorage.getItem(STORAGE_HIDE) === "1",
-    availableVoiceLangs: {}
+    hideKorean: localStorage.getItem(STORAGE_HIDE) === "1"
   };
 
   var LANGS = [
@@ -209,7 +208,6 @@
 
   function makeSpeakBtn(text, speechLang) {
     if (!("speechSynthesis" in window)) return null;
-    if (!state.availableVoiceLangs[speechLang]) return null;
 
     var btn = document.createElement("button");
     btn.className = "speak-btn";
@@ -232,20 +230,6 @@
       voices.find(function (v) { return v.lang.indexOf(lang.split("-")[0]) === 0; });
     if (match) utter.voice = match;
     window.speechSynthesis.speak(utter);
-  }
-
-  function refreshVoiceAvailability() {
-    if (!("speechSynthesis" in window)) return;
-    var voices = window.speechSynthesis.getVoices();
-    var map = {};
-    LANGS.forEach(function (lang) {
-      var base = lang.speechLang.split("-")[0];
-      map[lang.speechLang] = voices.some(function (v) {
-        return v.lang === lang.speechLang || v.lang.indexOf(base) === 0;
-      });
-    });
-    state.availableVoiceLangs = map;
-    renderToday();
   }
 
   function applyHideKoreanClass() {
@@ -428,17 +412,12 @@
       .then(function (data) {
         state.data = data;
         state.startDate = startOfDay(new Date(data.startDate));
-        refreshVoiceAvailability();
         renderToday();
       })
       .catch(function (err) {
         document.getElementById("koreanWord").textContent = "데이터를 불러오지 못했어요";
         console.error(err);
       });
-
-    if ("speechSynthesis" in window) {
-      window.speechSynthesis.onvoiceschanged = refreshVoiceAvailability;
-    }
 
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("sw.js").catch(function (e) {
