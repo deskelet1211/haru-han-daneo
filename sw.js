@@ -1,4 +1,4 @@
-var CACHE_NAME = "haru-han-daneo-v1";
+var CACHE_NAME = "haru-han-daneo-v2";
 var CORE_ASSETS = [
   "./",
   "./index.html",
@@ -35,31 +35,15 @@ self.addEventListener("activate", function (event) {
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET") return;
 
-  var url = new URL(event.request.url);
-  var isDataFile = url.pathname.endsWith("data/words.json");
-
-  if (isDataFile) {
-    // network-first so word data stays fresh when online, cache fallback offline
-    event.respondWith(
-      fetch(event.request)
-        .then(function (response) {
-          var copy = response.clone();
-          caches.open(CACHE_NAME).then(function (cache) { cache.put(event.request, copy); });
-          return response;
-        })
-        .catch(function () { return caches.match(event.request); })
-    );
-    return;
-  }
-
-  // cache-first for app shell
+  // network-first for everything, so code/content updates show up as soon as
+  // the device is online; cache is only a fallback when offline.
   event.respondWith(
-    caches.match(event.request).then(function (cached) {
-      return cached || fetch(event.request).then(function (response) {
+    fetch(event.request)
+      .then(function (response) {
         var copy = response.clone();
         caches.open(CACHE_NAME).then(function (cache) { cache.put(event.request, copy); });
         return response;
-      });
-    })
+      })
+      .catch(function () { return caches.match(event.request); })
   );
 });
